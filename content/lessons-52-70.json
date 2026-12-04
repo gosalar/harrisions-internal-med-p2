@@ -1,0 +1,1855 @@
+{
+  "52": {
+    "summary": "Follow bilirubin from heme breakdown to biliary excretion, then use fractionation and the liver-test pattern to separate excess production, hepatocellular dysfunction, and impaired bile flow.",
+    "focus": [
+      "bilirubin",
+      "cholestasis",
+      "Gilbert syndrome",
+      "biliary obstruction",
+      "MRCP"
+    ],
+    "topics": [
+      {
+        "title": "Follow the pigment",
+        "text": "Heme is converted to bilirubin, which circulates predominantly unconjugated and bound to albumin. Hepatocytes take it up, conjugate it with glucuronic acid, and excrete it into bile. Intestinal bacteria then generate urobilinogens. Unconjugated bilirubin does not appear in urine. A positive urine bilirubin result supports a conjugated component, although albumin-bound delta bilirubin can persist in serum after prolonged cholestasis begins to resolve. Its slow clearance can explain a lag between clinical improvement and normalization of the direct fraction.\n\nFractionation is a practical estimate of how far pigment has moved along this pathway. The indirect fraction is calculated from the total and direct measurements. The direct fraction includes water-soluble conjugated pigment and albumin-bound delta bilirubin, so it does not measure free conjugated bilirubin alone. In the recovering patient, a falling enzyme abnormality and decreasing pigment in urine may make more sense than judging ongoing obstruction from one direct bilirubin result.",
+        "page": 1,
+        "endPage": 2,
+        "example": "Conjugated jaundice improves after a prolonged obstruction is relieved, but the direct fraction remains elevated. Albumin-bound delta bilirubin can lag behind recovery. Interpret the result alongside the trend and signs of continued obstruction."
+      },
+      {
+        "title": "Fractionate isolated bilirubin elevation",
+        "text": "With otherwise normal liver tests, first distinguish a predominantly indirect from a predominantly direct rise. Excess production from hemolysis and ineffective erythropoiesis belongs in the indirect differential, alongside reduced conjugation. Gilbert syndrome often becomes noticeable during fasting or illness and causes mild intermittent indirect elevation. Crigler–Najjar syndromes represent more severe defects in conjugation. In an isolated direct pattern, consider inherited transport disorders such as Dubin–Johnson and Rotor syndromes. These reflect different transport defects and usually present as otherwise asymptomatic jaundice.\n\nThe unconjugated branch can be approached by considering supply and processing separately. Check whether hemoglobin and other signs of shortened red cell survival suggest increased supply. If production is unremarkable and the elevation is mild and intermittent, a reduction in conjugation becomes more likely. Inherited conjugated hyperbilirubinemia is a different clue: the liver has already attached glucuronic acid, but biliary transport or hepatic reuptake is impaired.",
+        "page": 3,
+        "endPage": 4,
+        "example": "An asymptomatic patient has indirect bilirubin elevation after fasting. A normal hemoglobin and unremarkable hemolysis assessment shift the explanation from excess heme breakdown toward reduced conjugation. This is the pattern expected in Gilbert syndrome."
+      },
+      {
+        "title": "Interpret the enzyme pattern",
+        "text": "Compare the relative elevations of aminotransferases and alkaline phosphatase. A disproportionate aminotransferase rise points toward a hepatocellular process such as viral, drug-related, or ischemic injury. A predominant alkaline phosphatase rise points toward cholestasis. Bilirubin may rise markedly in either pattern, so its absolute value cannot make the distinction. Albumin and prothrombin time add information about hepatic function in the appropriate context. Recent drugs and supplements, exposure and travel history, and previous or concurrent symptoms guide testing.\n\nInterpret fold elevation above each laboratory's upper reference limit rather than comparing the raw numerical values of two enzymes. A patient with substantial jaundice but only a modest aminotransferase rise may still have advanced cirrhosis. Likewise, conjugated bilirubin does not by itself establish a blocked duct. A hepatocyte injured by hepatitis can conjugate pigment yet fail to excrete it, reproducing the direct bilirubin pattern seen with obstruction.",
+        "page": 4,
+        "endPage": 5,
+        "example": "A patient develops a large rise in alkaline phosphatase but modest aminotransferase elevations after starting a medication. The pattern suggests impaired bile flow. Ductal imaging helps separate obstruction from a medication-related intrahepatic process."
+      },
+      {
+        "title": "Localize suspected cholestasis",
+        "text": "Ultrasound is the initial examination for ductal dilation in suspected biliary obstruction. Dilation supports an extrahepatic process, but partial obstruction or other technical and timing factors can yield a false-negative result. MR cholangiopancreatography or endoscopic ultrasound can clarify ductal disease when the clinical question remains open. ERCP can then be used for interventions or selected sampling. If extrahepatic obstruction is excluded, reconsider drugs, systemic illness, infiltrative disorders, and intrahepatic cholestatic diseases, with serology, imaging, or biopsy guided by the suspected cause.\n\nThe value of the next test depends on the question. Magnetic resonance cholangiopancreatography images the ductal anatomy, while endoscopic ultrasound can also inspect a small lesion or permit sampling. Endoscopic retrograde cholangiopancreatography accesses the duct directly and can remove a stone or relieve an obstruction. A normal initial ultrasound has less force when the pain, enzyme pattern, or evolution still strongly points toward obstruction.",
+        "page": 5,
+        "endPage": 7
+      }
+    ],
+    "case": {
+      "prompt": "A healthy trainee develops mild scleral icterus after a gastrointestinal illness and several days of poor intake. Bilirubin is predominantly indirect, the liver enzymes are normal, and the blood count and hemolysis evaluation are unremarkable. Which mechanism best fits?",
+      "choices": [
+        "Extrahepatic duct obstruction",
+        "Reduced bilirubin conjugation",
+        "Failure of canalicular bilirubin excretion"
+      ],
+      "answer": 1,
+      "explanation": "Gilbert syndrome can produce this pattern during fasting or intercurrent illness. Predominantly indirect bilirubin with normal liver enzymes and no evidence of increased red cell breakdown points toward impaired conjugation.",
+      "page": 4
+    },
+    "comparison": {
+      "title": "Four routes to bilirubin elevation",
+      "columns": [
+        "Pattern",
+        "Mechanism to consider",
+        "Clue that narrows it"
+      ],
+      "rows": [
+        [
+          "Isolated indirect",
+          "Excess heme turnover",
+          "Anemia or evidence of accelerated red cell destruction"
+        ],
+        [
+          "Isolated indirect",
+          "Reduced conjugation",
+          "Mild intermittent rise during fasting or illness"
+        ],
+        [
+          "Isolated direct",
+          "Inherited transport defect",
+          "Asymptomatic jaundice with otherwise normal liver tests"
+        ],
+        [
+          "Direct with enzyme changes",
+          "Hepatocellular injury or cholestasis",
+          "Relative aminotransferase and alkaline phosphatase elevations"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can hepatocellular disease produce conjugated jaundice?",
+        "answer": "Conjugation and excretion are separate steps. An injured hepatocyte can still attach glucuronic acid but fail to deliver the conjugated pigment efficiently into bile."
+      },
+      {
+        "prompt": "How does albumin binding explain urine findings during recovery?",
+        "answer": "Albumin-bound delta bilirubin circulates until albumin turns over and is not readily filtered. Persistent direct bilirubin in blood can therefore outlast active bilirubinuria."
+      }
+    ]
+  },
+  "53": {
+    "summary": "Work from the causes of abdominal enlargement to the physiology of ascites, using paracentesis, the albumin gradient, and fluid protein to recognize the underlying mechanism.",
+    "focus": [
+      "ascites",
+      "SAAG",
+      "paracentesis",
+      "portal hypertension",
+      "SBP"
+    ],
+    "topics": [
+      {
+        "title": "Confirm what is enlarging the abdomen",
+        "text": "The first question is whether the abdomen is enlarged by fluid, gas, adipose tissue, stool, pregnancy, or a mass. The time course, pain, early satiety, bowel symptoms, weight change, and history of liver, cardiac, or malignant disease orient the examination. Assess contour, flanks, abdominal wall, organ size, and percussion. Tympany favors gas, while dullness may reflect fluid or a mass. Small volumes of ascites can escape detection on examination. Ultrasound helps confirm fluid and identify a safe sampling site when anatomy or the physical findings are uncertain.\n\nPhysical findings become more persuasive when they fit the history. Rapid enlargement with breathlessness or ankle edema suggests fluid accumulation, while fluctuating bloating during the day can mean intestinal distension. Ascites can coexist with a mass or organ enlargement, so begin by establishing what is present. A patient with malignancy, for example, could have either a large tumor, peritoneal fluid, or both.",
+        "page": 1,
+        "endPage": 2
+      },
+      {
+        "title": "Distinguish mechanisms of ascites",
+        "text": "Portal hypertension increases hydrostatic forces across the hepatic sinusoids. In cirrhosis, splanchnic vasodilation and effective arterial underfilling promote renal sodium and water retention, sustaining the fluid accumulation. Cardiac congestion or hepatic venous outflow obstruction can also raise sinusoidal pressure through different mechanisms. Ascites without portal hypertension redirects the differential toward peritoneal carcinomatosis or tuberculosis, pancreatic leakage, and severe hypoalbuminemic states. Similar abdominal distension can therefore arise from substantially different circulatory or peritoneal processes.\n\nThe circulation can perceive underfilling even when total body fluid is excessive. Dilated splanchnic vessels reduce the effective arterial volume in cirrhosis, and the kidneys conserve salt and water in response. In cardiac ascites, elevated venous pressure backs up toward the liver. The resulting fluid has a different protein content because the mechanism and behavior of the hepatic sinusoids differ.",
+        "page": 2,
+        "endPage": 3,
+        "example": "Two patients have a distended abdomen and ascites. One has advanced cirrhosis and effective arterial underfilling. The other has cardiac venous congestion. Both mechanisms raise sinusoidal pressure, so the albumin gradient alone cannot distinguish them."
+      },
+      {
+        "title": "Read paracentesis in two steps",
+        "text": "Pair ascitic albumin with a simultaneous serum albumin, then subtract ascitic albumin from serum albumin. A serum–ascites albumin gradient of at least 1.1 g/dL indicates portal hypertension. Add the ascitic total protein because a high gradient occurs with both cirrhosis and cardiac ascites. High protein with a high gradient favors congestive or outflow-related disease over uncomplicated cirrhosis. The cell count and differential address infection independently, and suspected infection warrants cultures inoculated into blood culture bottles at the bedside.\n\nThe gradient reflects the pressure difference involved in fluid movement. It answers whether portal pressure is a likely driver. Total protein answers a second question about the composition of the leak, so use both numbers rather than setting a diagnosis from either alone. A low gradient suggests a peritoneal process or another mechanism independent of high sinusoidal pressure and can direct fluid studies toward that possibility.",
+        "page": 3,
+        "endPage": 4,
+        "example": "Serum albumin is 2.8 g/dL and ascitic albumin is 0.9 g/dL. The gradient of 1.9 g/dL supports portal hypertension. A low ascitic total protein concentration favors a cirrhotic pattern over typical cardiac ascites."
+      },
+      {
+        "title": "Recognize infection and refractory fluid",
+        "text": "In cirrhosis, spontaneous bacterial peritonitis is defined by an ascitic polymorphonuclear neutrophil count of at least 250/µL and can occur without obvious abdominal symptoms. An atypical fluid profile or treatment response raises concern for secondary peritonitis and an intra-abdominal source. For ascites control, the chapter progresses from sodium restriction and diuretics to therapeutic paracentesis with albumin when appropriate. Refractory ascites can prompt evaluation for a portosystemic shunt or transplant, with suitability determined by the broader disease and its complications.\n\nInflammation is a separate axis from etiology. A patient with a gradient typical of cirrhosis can still develop infection in the same fluid. A high neutrophil count in a patient with cirrhosis is meaningful even if the culture stays negative. When bacterial findings or the response suggest a perforated viscus or another surgically addressable cause, identifying that source becomes part of the reasoning.",
+        "page": 4,
+        "endPage": 5,
+        "example": "An afebrile inpatient with cirrhotic ascites has 280 neutrophils per microliter of fluid. The neutrophil threshold matters even in the absence of fever or a positive culture. It is a different question from what caused the ascites in the first place."
+      }
+    ],
+    "case": {
+      "prompt": "Ascitic fluid has an albumin level of 1.2 g/dL and total protein of 3.4 g/dL. Serum albumin drawn at the same time is 3.2 g/dL. Which cause is best supported by the combination?",
+      "choices": [
+        "Peritoneal carcinomatosis",
+        "Uncomplicated cirrhotic ascites",
+        "Cardiac congestion"
+      ],
+      "answer": 2,
+      "explanation": "The gradient is 2.0 g/dL, supporting portal hypertension. The relatively high fluid protein favors cardiac congestion over typical cirrhotic ascites. Either result in isolation would be less discriminating.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Ascitic fluid patterns",
+      "columns": [
+        "Mechanism",
+        "Albumin gradient",
+        "Additional finding"
+      ],
+      "rows": [
+        [
+          "Cirrhosis",
+          "At least 1.1 g/dL",
+          "Usually low ascitic protein"
+        ],
+        [
+          "Cardiac congestion",
+          "At least 1.1 g/dL",
+          "Often high ascitic protein"
+        ],
+        [
+          "Peritoneal carcinomatosis",
+          "Usually below 1.1 g/dL",
+          "Protein-rich fluid or evidence of malignancy"
+        ],
+        [
+          "Pancreatic leak",
+          "Usually below 1.1 g/dL",
+          "Elevated fluid amylase in the appropriate context"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is a cardiac cause still possible with a high albumin gradient?",
+        "answer": "Systemic venous congestion raises pressure behind the hepatic sinusoids. That creates a high-gradient pattern without cirrhosis, often with relatively protein-rich ascites."
+      },
+      {
+        "prompt": "Why can an admission tap change care without fever or tenderness?",
+        "answer": "Spontaneous bacterial peritonitis can be clinically quiet. Measuring ascitic neutrophils addresses infection even if the presentation and culture do not reveal it."
+      }
+    ]
+  },
+  "54": {
+    "summary": "Recognize bladder-related chronic pelvic pain, exclude common mimics, and use bladder, pelvic floor, and widespread pain phenotypes to understand why patients respond differently to treatment.",
+    "focus": [
+      "IC/BPS",
+      "Hunner lesion",
+      "pelvic floor tenderness",
+      "central sensitization",
+      "painful bladder filling"
+    ],
+    "topics": [
+      {
+        "title": "Identify bladder-related pain",
+        "text": "Interstitial cystitis/bladder pain syndrome describes bladder-related pain, pressure, or discomfort with lower urinary tract symptoms persisting longer than six weeks without infection or another identifiable cause. Frequent voiding can be a response to pain during bladder filling rather than to fear of leakage. Relief after voiding may be brief, and some patients describe pressure, urgency, or pelvic discomfort instead of labeling the sensation as pain. The clinical definition accommodates patients without the classic inflammatory Hunner lesions.\n\nAsk what the patient expects will happen if they defer a trip to the toilet. Someone voiding mainly to avoid increasing pain or pressure describes a different problem from someone concerned about involuntary leakage. Actual infection must still be assessed, since a chronic pain diagnosis and an intercurrent infection can coexist. Look at the sequence of discomfort, filling, voiding, relief, and recurrence rather than treating every urgency complaint as equivalent.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient voids each hour and reports that waiting for the next bathroom trip steadily increases suprapubic pain. Emptying brings brief relief. This sequence supports a bladder pain phenotype more strongly than the frequency alone."
+      },
+      {
+        "title": "Consider peripheral and central contributions",
+        "text": "The chapter reviews potential bladder-level mechanisms involving the urothelial barrier and inflammation alongside data on central sensitization. Their relative importance can vary from patient to patient. A bladder-focused presentation can coexist with pelvic floor trigger points, and widespread pain with other overlapping syndromes suggests additional mechanisms beyond the bladder. The distinction helps explain why local bladder treatment may offer limited relief when multisite symptoms dominate. It also gives the clinician specific findings to seek before planning care.\n\nSensitization means that a system becomes more responsive to a given signal. It can amplify pain, increase the area in which it is felt, and help explain associated syndromes such as irritable bowel symptoms. This relationship does not make the pain imaginary. It changes the clinical question from identifying one bladder lesion to determining which of several sites and mechanisms appear active in the individual.",
+        "page": 1,
+        "endPage": 3
+      },
+      {
+        "title": "Exclude mimics and characterize the symptoms",
+        "text": "The assessment starts with bladder, pelvic pain, and sexual and bowel symptoms, a detailed medication and infection history, and an examination that includes pelvic floor tenderness. Urinalysis and urine culture help exclude infection. Hematuria or other concerning findings warrant investigation for other urinary tract disease. A frequency–volume chart quantifies whether frequent voiding corresponds to small volumes or increased urine production. Cystoscopy helps identify Hunner lesions or evaluate alternate pathology when indicated, while more specialized tests are reserved for questions their results can answer.\n\nSymptom documentation is informative when it changes the question under investigation. Repeated small voids with discomfort suggest limited functional bladder capacity, whereas frequent large voids suggest high overall urine output. A focused pelvic examination can find painful muscle trigger points even when the urine is normal. If cystoscopy finds a Hunner lesion, a discrete inflammatory bladder lesion, that finding identifies an actionable subtype.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A diary shows small voided volumes with repeated reports of painful filling. The day’s total urine volume is ordinary. The finding points toward frequent symptom-limited emptying rather than production of excessive urine."
+      },
+      {
+        "title": "Match treatment to the clinical phenotype",
+        "text": "Initial care can include education, trigger identification, conservative pain measures, and pelvic floor physiotherapy for demonstrable tenderness or dysfunction. Hunner lesions can be treated directly, whereas widespread pain usually calls for a broader multidisciplinary approach. The chapter considers oral and intravesical options, with attention to limitations of benefit, adverse effects, and the potential visual toxicity of pentosan polysulfate. More invasive treatments are reserved for selected refractory cases. Choice depends on symptom burden, phenotype, and risks the patient is willing to accept.\n\nConservative measures can help clinicians and patients learn what aggravates symptoms before more invasive treatment. A person with painful pelvic floor spasm may need relaxation and targeted manual therapy. A person with a Hunner lesion may benefit from lesion-directed procedures. The two can coexist. If oral or bladder-instilled therapies are considered, expected benefits need to be weighed against tolerability, because symptomatic improvement may be limited.",
+        "page": 5,
+        "endPage": 7,
+        "example": "A patient experiences both bladder pain flares and reproducible tenderness on pelvic floor palpation. The muscle findings give a second target for treatment, even if bladder symptoms continue to require their own management."
+      }
+    ],
+    "case": {
+      "prompt": "A patient with four months of urgency and frequent low-volume voids reports suprapubic pressure that builds as the bladder fills and briefly improves after voiding. Repeated cultures are negative. Which finding most strongly favors bladder pain syndrome over uncomplicated overactive bladder?",
+      "choices": [
+        "Discomfort linked to filling and relieved by voiding",
+        "Frequent trips to the bathroom",
+        "Urgency during the day"
+      ],
+      "answer": 0,
+      "explanation": "Urgency and frequency occur in both syndromes. Painful filling or urgency associated with bladder discomfort gives the symptoms a different mechanism and is a more useful discriminator in this vignette.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Patterns behind frequency and pain",
+      "columns": [
+        "Pattern",
+        "Clinical clue",
+        "What clarifies it"
+      ],
+      "rows": [
+        [
+          "Bladder pain",
+          "Discomfort builds during filling",
+          "Relief after emptying and negative infection evaluation"
+        ],
+        [
+          "Overactive bladder",
+          "Urgency may be accompanied by leakage",
+          "Clarify whether delaying voiding risks pain or leakage"
+        ],
+        [
+          "Bladder-focused inflammation",
+          "Hunner lesion in a symptomatic patient",
+          "Cystoscopic examination when indicated"
+        ],
+        [
+          "Pelvic floor contribution",
+          "Tenderness or trigger points on examination",
+          "Pelvic floor assessment and symptom reproduction"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why do negative cultures alone fail to establish bladder pain syndrome?",
+        "answer": "They exclude a major mimic but do not establish that symptoms arise from the bladder or rule out other causes. Timing, examination, and the clinical history still matter."
+      },
+      {
+        "prompt": "How can widespread pain change treatment choices?",
+        "answer": "It suggests pain processing outside the bladder may be contributing. A local bladder treatment can improve one component while leaving other pain mechanisms active."
+      }
+    ]
+  },
+  "55": {
+    "summary": "Use creatinine trends and urine findings to localize impaired kidney function, then investigate hematuria, proteinuria, oliguria, and polyuria with tests matched to the suspected mechanism.",
+    "focus": [
+      "azotemia",
+      "AKI",
+      "urine sediment",
+      "glomerular hematuria",
+      "proteinuria",
+      "polyuria"
+    ],
+    "topics": [
+      {
+        "title": "Interpret creatinine in context",
+        "text": "Creatinine reflects filtration as well as generation from muscle, and filtration estimates assume a relatively steady plasma creatinine. In evolving acute kidney injury, an estimated GFR based on the current creatinine may misrepresent real-time filtration. Previous measurements help establish chronicity. The clinical sequence, urine output, medication history, and blood urea nitrogen provide complementary information. The chapter’s syndromic approach uses these observations with the urinalysis to decide whether a fall in filtration is isolated or part of a broader renal presentation.\n\nGlomerular filtration rate is the rate at which the glomeruli filter plasma. A steady creatinine concentration reflects a balance between generation and excretion. After an abrupt fall in filtration, several measurements may be needed for the blood level to reflect the change. Two people with the same value can also have different filtration if their muscle mass differs. Cystatin C can add useful information in selected patients.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient with low muscle mass has an unobtrusive baseline creatinine. After an acute illness, a modest rise can still represent a substantial fall in filtration. Interpret the change against the baseline and the clinical timeline."
+      },
+      {
+        "title": "Localize acute azotemia",
+        "text": "Prerenal injury reflects reduced renal perfusion or effective arterial filling, while postrenal azotemia reflects urinary tract obstruction. Consider obstruction promptly when the clinical context suggests retention or when severe oliguria is unexplained. Intrinsic disease can be glomerular, tubular, interstitial, or vascular. A concentrated urine with avid sodium retention supports a prerenal mechanism in the right context, and granular casts support tubular injury. Fractional sodium excretion is a supporting clue with important exceptions, so sediment, exposures, and response over time are essential.\n\nPerfusion-related dysfunction can progress to tubular injury if ischemia persists. That makes a transition possible rather than requiring every case to fit one fixed box. Review blood pressure, volume loss, potentially nephrotoxic exposure, and evidence of congestion or obstruction. Fractional excretion of sodium estimates the percentage of filtered sodium appearing in urine. Some tubular injuries and medicines that increase urinary sodium can confound the interpretation.",
+        "page": 3,
+        "endPage": 5,
+        "example": "After prolonged hypotension, the sediment contains granular casts and creatinine continues rising once circulation is restored. These findings favor ischemic tubular injury rather than a purely perfusion-related fall in filtration."
+      },
+      {
+        "title": "Investigate hematuria and quantify protein losses",
+        "text": "A dipstick signal for heme requires microscopy to establish whether red cells are present. Dysmorphic red cells, red cell casts, and accompanying proteinuria suggest a glomerular source. Red cell casts are specific but insensitive. Dipstick protein predominantly detects albumin, so quantify significant proteinuria with an appropriate timed collection or spot ratio, and consider nonalbumin protein if suspicion remains despite a weak dipstick. Heavy proteinuria alone does not establish nephrotic syndrome, which includes associated features such as hypoalbuminemia and edema.\n\nThink about whether blood or protein originated at the glomerulus, farther down the nephron, or beyond the kidney. An abnormal sediment can reveal the origin. Clots with visible hematuria usually direct attention toward the collecting system or urinary tract. Substantial protein with dysmorphic red cells is stronger evidence of glomerular disease, since an injury at the filtration barrier can allow both to cross into the urine.",
+        "page": 5,
+        "endPage": 7,
+        "example": "A patient with red cells on microscopy, red cell casts, and substantial albuminuria has findings from the same anatomic source. The pattern makes a glomerular process more likely than uncomplicated bladder bleeding."
+      },
+      {
+        "title": "Separate oliguria from polyuria",
+        "text": "Oliguria or anuria may accompany perfusion failure, intrinsic renal disease, or obstruction. Confirm the output and exclude drainage problems before interpreting urinary indices. With suspected polyuria, document total daily volume rather than assuming frequent voiding indicates excess production. Use urine osmolality to distinguish a solute diuresis from a predominantly water diuresis. In water diuresis, consider excess intake, impaired vasopressin release, and renal resistance to vasopressin. Serum tonicity and appropriately supervised testing help distinguish those mechanisms.\n\nVolume and concentration answer complementary questions. Someone may describe frequency but produce a normal day’s volume, or produce a genuinely large volume that is concentrated enough to imply solute excretion. Glucose or urea can increase the osmotic load and carry water into the urine. Very dilute polyuria raises a different question: inappropriate water intake, inadequate vasopressin secretion, or a kidney that does not respond to vasopressin.",
+        "page": 5,
+        "endPage": 7
+      }
+    ],
+    "case": {
+      "prompt": "A patient with a new creatinine rise has hematuria and proteinuria after developing otherwise unexplained edema. Which urinary finding best identifies a glomerular source of the bleeding?",
+      "choices": [
+        "Hyaline casts",
+        "Red cell casts",
+        "Calcium oxalate crystals"
+      ],
+      "answer": 1,
+      "explanation": "Red cell casts strongly support a glomerular source and should prompt evaluation for glomerular disease. They are insensitive, so their absence would not exclude glomerulonephritis.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Localizing azotemia",
+      "columns": [
+        "Category",
+        "Mechanism",
+        "Useful additional evidence"
+      ],
+      "rows": [
+        [
+          "Prerenal",
+          "Reduced renal perfusion",
+          "Low effective arterial volume and sodium conservation in the appropriate setting"
+        ],
+        [
+          "Postrenal",
+          "Obstructed urinary drainage",
+          "Retention or collecting-system dilation"
+        ],
+        [
+          "Glomerular",
+          "Filtration barrier injury",
+          "Proteinuria, dysmorphic red cells, or red cell casts"
+        ],
+        [
+          "Tubular",
+          "Injury of tubular epithelium",
+          "Granular casts or impaired concentrating ability"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can a creatinine-based filtration estimate be misleading during acute kidney injury?",
+        "answer": "The equation assumes the measured creatinine is at equilibrium. While it is still rising, the blood concentration lags behind the decrease in filtration."
+      },
+      {
+        "prompt": "Why should a positive urine heme dipstick be checked microscopically?",
+        "answer": "The strip also responds to free hemoglobin and myoglobin. Microscopy establishes whether red cells are present and can reveal features that localize their origin."
+      }
+    ]
+  },
+  "56": {
+    "summary": "Separate extracellular volume from tonicity, then use urine indices and renal physiology to explain sodium and potassium disorders and anticipate hazards during treatment and monitoring.",
+    "focus": [
+      "hyponatremia",
+      "hypernatremia",
+      "SIAD",
+      "vasopressin",
+      "hypokalemia",
+      "hyperkalemia"
+    ],
+    "topics": [
+      {
+        "title": "Separate volume from tonicity",
+        "text": "Extracellular volume largely follows total body sodium, whereas tonicity depends on solute concentration relative to water. Changes in vasopressin and thirst limit osmotic fluctuations. Vasopressin increases collecting duct water permeability through aquaporin-2, and the medullary gradient provides the driving force for water reabsorption. Reduced effective arterial filling can stimulate vasopressin even when the body has excess extracellular fluid, as in edema-forming states. This distinction explains why serum sodium and physical signs of volume depletion or expansion answer different clinical questions.\n\nTonicity describes the tendency of the extracellular fluid to draw water across cell membranes. Effective osmoles, such as extracellular sodium salts, exert that effect. By contrast, plasma urea contributes to measured osmolality but ordinarily equilibrates between compartments. This explains how hyperglycemia can shift water out of cells and reduce measured sodium even though plasma tonicity is high. The terminology matters when anticipating the direction of water movement.",
+        "page": 1,
+        "endPage": 4,
+        "example": "A patient has low sodium and marked hyperglycemia. Glucose draws intracellular water outward and dilutes extracellular sodium. This demonstrates why a low sodium result alone cannot establish hypotonicity."
+      },
+      {
+        "title": "Classify hyponatremia before correcting it",
+        "text": "Establish whether hyponatremia is hypotonic. Hyperglycemia can lower measured sodium by shifting water extracellularly, and certain assay methods can give an artifact with very high lipid or protein levels. In hypotonic cases, urine osmolality helps assess whether water excretion is appropriately dilute. Urine sodium and context distinguish salt loss or low effective arterial filling from euvolemic antidiuresis. Before diagnosing syndrome of inappropriate antidiuresis (SIAD), consider medications and exclude competing endocrine causes. Severe neurologic symptoms and the risk of overrapid correction both affect treatment decisions, particularly when hyponatremia is longstanding.\n\nThe urine is a readout of the kidney’s behavior. A very dilute sample suggests that vasopressin is suppressed but water intake may still exceed elimination. A concentrated sample tells you that water retention is active. Low urine sodium in that setting supports a sodium-conserving response but needs interpretation in light of diet, diuretics, kidney function, and clinical evidence of arterial underfilling.",
+        "page": 4,
+        "endPage": 8,
+        "example": "Hypotonic hyponatremia accompanies edema and low urine sodium. Despite excess total body fluid, the kidney conserves sodium because it senses reduced effective arterial filling. This is compatible with the physiology of heart failure."
+      },
+      {
+        "title": "Explain hypernatremia through water balance",
+        "text": "Most hypernatremia reflects a water deficit relative to body sodium. Assess access to water, thirst, and extrarenal and renal losses, then interpret the urine osmolality against the elevated plasma tonicity. An inappropriately dilute urine during polyuria suggests deficient vasopressin effect. A solute diuresis can cause substantial water loss with urine that is not maximally dilute. Vasopressin deficiency and renal resistance require different evaluation. Fluid replacement takes circulatory status, duration of hypernatremia, and ongoing losses into account, with serial sodium measurements guiding the response.\n\nWhen sodium is high, the normal response combines thirst, vasopressin release, and water conservation. A patient without access to water can become hypernatremic even when the kidneys are able to concentrate urine. If the urine stays dilute while the blood is hypertonic, that compensation is missing. Distinguishing a secretion problem from resistance requires paired measurements or dynamic testing rather than inferring it from the sodium alone.",
+        "page": 8,
+        "endPage": 10,
+        "example": "Hypernatremia follows restricted access to water, but the urine is concentrated. That concentration is protective and shows an intact renal response, even though not enough water was available to prevent the deficit."
+      },
+      {
+        "title": "Distinguish potassium shifts from losses",
+        "text": "Serum potassium can fall because potassium moves into cells, because intake is low, or because losses exceed replacement. Urinary potassium in context helps separate renal loss from gastrointestinal causes. In renal potassium wasting, blood pressure and acid–base status narrow the possibilities, including diuretics, mineralocorticoid states, and salt-wasting tubulopathies. Magnesium deficiency can sustain renal potassium loss and make repletion ineffective until it is addressed. ECG findings, severity, symptoms, and the rate of decline help determine the urgency and monitoring needed.\n\nInsulin and adrenergic stimulation can move potassium into muscle, rapidly lowering the serum value without an equivalent body deficit. A patient who is losing potassium in urine has a different management problem. With high blood pressure and renal potassium wasting, consider excess mineralocorticoid action. With normal or low blood pressure and metabolic alkalosis, investigate diuretic exposure or tubular salt wasting.",
+        "page": 10,
+        "endPage": 14
+      },
+      {
+        "title": "Assess urgency and cause in hyperkalemia",
+        "text": "Review kidney function, drugs that interfere with potassium excretion or aldosterone action, and transcellular shifts. Check unexpected results for sampling artifact when clinically appropriate. Severe hyperkalemia can impair conduction, and electrocardiogram (ECG) changes require urgent action. Management distinguishes cardiac membrane stabilization, temporary intracellular redistribution, and definitive potassium removal. Intravenous calcium addresses membrane instability without reducing the serum potassium. A redistribution intervention can wear off before the potassium burden falls, which is why repeated measurement and attention to the underlying clearance problem matter.\n\nDistal delivery of sodium and adequate aldosterone action normally support potassium secretion in the collecting system. Kidney dysfunction, poor distal flow, or medicines that diminish aldosterone signaling can reduce this reserve. Several modest risks may coexist. A result unexpectedly high after a difficult blood draw should be checked for hemolysis while accounting for symptoms, ECG findings, and the clinical urgency.",
+        "page": 14,
+        "endPage": 18
+      },
+      {
+        "title": "Why duration changes the hazard of correcting sodium",
+        "text": "A rapid fall in extracellular tonicity drives water into brain cells. Because the skull restricts expansion, acute hypotonic hyponatremia can lead to cerebral edema and serious neurologic symptoms. Over a longer interval, brain cells reduce their intracellular osmoles and partly restore volume. At that point, the patient can look less symptomatic at the same sodium despite a slower-reversing cellular adaptation.\n\nA rapid sodium rise during correction of longstanding hyponatremia can pull too much water out of adapted cells. Osmotic demyelination is the feared consequence. Correction can accelerate when the original stimulus for vasopressin disappears and water excretion returns, even if treatment has not changed. That is why serial sodium measurements and observation of urine output are integral to treatment planning, and why symptoms and likely duration must both guide the response.",
+        "page": 6,
+        "endPage": 8,
+        "example": "A patient with chronic hyponatremia begins producing large quantities of dilute urine after the original cause of antidiuresis improves. The sodium can rise rapidly from water loss alone, so the correction rate needs reassessment."
+      }
+    ],
+    "case": {
+      "prompt": "A patient with hypotonic hyponatremia appears euvolemic and has urine that remains clearly concentrated. Which process best explains the urine finding?",
+      "choices": [
+        "Appropriate suppression of vasopressin",
+        "An isolated increase in thirst with maximally dilute urine",
+        "Persistent antidiuresis despite low plasma tonicity"
+      ],
+      "answer": 2,
+      "explanation": "A normal response to hypotonicity is suppression of vasopressin and production of dilute urine. Persisting urine concentration indicates an antidiuretic influence, which requires investigation before attributing it to SIAD.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Urine findings in sodium and potassium disorders",
+      "columns": [
+        "Presentation",
+        "What to assess",
+        "Mechanism supported"
+      ],
+      "rows": [
+        [
+          "Hypotonic hyponatremia",
+          "Very dilute urine",
+          "Suppressed vasopressin effect"
+        ],
+        [
+          "Hypotonic hyponatremia with congestion",
+          "Concentrated urine and sodium conservation",
+          "Nonosmotic vasopressin release from arterial underfilling"
+        ],
+        [
+          "Hypernatremia with polyuria",
+          "Inappropriately dilute urine",
+          "Impaired vasopressin effect"
+        ],
+        [
+          "Hypokalemia",
+          "Ongoing renal potassium excretion",
+          "Renal loss rather than a pure intracellular shift"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can heart failure produce hyponatremia despite edema?",
+        "answer": "Arterial underfilling stimulates vasopressin even when the extracellular space is expanded. Water retained out of proportion to sodium lowers the concentration."
+      },
+      {
+        "prompt": "Why can potassium rise again after insulin lowers it?",
+        "answer": "Insulin shifts potassium into cells temporarily. The total body burden persists until potassium is removed or renal excretion improves."
+      }
+    ]
+  },
+  "57": {
+    "summary": "Interpret calcium alongside albumin, pH, and parathyroid hormone, then use the direction of the hormonal response to narrow the causes of high and low calcium.",
+    "focus": [
+      "PTH",
+      "ionized calcium",
+      "hypercalcemia",
+      "hypocalcemia",
+      "PTHrP",
+      "familial hypocalciuric hypercalcemia"
+    ],
+    "topics": [
+      {
+        "title": "Identify which calcium fraction matters",
+        "text": "Ionized calcium is the physiologically active fraction. A change in albumin can change total calcium while ionized calcium remains stable. Acute alkalosis increases protein binding and can lower ionized calcium even without a corresponding fall in total calcium. The calcium-sensing receptor regulates parathyroid hormone secretion, and parathyroid hormone acts on kidney and bone and promotes production of active vitamin D. Interpret an abnormal calcium measurement with the clinical setting and measure ionized calcium when total calcium may be misleading.\n\nCalcium sensing creates a feedback loop. As ionized calcium falls, parathyroid hormone rises, increasing renal calcium reclamation and the availability of active vitamin D. These responses normally bring the concentration toward its set point. Hypercalcemia with a hormone level in the usual reference range is therefore abnormal feedback, even though neither result alone identifies the cause. The same reasoning works in reverse for hypocalcemia.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient with low serum albumin has a low total calcium and no suggestive symptoms. An ionized measurement is within range. The low total value reflects reduced albumin binding rather than a reduction in calcium available to tissues."
+      },
+      {
+        "title": "Let parathyroid hormone divide the differential",
+        "text": "In hypercalcemia, parathyroid hormone should be suppressed. An elevated or inappropriately normal result therefore suggests a parathyroid-dependent cause. Primary hyperparathyroidism is common, while family history and low urinary calcium excretion raise the possibility of familial hypocalciuric hypercalcemia. Suppressed parathyroid hormone redirects the search toward malignancy, excess vitamin D action, medication or calcium exposure, and other causes. Parathyroid hormone–related peptide, osteolysis, and excess calcitriol are distinct mechanisms that may account for malignancy-associated or inflammatory hypercalcemia.\n\nA low urine calcium measurement can point toward familial hypocalciuric hypercalcemia, but it must be interpreted alongside renal function and the broader history. A malformed feedback signal changes the calcium threshold at which the body suppresses parathyroid hormone. When the hormone is appropriately suppressed, instead ask whether calcium is entering from bone or the intestine, or whether the kidney’s ability to excrete it is impaired.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient has high calcium and a parathyroid hormone result near the midpoint of its reference interval. At that calcium level the expected result is suppression. The apparently normal hormone therefore points toward a parathyroid-dependent process."
+      },
+      {
+        "title": "Recognize symptomatic hypercalcemia",
+        "text": "Symptoms depend on the degree and speed of calcium elevation and may include fatigue, constipation, polyuria, volume depletion, mental status change, or renal impairment. Renal calcium effects can worsen water loss, allowing volume depletion to amplify the problem. Management of severe symptomatic hypercalcemia addresses volume depletion and may include agents that lower calcium by reducing bone resorption, with choice depending on mechanism, renal function, and urgency. Long-term management is directed at the cause, including evaluation for parathyroid surgery in appropriate patients.\n\nThe circulatory effects form a cycle: excess calcium impairs urinary concentration, urine water losses increase, and reduced volume compromises renal clearance of calcium. That physiology helps explain why restoring volume may improve more than blood pressure. Once circulation is addressed, choose additional treatment according to the driver. An agent that reduces osteoclast activity addresses bone resorption but does not remove an ongoing excess of vitamin D activity.",
+        "page": 2,
+        "endPage": 4
+      },
+      {
+        "title": "Use the hormonal response in hypocalcemia",
+        "text": "Hypocalcemia can produce paresthesias, tetany, seizures, and QT prolongation. Check magnesium, phosphate, and parathyroid hormone in context. An inappropriately low hormone response suggests hypoparathyroidism or suppression from substantial magnesium deficiency. Elevated parathyroid hormone points toward an appropriate response to a problem such as vitamin D deficiency, kidney disease, or hormone resistance. Acute symptomatic disease may require intravenous calcium and close monitoring, whereas chronic treatment is shaped by the mechanism and the risks of excessive urinary calcium loss.\n\nInterpret phosphate and magnesium with the hormonal response. Loss of parathyroid hormone tends to reduce urinary phosphate excretion, so hypocalcemia and high phosphate can fit one mechanism. Severe magnesium depletion can both impair hormone release and limit the response to it. Calcium replacement alone may then have a short-lived effect, whereas treating the magnesium deficit addresses part of the cause.",
+        "page": 4,
+        "endPage": 5,
+        "example": "After neck surgery, a patient develops perioral tingling, low calcium, high phosphate, and low parathyroid hormone. The combination ties the calcium fall and phosphate retention to loss of parathyroid hormone action."
+      }
+    ],
+    "case": {
+      "prompt": "Repeated measurements show mild hypercalcemia, a parathyroid hormone value within the reference range, low urinary calcium, and a similarly affected parent. Which diagnosis best explains the pattern?",
+      "choices": [
+        "Familial hypocalciuric hypercalcemia",
+        "PTH-related peptide secretion from malignancy",
+        "Vitamin D intoxication"
+      ],
+      "answer": 0,
+      "explanation": "Parathyroid hormone should fall with hypercalcemia, so a normal-range result can be inappropriately high. A familial pattern and low urinary calcium favor altered calcium sensing. The other mechanisms usually suppress parathyroid hormone.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Read calcium and parathyroid hormone together",
+      "columns": [
+        "Calcium",
+        "Hormone response",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "High",
+          "Not suppressed",
+          "Parathyroid-dependent hypercalcemia"
+        ],
+        [
+          "High",
+          "Suppressed",
+          "Look for malignancy, vitamin D effects, or other nonparathyroid causes"
+        ],
+        [
+          "Low",
+          "Inappropriately low",
+          "Hypoparathyroidism or impaired secretion such as severe magnesium depletion"
+        ],
+        [
+          "Low",
+          "Elevated",
+          "Compensatory response to vitamin D deficiency, renal disease, or resistance"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can pH change symptoms with little change in total calcium?",
+        "answer": "Higher pH increases binding to albumin and reduces free ionized calcium. The biologically active concentration can therefore fall while total calcium remains almost the same."
+      },
+      {
+        "prompt": "Why does very low urine calcium matter in a patient with mild familial hypercalcemia?",
+        "answer": "The calcium-sensing set point is altered in familial hypocalciuric hypercalcemia, so the kidneys conserve more calcium at a given blood calcium concentration."
+      }
+    ]
+  },
+  "58": {
+    "summary": "Classify acid–base disorders from pH, carbon dioxide, and bicarbonate, then use compensation, anion gap, and urine findings to expose mixed processes and clarify their causes.",
+    "focus": [
+      "anion gap",
+      "Winter formula",
+      "mixed acid–base disorder",
+      "urine chloride",
+      "renal tubular acidosis",
+      "respiratory acidosis"
+    ],
+    "topics": [
+      {
+        "title": "Identify the primary disturbance and test compensation",
+        "text": "The lungs regulate carbon dioxide and the kidneys regulate bicarbonate and net acid excretion. Interpret pH, carbon dioxide tension, and bicarbonate together. An abnormal compensatory response signals a second primary process. In metabolic acidosis, compare measured carbon dioxide with the expected range for the bicarbonate concentration. Respiratory disturbances have different acute and chronic bicarbonate responses because renal adaptation takes time. A near-normal pH can conceal clinically important opposing processes, so continue the analysis even when pH looks reassuring.\n\nFor metabolic acidosis, one useful estimate is expected arterial carbon dioxide tension in mmHg ≈ 1.5 times serum bicarbonate in mmol/L plus 8, with a range of about 2 mmHg on each side. A higher measured value signals too little ventilation for the metabolic state. A lower value signals a second process that increases ventilation. The comparison matters more than whether the measured value is within its usual reference range.",
+        "page": 1,
+        "endPage": 3,
+        "example": "Bicarbonate is 16 mmol/L and arterial carbon dioxide tension is 22 mmHg. The expected range is about 30–34 mmHg. Carbon dioxide is lower than compensation predicts, indicating concurrent respiratory alkalosis."
+      },
+      {
+        "title": "Calculate the gap and look for another disorder",
+        "text": "The serum anion gap estimates unmeasured anions and should be interpreted against the laboratory’s reference range and the albumin level. Hypoalbuminemia can mask a clinically important gap because albumin normally contributes to it. In a high-gap acidosis, compare the rise in the gap with the fall in bicarbonate. Their relative magnitudes can suggest another metabolic disturbance. Think about lactate, ketones, impaired renal clearance, and selected ingestions through the history and targeted testing. An osmolal gap can help frame a suspected ingestion, with interpretation dependent on timing.\n\nCalculate the gap as sodium minus the sum of chloride and bicarbonate. If an organic acid accumulates, bicarbonate buffers its hydrogen ions while the accompanying anion contributes to the gap. If bicarbonate is instead lost and chloride replaces it, the gap may remain normal. A low albumin concentration removes a background unmeasured anion, so a seemingly normal numerical gap can hide a pathologic increase.",
+        "page": 3,
+        "endPage": 7,
+        "example": "Sodium is 140 mmol/L, chloride 103 mmol/L, and bicarbonate 12 mmol/L. The anion gap is 25 mmol/L. This higher gap points toward an unmeasured anion as part of the acidosis."
+      },
+      {
+        "title": "Distinguish bicarbonate loss from impaired acid excretion",
+        "text": "Hyperchloremic metabolic acidosis can follow gastrointestinal bicarbonate loss or impaired renal handling of acid or bicarbonate. The urine anion gap can serve as an indirect clue to ammonium excretion under appropriate conditions. A negative value supports brisk ammonium excretion, whereas an inadequately negative or positive result may suggest a renal defect. Interpret urine pH and potassium with the clinical context when distinguishing renal tubular acidosis subtypes. Unmeasured urinary anions and other confounders can limit the surrogate’s accuracy.\n\nRenal ammonium is an important way to excrete acid. In gastrointestinal bicarbonate loss, functioning kidneys increase ammonium chloride excretion. Chloride then rises relative to urinary sodium and potassium and the urine anion gap, sodium plus potassium minus chloride, falls. Kidney disease or specific tubular defects can reduce that compensatory response. This indirect calculation helps when interpreted together with direct observations such as urine pH.",
+        "page": 7,
+        "endPage": 8,
+        "example": "Diarrhea produces hyperchloremic acidosis and the urine anion gap is negative. The result supports ammonium chloride excretion by functioning kidneys in response to the gastrointestinal bicarbonate loss, provided the surrogate is valid in that setting."
+      },
+      {
+        "title": "Analyze metabolic alkalosis through its maintenance",
+        "text": "Vomiting, diuretics, mineralocorticoid excess, potassium depletion, or a rise in bicarbonate after correction of hypercapnia can initiate or maintain alkalosis. Sustained alkalosis requires a reason the kidneys fail to excrete the excess bicarbonate. Assess extracellular volume and blood pressure and consider urine chloride. Low urine chloride can support chloride depletion, while an elevated value directs attention toward active diuretic exposure, renal salt wasting, or mineralocorticoid states depending on the rest of the examination and laboratory findings.\n\nLoss of gastric acid raises bicarbonate initially. Salt and chloride losses then reduce effective volume, increasing the kidney’s drive to reclaim sodium and limiting bicarbonate excretion. Potassium depletion further maintains alkalosis. Urine chloride is often low in this chloride-depleted setting. A patient still taking a diuretic can have higher urine chloride during the drug’s active interval, even while volume is reduced.",
+        "page": 8,
+        "endPage": 10
+      },
+      {
+        "title": "Explain respiratory patterns through ventilation",
+        "text": "Respiratory acidosis reflects carbon dioxide retention from insufficient alveolar ventilation relative to carbon dioxide production. Consider respiratory drive, neuromuscular function, chest wall mechanics, airways, and lung disease. Respiratory alkalosis comes from increased ventilation and can reflect hypoxemia, systemic illness, drugs, or other respiratory stimuli. In both disorders, determine whether the bicarbonate response suits the expected time course. An additional metabolic disorder or an acute deterioration atop a chronic disturbance can explain a mismatch.\n\nCarbon dioxide drives the respiratory change immediately. A person who acutely hypoventilates has had little time to increase renal acid excretion and retain bicarbonate. With chronic carbon dioxide retention, the kidneys have had time to raise bicarbonate more substantially. Comparing the measured response with the expected response can reveal acute deterioration in someone whose baseline carbon dioxide concentration was already high.",
+        "page": 10,
+        "endPage": 11
+      },
+      {
+        "title": "Distinguish the sources of a high anion gap",
+        "text": "A high gap identifies the presence of unmeasured anions but gives no direct measurement of which are present. Lactate can build up when production exceeds clearance in hypoperfusion or through other mechanisms. Ketoacids can accumulate in diabetic, alcohol-associated, or starvation contexts. Impaired renal function allows acids to accumulate, and certain drug or toxin exposures can introduce acid metabolites. History and targeted lactate, ketone, renal, and exposure assessments are more informative than relying on the gap alone.\n\nA normal or falling osmolar gap is insufficient to rule out an ingestion late in its course. The parent compound can be consumed while its metabolites accumulate. Isopropanol presents a different pattern, because its main metabolite acetone can cause ketosis without the expected high-gap acidemia. These distinctions illustrate why acid–base data help prioritize a differential but require a clinical timeline.",
+        "page": 4,
+        "endPage": 7,
+        "example": "After prolonged poor intake, a patient has high anion gap acidosis and detectable ketones. Interpret the ketones with glucose, history, and concurrent illness before attributing the gap to diabetic ketoacidosis."
+      }
+    ],
+    "case": {
+      "prompt": "A patient has bicarbonate 12 mmol/L and arterial carbon dioxide tension 40 mmHg. The expected compensatory carbon dioxide is approximately 26 mmHg. What does the higher measured value show?",
+      "choices": [
+        "Appropriate respiratory compensation",
+        "A concurrent respiratory acidosis",
+        "A concurrent respiratory alkalosis"
+      ],
+      "answer": 1,
+      "explanation": "In metabolic acidosis, ventilation should lower carbon dioxide. The measured value is higher than expected for this bicarbonate concentration, so respiratory acidosis is present even though the carbon dioxide value could look normal in isolation.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "What the measurements distinguish",
+      "columns": [
+        "Pattern",
+        "Characteristic relationship",
+        "Discriminating next step"
+      ],
+      "rows": [
+        [
+          "High-gap acidosis",
+          "Bicarbonate falls while unmeasured anions rise",
+          "Interpret gap with albumin and seek the responsible anion"
+        ],
+        [
+          "Normal-gap acidosis",
+          "Chloride rises relative to bicarbonate loss",
+          "Assess potassium and the renal ammonium response"
+        ],
+        [
+          "Metabolic alkalosis",
+          "Bicarbonate is elevated",
+          "Interpret urine chloride with volume, blood pressure, and drugs"
+        ],
+        [
+          "Respiratory disturbance",
+          "Carbon dioxide shifts first",
+          "Compare bicarbonate with acute or chronic compensation"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does a near-normal pH not exclude a severe disturbance?",
+        "answer": "An acidifying and an alkalinizing primary process can partly offset each other. Carbon dioxide, bicarbonate, compensation, and the gap can expose both processes."
+      },
+      {
+        "prompt": "How can an osmolar gap fall while the anion gap rises after some toxic alcohol exposures?",
+        "answer": "The parent compound contributes osmotically, while acidic metabolites contribute unmeasured anions. The balance shifts as metabolism proceeds, so timing changes the two measurements."
+      }
+    ]
+  },
+  "59": {
+    "summary": "Describe a skin lesion by its primary morphology, secondary change, distribution, and evolution, then choose a focused bedside technique or biopsy when the pattern remains uncertain.",
+    "focus": [
+      "primary lesions",
+      "skin morphology",
+      "distribution",
+      "diascopy",
+      "KOH preparation",
+      "skin biopsy"
+    ],
+    "topics": [
+      {
+        "title": "Find the primary lesion",
+        "text": "Start with the least altered representative lesion. A macule is flat, a papule is a small solid elevation, and a plaque is a broader elevated lesion. Vesicles and bullae contain fluid, whereas pustules contain purulent material. A wheal is transient edema. Scale, crust, erosions, ulceration, excoriation, lichenification, and scarring can arise secondarily. Calling every palpable or discolored area a rash loses the specific morphology that directs the differential and helps the next clinician reproduce the assessment.\n\nOne useful habit is to name the lesion before naming a diagnosis. Ask whether it is palpable, what material it contains, how deep it extends, and what has happened to the surface. Then look for repeated lesions at different stages. An older excoriated papule can look crusted regardless of its original cause. A fresh unaltered lesion supplies information that scratching or treatment has erased.",
+        "page": 1,
+        "endPage": 2,
+        "example": "Several plaques have thick scale and scratch marks, but nearby fresh lesions show elevated solid papules. Describing the papules as primary and the scale or excoriations as secondary preserves distinctions that a generic description of rash would lose."
+      },
+      {
+        "title": "Combine morphology with distribution",
+        "text": "Describe sites, symmetry, shape, grouping, and the relationship to extensor or flexural surfaces, skin folds, exposure, and acral areas. Inspect nails, scalp, and mucosa when relevant. The same morphology can have a different meaning in a dermatomal distribution, a symmetric extensor distribution, or a geometric contact pattern. Ask how lesions begin and evolve, since a brief wheal may look unremarkable between episodes while a persistent lesion with purpura or residual change points elsewhere. Compare representative examples in the chapter’s photographs.\n\nDistribution can point to a common pathogenesis when individual lesions are nonspecific. An irregular geometric edge suggests external contact, while a symmetric distribution can point toward an endogenous process or an exposure shared by both sides. State both positive and negative findings that change the differential. In a widespread eruption, for example, examination of mucosa and palms can be more informative than repeating the color description.",
+        "page": 2,
+        "endPage": 4,
+        "example": "An itchy eruption is limited to a rectangular area beneath a dressing. Its boundary adds information independent of redness or vesicles, making a contact-related process more plausible."
+      },
+      {
+        "title": "Recognize findings that change the stakes",
+        "text": "Palpable purpura suggests an inflammatory small-vessel process, while skin hemorrhage in a systemically ill patient may signal severe infection or another urgent disorder. Inspect for mucosal disease and rapidly progressive involvement when appropriate. A changing pigmented lesion with asymmetry, borders or colors that vary, or other concerning features calls for evaluation for melanoma. Exposure, systemic symptoms, medications, immune status, and previous treatments all change the interpretation of a morphology that might otherwise look familiar.\n\nPalpation and gentle pressure can separate findings that look similar in photographs. Blanching indicates that at least some of the color reflects mobile intravascular blood. Nonblanching red or purple color can reflect extravasation. When accompanied by palpability, pain, rapid progression, or systemic illness, the mechanism has implications beyond the skin. Likewise, a pigmented lesion’s evolution over time can be more informative than any single static picture.",
+        "page": 1,
+        "endPage": 4
+      },
+      {
+        "title": "Choose a diagnostic technique for the question",
+        "text": "A potassium hydroxide preparation can demonstrate fungal structures in appropriate scrapings. A Wood lamp can clarify certain pigmentary findings or infections, depending on the condition under consideration. Diascopy assesses whether pressure causes a lesion to blanch, helping separate intravascular erythema from extravasated blood. Dermoscopy can reveal patterns invisible to the naked eye, especially in pigmented lesions. Select the biopsy site and sampling technique according to lesion age, depth, and the need for ancillary testing. The most visibly altered area may be a poor sample if it has already ulcerated or been excoriated.\n\nMatch the test to what it can answer. Surface scrapings can demonstrate fungal structures but will not assess the depth of an inflammatory infiltrate. A biopsy can answer a depth or cellular-pattern question if the chosen lesion is fresh and representative. In suspected immunobullous disease the sample for immunologic studies may come from skin adjacent to the lesion, while routine microscopy can use a separate lesional specimen.",
+        "page": 4,
+        "endPage": 6,
+        "example": "Fine scale is scraped from the active edge of an annular lesion. Potassium hydroxide clears keratin from the preparation so fungal structures, if present, become easier to see."
+      }
+    ],
+    "case": {
+      "prompt": "The examiner presses a transparent slide against a purple macule. Its color persists despite pressure. What physical finding does this support?",
+      "choices": [
+        "Blood outside the vessels",
+        "Vasodilation without hemorrhage",
+        "A fluid-filled epidermal lesion"
+      ],
+      "answer": 0,
+      "explanation": "Vascular erythema generally blanches when blood is displaced by pressure. Extravasated blood stays in the tissue, producing the persistent color characteristic of purpura.",
+      "page": 6
+    },
+    "comparison": {
+      "title": "Morphology and what it tells you",
+      "columns": [
+        "Finding",
+        "Physical distinction",
+        "Example of reasoning"
+      ],
+      "rows": [
+        [
+          "Macule",
+          "Flat change of color",
+          "Decide whether the discoloration blanches"
+        ],
+        [
+          "Papule or plaque",
+          "Palpable solid elevation",
+          "Use width, contour, and scale to refine the description"
+        ],
+        [
+          "Vesicle or bulla",
+          "Fluid-filled cavity",
+          "Document blister roof, distribution, and mucosa"
+        ],
+        [
+          "Wheal",
+          "Transient elevation from dermal edema",
+          "Ask how long an individual lesion lasts"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why seek a fresh lesion during examination?",
+        "answer": "Secondary change can obscure the primary structure. A fresh lesion makes it easier to identify the process that initiated the eruption."
+      },
+      {
+        "prompt": "Why is the distribution part of the diagnosis?",
+        "answer": "Distribution can reflect exposures, anatomy, or the biology of a disease. A symmetric flexural eruption and a geometric eruption can share morphology yet imply different mechanisms."
+      }
+    ]
+  },
+  "60": {
+    "summary": "Use morphology and distribution to distinguish eczema, papulosquamous disease, skin infection, acne, and rosacea, then connect each diagnosis to the mechanism that guides treatment.",
+    "focus": [
+      "atopic dermatitis",
+      "psoriasis",
+      "contact dermatitis",
+      "cellulitis",
+      "acne vulgaris",
+      "rosacea"
+    ],
+    "topics": [
+      {
+        "title": "Find the pattern of dermatitis",
+        "text": "Atopic dermatitis commonly combines itch and dry skin with eczematous lesions whose distribution changes with age. Acute lesions can weep or vesiculate, while repeated scratching produces thickened or lichenified skin. Barrier repair and anti-inflammatory treatment address different components of the disease. Contact dermatitis instead calls for an exposure map. Irritant dermatitis reflects direct injury, and allergic contact dermatitis is a delayed immune response best investigated by patch testing when indicated. Hand disease can combine exposure, atopy, and dyshidrotic vesicles, making a single label incomplete.\n\nAn impaired epidermal barrier allows irritation and increases water loss, which can set up a cycle of itch, scratching, and further injury. The history can separate that ongoing susceptibility from a new exposure. An eruption that repeatedly matches the area touched by a product suggests contact dermatitis. Allergic contact dermatitis requires sensitization, whereas irritant damage can occur on first exposure if the dose and contact are sufficient.",
+        "page": 1,
+        "endPage": 4,
+        "example": "An atopic patient develops sharply localized dermatitis under a watch strap. The atopic background does not explain the distribution by itself. Consider contact exposure and whether patch testing would clarify allergic sensitization."
+      },
+      {
+        "title": "Differentiate localized forms of eczema",
+        "text": "Coin-shaped plaques suggest nummular eczema, while dry skin with superficial fissuring suggests asteatotic eczema. Lower leg dermatitis with edema, pigmentary change, and venous disease supports stasis dermatitis and may coexist with ulceration. Seborrheic dermatitis instead favors the scalp, eyebrows, nasolabial folds, and other sebaceous areas, often with greasy scale. Knowing where the lesion occurs helps distinguish superficially similar conditions and directs management toward skin hydration, control of venous edema, or antifungal and anti-inflammatory approaches as appropriate.\n\nThese disorders share eczematous inflammation but different initiating conditions. In an older patient with dry fissured lower legs, barrier restoration targets the mechanism. If swelling, varicosities, and brown discoloration accompany the eczema, longstanding venous hypertension changes the approach. A greasy scalp or nasolabial eruption raises a different question because its location and scale are characteristic of seborrheic dermatitis.",
+        "page": 4,
+        "endPage": 5
+      },
+      {
+        "title": "Compare papulosquamous disorders",
+        "text": "Psoriasis often presents with sharply demarcated plaques and scale on the scalp or extensor surfaces. Nail involvement and inflammatory joint symptoms help define disease burden. Topical treatment, phototherapy, and systemic therapy address different severities and patterns. Lichen planus often presents as pruritic, flat-topped violaceous papules and may affect mucosa. Pityriasis rosea frequently begins with a herald patch followed by an eruption aligned with skin cleavage lines. If scale and distribution are atypical, consider mimics rather than relying on color alone.\n\nLook past the presence of scale and examine its location and relationship to the lesion’s edge. A sharply defined persistent extensor plaque favors psoriasis. A first larger patch followed by a symmetric eruption along cleavage lines points toward pityriasis rosea. Plaque psoriasis can have an important extracutaneous component, which is why joint symptoms and nails deserve attention even when the skin area seems limited.",
+        "page": 5,
+        "endPage": 7,
+        "example": "Scaly extensor plaques occur with nail pitting and new prolonged morning joint stiffness. The distribution supports psoriasis, and the nail and joint findings prompt assessment beyond the visible plaque."
+      },
+      {
+        "title": "Distinguish cutaneous infections by depth and distribution",
+        "text": "Impetigo is superficial and can form crusts or bullae. Ecthyma extends more deeply and ulcerates, while furuncles begin in hair follicles. Erysipelas generally produces a more sharply demarcated plaque than deeper cellulitis. Tinea versicolor produces fine scale with variable pigmentation, and bedside microscopy can support the diagnosis. Grouped vesicles suggest herpes simplex or varicella-zoster virus. Recurrence at the same site and a dermatomal distribution with pain favor different causes and guide testing and treatment.\n\nDistinguish a bacterial process involving the surface from one involving deeper tissue because the extent changes the clinical risk. In a painful ulcer with a firmly adherent crust, the depth favors ecthyma over superficial impetigo. An expanding warm erythematous plaque requires assessment of the surrounding tissue and systemic findings. Infection and dermatitis can coexist, particularly when fissures and scratching compromise the barrier.",
+        "page": 7,
+        "endPage": 9
+      },
+      {
+        "title": "Distinguish acne from rosacea",
+        "text": "Acne vulgaris develops in pilosebaceous units and includes open or closed comedones, inflammatory papules, pustules, and sometimes nodules that can scar. Treatment can address comedogenesis, inflammation, or both, with severity and scarring shaping the approach. Rosacea favors the central face and can present with flushing, persistent erythema, telangiectasia, inflammatory papules or pustules, and ocular involvement. Comedones are a useful discriminator because a papulopustular facial eruption can otherwise look similar, while ocular symptoms require separate attention.\n\nLook for the visual evidence of follicular plugging before calling an eruption acne. An open comedo has a visible dark plug, while a closed comedo is a small covered elevation. In rosacea, recurrent flushing, persistent central erythema, and superficial vessels can precede inflammatory papules. These vascular findings and potential eye involvement are different clinical problems from preventing comedones and acne scars.",
+        "page": 9,
+        "endPage": 10,
+        "example": "Central facial papules occur alongside prominent flushing and visible superficial vessels, and repeated examination finds no comedones. These features favor rosacea rather than inflammatory acne."
+      }
+    ],
+    "case": {
+      "prompt": "A patient has facial papules and pustules, recurrent flushing with heat, and visible central facial telangiectasia. Which additional feature would instead favor acne vulgaris?",
+      "choices": [
+        "Persistent central facial erythema",
+        "Ocular irritation",
+        "Open and closed comedones"
+      ],
+      "answer": 2,
+      "explanation": "Comedones reflect follicular obstruction and strongly favor acne vulgaris. Central erythema, flushing, telangiectasia, and ocular symptoms fit different manifestations of rosacea.",
+      "page": 9
+    },
+    "comparison": {
+      "title": "Common skin disorders with overlapping appearances",
+      "columns": [
+        "Finding",
+        "Clue that favors it",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Atopic dermatitis",
+          "Pruritus, xerosis, age-related distribution",
+          "Address barrier dysfunction and inflammation"
+        ],
+        [
+          "Allergic contact dermatitis",
+          "Exposure-linked delayed eruption",
+          "Identify and avoid the sensitizing contact"
+        ],
+        [
+          "Psoriasis",
+          "Sharply outlined extensor plaques with scale",
+          "Assess nails and possible joint disease"
+        ],
+        [
+          "Rosacea",
+          "Central flushing and telangiectasia",
+          "Assess ocular symptoms and distinguish from comedonal acne"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is patch testing relevant to allergic rather than all contact dermatitis?",
+        "answer": "It probes delayed immune sensitization to specific substances. Direct irritant injury can occur without such sensitization."
+      },
+      {
+        "prompt": "Why ask about joint symptoms with only a few psoriasis plaques?",
+        "answer": "Musculoskeletal involvement can be clinically important independently of the amount of visibly affected skin."
+      }
+    ]
+  },
+  "61": {
+    "summary": "Read cutaneous findings as patterns that can reveal systemic disease, while using morphology and associated findings to separate common skin-limited causes from conditions requiring broader investigation.",
+    "focus": [
+      "erythroderma",
+      "acanthosis nigricans",
+      "dermatomyositis",
+      "xanthomas",
+      "purpura",
+      "cutaneous metastases"
+    ],
+    "topics": [
+      {
+        "title": "Recognize systemic clues in scaling and hair loss",
+        "text": "Papulosquamous lesions range from common primary conditions to drug eruptions, infection, and other systemic disorders. Erythroderma can result from a preexisting dermatosis, medications, or cutaneous lymphoma. Extensive redness and scale can themselves impair thermoregulation and fluid balance. In alopecia, first distinguish scarring from nonscarring disease, then use the distribution, prior illness, medication exposure, and accompanying skin or systemic findings to narrow the cause. The chapter’s tables organize these differential diagnoses around the feature you can observe at the bedside.\n\nGeneralized redness may look like a simple extension of limited dermatitis, but the amount of involved skin changes physiology. Loss of normal barrier and temperature control can be clinically significant. Review how the eruption began and which medication or systemic symptoms preceded it. Prior plaques, longstanding itch, new drug exposure, lymph node enlargement, or failure to improve can redirect investigation toward very different diagnoses.",
+        "page": 1,
+        "endPage": 4,
+        "example": "A patient with diffuse erythema and scale has no history of psoriasis or eczema and recently began a medication. Widespread involvement requires assessment for its physiologic effects while timing and associated findings guide investigation of the cause."
+      },
+      {
+        "title": "Interpret configurations, pustules, and superficial vessels",
+        "text": "Annular or figurate lesions require attention to the active edge, scale, site, and evolution. Some patterns reflect a local process, while others point toward disorders such as lupus or reactive erythemas. A sudden acneiform or pustular eruption broadens the differential to drugs, folliculitis, and inflammatory disease, depending on context. Telangiectasias can be incidental or indicate systemic disease. Their number, site, and association with findings such as mucosal bleeding, sclerosis, or signs of chronic liver disease help determine whether further evaluation is warranted.\n\nA figurate pattern is one whose rings, arcs, or advancing border give geometric clues to how lesions develop. Scale at the edge of an annular plaque suggests a process advancing at the margin, although the differential remains broad. Evaluate pustules alongside their relation to hair follicles and the timing of drug exposure. Telangiectasias deserve an assessment of location and accompanying signs rather than an inference based on number alone.",
+        "page": 3,
+        "endPage": 6
+      },
+      {
+        "title": "Follow changes in skin color",
+        "text": "Hypopigmentation and depigmentation are separate observations with different differentials. Pattern, degree of pigment loss, and accentuation under a Wood lamp can help distinguish common localized causes from broader disorders. Hyperpigmentation may reflect changes in melanin, pigment deposited from other sources, or postinflammatory change. Location helps discriminate possibilities. Diffuse darkening of mucosa and palmar creases raises a different question from velvety flexural thickening, and both differ from patchy discoloration associated with drugs, sunlight, or preceding inflammation.\n\nFor light lesions, establish whether melanin is reduced or absent and whether scale suggests a superficial infection. With darkening, compare sun-protected and sun-exposed skin and inspect mucosa, scars, and creases if systemic disease is possible. A flexural texture change is distinct from an isolated color change. Velvety thickening supports acanthosis nigricans and directs attention to the timing, extent, and associated metabolic or systemic findings.",
+        "page": 6,
+        "endPage": 9,
+        "example": "Dark velvety plaques in neck folds differ from flat brown macules left after an eruption. The first pattern suggests acanthosis nigricans and illustrates why texture and location help interpret color."
+      },
+      {
+        "title": "Assess bullae, exanthems, and angioedema",
+        "text": "Depth and fragility, distribution, and mucosal involvement help classify vesicles or bullae. In an exanthem, combine the sequence of fever and rash with exposure history, medicines, and the tempo of progression. Transient itchy wheals suggest urticaria, while deeper swelling is typical of angioedema. Angioedema without wheals can indicate a bradykinin-mediated process in the right context, including an inherited disorder or a reaction to specific medication classes. A lesion that persists, hurts, or leaves purpura raises other possibilities.\n\nPart of the evaluation is to determine how long one lesion persists. Wheals typically resolve or move over hours, unlike papules or plaques that remain fixed for days. Deep edema can threaten the airway even without widespread surface lesions. If the lesions are painful, linger, and leave purpura, reconsider the urticarial label because sustained vessel injury produces a different clinical course.",
+        "page": 9,
+        "endPage": 12,
+        "example": "An apparent wheal lasts more than a day and leaves bruiselike discoloration. That course should prompt reconsideration of ordinary urticaria and evaluation for an alternative process such as urticarial vasculitis."
+      },
+      {
+        "title": "Read papules and nodules with their context",
+        "text": "Color provides a useful initial index for papulonodular lesions but requires correlation with texture, depth, distribution, and other findings. Yellow lesions may suggest lipid deposits. Violaceous or red-brown lesions can reflect inflammatory, vascular, infiltrative, or malignant processes. A firm new nodule in a patient with a known cancer or other concerning signs can justify biopsy for possible cutaneous metastasis. The chapter’s color-grouped tables show several different mechanisms that can produce a similar hue, so histology and history may be necessary.\n\nPalpation distinguishes superficial papules from deposits or infiltrates deeper in the dermis and subcutis. A yellow papule can suggest lipid deposition, but color alone does not tell you whether there is an underlying lipid disorder. The character and location of lesions such as xanthomas help select additional tests. With firm unexplained nodules, particularly new ones in a patient with malignancy, biopsy can supply the diagnosis that color and palpation cannot.",
+        "page": 12,
+        "endPage": 16
+      },
+      {
+        "title": "Use the pattern of purpura and ulcers",
+        "text": "Nonblanching lesions can result from platelet disorders, vessel injury, coagulopathy, or vascular occlusion. Size, palpability, anatomic pattern, and systemic symptoms help distinguish the mechanisms. Painful retiform lesions can represent a different vascular process than small dependent palpable purpura. Mucocutaneous ulcers also span inflammatory disease, infection, and malignancy. Assess number, recurrence, genital or ocular findings, and systemic illness when selecting tests. The chapter ends by using the combination of fever and rash to prioritize systemic causes.\n\nSeparate vessel leakage from vessel blockage when describing purpura. An inflammatory small-vessel eruption may feel raised and favor dependent sites, whereas angular, branching, or netlike lesions suggest compromised blood flow. In mucocutaneous ulcers, ask if episodes recur with ocular inflammation, fever, or genital disease rather than relying on the appearance of a single erosion. Accompanying findings can help unify lesions that would otherwise seem unrelated.",
+        "page": 15,
+        "endPage": 18,
+        "example": "New palpable purpura on both lower legs appears with fever and joint pain. Palpability and systemic symptoms make this a possible systemic vascular process rather than a color change to document and ignore."
+      },
+      {
+        "title": "Use the hair, nail, and mucosal findings to test a systemic hypothesis",
+        "text": "Hair loss first divides into scarring and nonscarring patterns. A scarred area suggests destruction of follicles and changes the urgency of identifying active inflammation. In nonscarring loss, distribution and timing matter. Diffuse shedding after a systemic stress is a different pattern from localized loss or hair thinning with specific accompanying skin changes. Looking at the scalp itself is essential because the patient’s description of shedding cannot reveal scarring.\n\nThe same principle applies to mucosal lesions. Record whether a patient has a single persistent ulcer or repeated flares, then ask about genital, ocular, and systemic features. A persistent lesion requires a local differential, while a recurring pattern involving several sites can support a systemic disorder. Microscopy, biopsy, or laboratory evaluation then follows the phenotype rather than the presence of ulceration alone.",
+        "page": 3,
+        "endPage": 17,
+        "example": "Recurrent oral and genital ulceration with episodes of eye inflammation suggests a pattern spanning several organs. The recurrence and associated symptoms provide more diagnostic information than the appearance of one mouth ulcer."
+      }
+    ],
+    "case": {
+      "prompt": "A patient with recurrent abrupt facial swelling has no wheals or itch. Several relatives describe similar episodes. Which mechanism is most worth investigating?",
+      "choices": [
+        "A dominant comedonal process",
+        "Bradykinin-mediated angioedema",
+        "Postinflammatory pigment deposition"
+      ],
+      "answer": 1,
+      "explanation": "Angioedema without accompanying wheals can point toward a bradykinin mechanism. A family history of similar episodes further raises suspicion of hereditary angioedema and supports targeted evaluation.",
+      "page": 11
+    },
+    "comparison": {
+      "title": "Cutaneous clues with different diagnostic directions",
+      "columns": [
+        "Finding",
+        "Feature to examine",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Erythroderma",
+          "Extent, temperature, prior rash and drug history",
+          "A widespread eruption can impair thermoregulation and indicate several underlying diseases"
+        ],
+        [
+          "Acanthosis nigricans",
+          "Velvety texture and flexural distribution",
+          "Suggests a characteristic pigment-and-texture pattern"
+        ],
+        [
+          "Angioedema",
+          "Presence or absence of wheals",
+          "Helps distinguish likely mediators and guides targeted evaluation"
+        ],
+        [
+          "Palpable purpura",
+          "Raised nonblanching lesions",
+          "Suggests vascular inflammation in context"
+        ],
+        [
+          "Firm nodules",
+          "Onset, depth, and associated disease",
+          "Biopsy may distinguish an infiltrate from metastasis"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "How can lesion duration separate urticaria from a mimic?",
+        "answer": "A wheal is transient edema. Fixed lesions that persist and leave purpura suggest more durable tissue or vascular injury."
+      },
+      {
+        "prompt": "Why does the examiner care about texture in a pigmented lesion?",
+        "answer": "Texture distinguishes a surface or infiltrative process from discoloration alone. That changes both the differential and the appropriate testing."
+      }
+    ]
+  },
+  "62": {
+    "summary": "Link blister architecture and immunofluorescence to the level of skin separation, then recognize the cutaneous patterns that can reveal systemic autoimmune disease before other manifestations appear.",
+    "focus": [
+      "pemphigus",
+      "bullous pemphigoid",
+      "dermatitis herpetiformis",
+      "direct immunofluorescence",
+      "cutaneous lupus",
+      "Gottron papules"
+    ],
+    "topics": [
+      {
+        "title": "Understand the plane of a pemphigus blister",
+        "text": "Pemphigus results from loss of cohesion between epidermal keratinocytes. In pemphigus vulgaris, flaccid bullae rupture easily, so painful erosions may dominate the examination. Oral lesions may precede conspicuous skin disease. Pemphigus foliaceus produces more superficial crusted or scaly lesions and generally spares mucosa. Intercellular immunoglobulin deposition supports this family of diagnoses. Severe persistent mucositis with a polymorphous eruption raises concern for paraneoplastic pemphigus, in which the associated neoplasm is part of the clinical evaluation.\n\nThe distribution of the target adhesion proteins helps explain why skin and mucosa can differ. In pemphigus vulgaris, antibodies can disrupt adhesion in mucosa where other molecules provide less backup. The epidermal split leaves a thin roof, so erosions are common at examination. When obtaining diagnostic tissue, separate the question of where the split occurs from the question of where immune deposits are located.",
+        "page": 1,
+        "endPage": 3,
+        "example": "An oral erosion persists and a few flaccid skin bullae rupture during examination. The friable roof suggests loss of epidermal cohesion. Intercellular staining would favor pemphigus vulgaris."
+      },
+      {
+        "title": "Compare subepidermal autoimmune blistering disorders",
+        "text": "Bullous pemphigoid typically causes intense pruritus followed by tense blisters, because separation occurs below the epidermis and leaves a stronger roof. Direct immunofluorescence characteristically shows linear deposition along the basement membrane zone. Pemphigoid gestationis presents in the pregnancy or postpartum context. Mucous membrane pemphigoid can scar at involved mucosal sites, making ocular and other high-risk locations especially important. Linear IgA disease and epidermolysis bullosa acquisita can resemble pemphigoid clinically, and immunopathology helps separate disorders that share the same blister plane.\n\nEven tense blisters share a broad differential. Linear immune deposits at the basement membrane indicate that the target is near the junction of epidermis and dermis, but the immunoglobulin pattern, specific target, and clinical distribution refine the classification. Scarring of ocular or other mucous membranes matters because it can cause disability independent of the total skin area involved.",
+        "page": 3,
+        "endPage": 5,
+        "example": "An older patient has tense bullae and extensive itch, while another has recurrent ocular inflammation with scarring. Both can have basement membrane autoimmunity, but the mucosal distribution demands evaluation for a distinct phenotype."
+      },
+      {
+        "title": "Recognize dermatitis herpetiformis",
+        "text": "Grouped, intensely itchy lesions favor extensor surfaces such as elbows, knees, and buttocks. Patients can excoriate vesicles before evaluation, leaving papules and crusts that obscure the original morphology. Granular IgA deposition on direct immunofluorescence is a characteristic clue. The disease is associated with gluten-sensitive enteropathy even when gastrointestinal symptoms are not prominent. Dapsone can improve the eruption quickly, while a gluten-free diet addresses the underlying association and has benefits that are distinct from rapid symptom control.\n\nIn direct immunofluorescence, a specimen is examined for the pattern of immune deposits already bound in tissue. Granular deposits of immunoglobulin A support dermatitis herpetiformis in the right setting. This explains why biopsy for immunofluorescence is useful when scratching has destroyed visible vesicles. Persistent absence of abdominal symptoms does not undermine the skin–gut link or the value of addressing gluten sensitivity.",
+        "page": 4,
+        "endPage": 5,
+        "example": "Intensely itchy grouped excoriations occur over elbows and knees. Few actual blisters remain, but granular immunoglobulin A on a correctly selected biopsy can identify dermatitis herpetiformis despite the altered surface."
+      },
+      {
+        "title": "Connect the skin examination to systemic autoimmune disease",
+        "text": "Dermatomyositis produces clues such as Gottron papules and a heliotrope eruption, with muscle involvement varying by phenotype. Evaluate systemic associations, including lung disease or malignancy when appropriate. Acute, subacute, and chronic cutaneous lupus have different morphologies and systemic associations. Discoid lesions can scar and cause permanent alopecia. In sclerosis, Raynaud phenomenon, acral tightening, and telangiectasia support systemic sclerosis in context. Morphea produces localized skin sclerosis with a different pattern of extracutaneous risk, so distribution and associated findings matter.\n\nDistinctive skin lesions can precede weakness or accompany disease with minimal apparent muscle involvement. Recognizing them should prompt questions about weakness, swallowing, breathing, and other associated disease. In lupus, use morphology, distribution, and scarring to distinguish cutaneous subtypes instead of treating a positive screening antibody as a complete diagnosis. In a patient with sclerosis, the presence of vascular symptoms and internal-organ findings helps separate systemic disease from localized lesions.",
+        "page": 5,
+        "endPage": 8
+      }
+    ],
+    "case": {
+      "prompt": "An older patient has months of itch followed by tense bullae on the trunk and extremities. Direct immunofluorescence shows linear basement membrane zone staining. Which disorder best fits?",
+      "choices": [
+        "Pemphigus vulgaris",
+        "Dermatitis herpetiformis",
+        "Bullous pemphigoid"
+      ],
+      "answer": 2,
+      "explanation": "Bullous pemphigoid causes a subepidermal split with a relatively durable blister roof and linear basement membrane zone deposits. Pemphigus vulgaris more often yields flaccid bullae and intercellular staining, while dermatitis herpetiformis typically shows granular IgA deposition.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Blistering disorders at the bedside and microscope",
+      "columns": [
+        "Disorder",
+        "Typical clue",
+        "Immunopathologic clue"
+      ],
+      "rows": [
+        [
+          "Pemphigus vulgaris",
+          "Flaccid blisters or oral erosions",
+          "Intercellular epidermal deposits"
+        ],
+        [
+          "Bullous pemphigoid",
+          "Tense pruritic bullae",
+          "Linear basement membrane zone deposits"
+        ],
+        [
+          "Dermatitis herpetiformis",
+          "Grouped excoriations or vesicles on extensor sites",
+          "Granular immunoglobulin A deposits"
+        ],
+        [
+          "Mucous membrane pemphigoid",
+          "Erosions with possible mucosal scarring",
+          "Basement membrane autoimmunity with mucosal phenotype"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why are blisters in pemphigus vulgaris more fragile?",
+        "answer": "The split lies within the epidermis, leaving a thinner roof than the full epidermal roof of a subepidermal blister."
+      },
+      {
+        "prompt": "Why can dermatitis herpetiformis be mistaken for a nonblistering disorder?",
+        "answer": "The intense itch leads patients to scratch off small vesicles. Excoriations can dominate the remaining examination."
+      }
+    ]
+  },
+  "63": {
+    "summary": "Pair the eruption’s morphology and severity with a medication timeline to distinguish common adverse skin reactions from severe syndromes that require prompt withdrawal and assessment.",
+    "focus": [
+      "drug eruption",
+      "DRESS",
+      "SJS",
+      "TEN",
+      "AGEP",
+      "fixed drug eruption"
+    ],
+    "topics": [
+      {
+        "title": "Distinguish immune reactions from other adverse effects",
+        "text": "Medication effects in the skin include predictable pharmacologic or toxic changes and immune reactions. Timing and morphology depend on mechanism. An immediate hypersensitivity pattern can include urticaria, angioedema, or anaphylaxis, while delayed immune reactions are often T-cell mediated and can range from a simple exanthem to life-threatening disease. Some tendencies vary by drug, ancestry, and specific variants in human leukocyte antigen (HLA) genes. A genetic association can inform care for selected exposures, but a medication timeline and examination remain essential for evaluating a current eruption.\n\nSeparate the drug’s pharmacologic action from an immune recognition event. A cytotoxic drug can injure epidermal cells because of its direct action, while a sensitized person can develop an immune eruption at a dose tolerated by others. Delay depends on the reaction and previous exposure. Recording when each dose was started or restarted carries more weight than assuming the newest listed prescription must be responsible.",
+        "page": 1,
+        "endPage": 4
+      },
+      {
+        "title": "Recognize nonimmune patterns and common eruptions",
+        "text": "Drug-related photosensitivity, pigmentary change, hair loss, and toxic erythema from chemotherapy can have recognizable clinical patterns. In the common morbilliform eruption, symmetric erythematous lesions often begin on the trunk and spread, with limited systemic disturbance. A fixed drug eruption recurs at the same site with reexposure and may leave residual hyperpigmentation. Allergic contact dermatitis follows an exposure pattern, while urticaria usually consists of transient wheals. Examine the mucosa and ask about systemic symptoms before classifying an eruption as uncomplicated.\n\nAn eruption called morbilliform consists of relatively small erythematous macules and papules that often merge. Appearance alone cannot tell you whether internal organs are involved, so assess the patient for fever, mucosal symptoms, pain, and unusual laboratory results. An intensely red patch returning at exactly the same site after the same exposure provides a different and unusually strong causality clue.",
+        "page": 5,
+        "endPage": 8,
+        "example": "A round dusky plaque at the same site after each intermittent medication dose repeatedly heals with residual pigmentation. Site-specific recurrence makes a fixed drug eruption more persuasive than a nonspecific drug exanthem."
+      },
+      {
+        "title": "Separate the severe cutaneous adverse reactions",
+        "text": "Drug reaction with eosinophilia and systemic symptoms (DRESS) can present after a comparatively long latency with fever, facial edema, hematologic changes, and internal organ involvement. Stevens–Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN) produce painful dusky lesions, mucosal injury, and epidermal detachment. Extent of detachment separates the clinical categories along this spectrum. Acute generalized exanthematous pustulosis (AGEP) instead features a sudden eruption of numerous small nonfollicular pustules, often with fever and neutrophilia. Timing and morphology aid early classification, but overlap and incomplete initial presentations make serial evaluation important when the patient is unwell.\n\nDrug reaction with eosinophilia and systemic symptoms can continue evolving after the first rash finding because organ injury may appear later. Stevens–Johnson syndrome and toxic epidermal necrolysis are distinguished along a continuum of epidermal injury and detachment. In acute generalized exanthematous pustulosis, a diffuse sudden pustular eruption tends to dominate instead. Treat competing diagnoses, such as infection, as questions that need assessment rather than expecting one early sign to establish the syndrome.",
+        "page": 8,
+        "endPage": 12,
+        "example": "Diffuse painful skin and erosions of the mouth and eyes develop after a new drug, with areas of epidermal detachment. Surface pain and mucosal injury raise concern for the Stevens–Johnson syndrome and toxic epidermal necrolysis spectrum."
+      },
+      {
+        "title": "Evaluate causality and preserve a usable medication record",
+        "text": "Document prescriptions, over-the-counter drugs, supplements, intermittent agents, and actual start and stop dates. Relate onset to the latency expected for the observed eruption, account for prior exposure, and consider alternate diagnoses. In a severe reaction, prompt recognition and withdrawal of suspected drugs are central, alongside assessment of organ and mucosal involvement. Later investigation may include selected tests. Rechallenge carries substantial risk after severe reactions. Record the specific phenotype and plausible culprit so future prescribing decisions are based on the actual reaction.\n\nBuild a timeline with actual ingestion and rash onset, accounting for previous courses, dose alterations, and each drug’s likely latency. Decide which associated signs were present before the eruption because this can separate infection or the original illness from drug effects. A reaction record should preserve timing, morphology, mucosal findings, and organ injury rather than using a broad allergy label that obscures clinically important differences.",
+        "page": 11,
+        "endPage": 14,
+        "example": "A patient starts two medicines on different dates and presents with a severe delayed eruption. Construct the individual timeline for both agents and compare the expected latency with the phenotype before deciding which drug is most likely."
+      }
+    ],
+    "case": {
+      "prompt": "Several weeks after starting an anticonvulsant, a patient develops fever, a widespread eruption, prominent facial edema, eosinophilia, and rising aminotransferases. Which pattern best fits?",
+      "choices": [
+        "DRESS",
+        "Uncomplicated morbilliform drug eruption",
+        "Fixed drug eruption"
+      ],
+      "answer": 0,
+      "explanation": "Delayed onset, facial edema, eosinophilia, and internal organ injury support drug reaction with eosinophilia and systemic symptoms. These systemic findings make an uncomplicated exanthem an inadequate explanation.",
+      "page": 8
+    },
+    "comparison": {
+      "title": "Distinguish key drug eruption patterns",
+      "columns": [
+        "Pattern",
+        "Dominant clinical clue",
+        "Why it matters"
+      ],
+      "rows": [
+        [
+          "Morbilliform exanthem",
+          "Symmetric macules and papules",
+          "Check for systemic or mucosal warning signs before judging severity"
+        ],
+        [
+          "Fixed drug eruption",
+          "Recurs at the same site on exposure",
+          "Location and recurrence strengthen causal attribution"
+        ],
+        [
+          "Drug reaction with eosinophilia and systemic symptoms",
+          "Facial edema, fever, and organ involvement",
+          "Laboratory and organ evaluation are central"
+        ],
+        [
+          "Stevens–Johnson syndrome or toxic epidermal necrolysis",
+          "Painful lesions, mucosal erosions, and detachment",
+          "Extent and progression determine severity"
+        ],
+        [
+          "Acute generalized exanthematous pustulosis",
+          "Rapid onset of widespread small nonfollicular pustules",
+          "Morphology and timing narrow the syndrome"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does a medication list without start dates have limited value?",
+        "answer": "Immune and nonimmune eruptions have different characteristic latencies. Timing relative to each exposure is needed to make an association plausible."
+      },
+      {
+        "prompt": "Why examine mucosa and ask about skin pain in a drug exanthem?",
+        "answer": "Mucosal injury and skin pain can reveal a severe epidermal process even when its early distribution resembles a simple widespread eruption."
+      }
+    ]
+  },
+  "64": {
+    "summary": "Relate ultraviolet wavelength and skin biology to sunburn, photoaging, and skin cancer, then use exposure patterns to distinguish phototoxic, photoallergic, and other photosensitivity disorders.",
+    "focus": [
+      "UV radiation",
+      "phototoxicity",
+      "photoallergy",
+      "porphyria",
+      "photoprotection",
+      "phototherapy"
+    ],
+    "topics": [
+      {
+        "title": "Separate UV-A and UV-B effects",
+        "text": "The skin is exposed to UV-A and UV-B after atmospheric filtering. UV-B contributes strongly to sunburn and direct photochemical DNA damage. UV-A penetrates deeper and can drive injury through oxidative processes, while both wavelengths contribute to longer-term damage. Melanin and the individual’s tendency to burn and tan affect the visible response and susceptibility. The chapter describes vitamin D synthesis as another effect of UV-B and distinguishes this pathway from the inflammatory and mutagenic consequences of ultraviolet exposure.\n\nWavelength is linked to both where radiation reaches and which molecules absorb it. Ultraviolet B is shorter-wave and has strong effects in the epidermis, where it can alter DNA and participate in the initial vitamin D photochemistry. Ultraviolet A penetrates farther on average and generates oxidative effects in deeper tissue, although the clinical effects of the two bands overlap.",
+        "page": 1,
+        "endPage": 3
+      },
+      {
+        "title": "Connect chronic exposure to skin change",
+        "text": "Photoaging involves changes in dermal structure, including altered collagen and accumulation of abnormal elastic material. UV-associated damage can also contribute to skin cancers through pathways that vary by tumor type. A history of cumulative or intermittent intense exposure has different implications by cancer subtype and body site, and skin assessment includes all risk factors. Examine suspicious lesions independently of the patient’s visible degree of photodamage. Pigment, inherited susceptibility, immunosuppression, and patterns of exposure all alter risk.\n\nRepeated injury alters connective tissue and accumulates mutations. Visible wrinkling or pigment change therefore reflects only part of the damage. Mutations can occur in skin that looks normal, and visible photodamage cannot tell you whether an individual lesion is malignant. The relevance of intermittent burns versus cumulative exposure depends on the tumor, so evaluate the patient’s exposure history and the lesion itself.",
+        "page": 2,
+        "endPage": 5,
+        "example": "An older patient has substantial wrinkling and mottled pigmentation from chronic sun exposure. A newly changing pigmented lesion still requires independent evaluation because the surrounding photodamage does not explain every lesion."
+      },
+      {
+        "title": "Distinguish phototoxicity from photoallergy",
+        "text": "Phototoxicity can occur when light activates a compound present in the skin, resulting in a dose-dependent exaggerated sunburn-like reaction on exposed sites. It does not require prior sensitization. Photoallergy is an acquired immune response and typically gives an eczematous eruption after the relevant light and chemical exposure, sometimes extending beyond exposed areas. Ask about drugs, topical agents, and plant contact together with timing and distribution. The same general complaint can reflect different exposure and immune mechanisms.\n\nPhototoxicity starts with a compound absorbing light and transferring energy that damages local tissue. Distribution can map directly to the contact area if the agent was applied to the skin. Photoallergy instead depends on an immune response to an altered antigen, so eczematous lesions can spread beyond the exact site exposed. Timing and an exposure map help separate these mechanisms even when both involve a medication or topical product.",
+        "page": 5,
+        "endPage": 6,
+        "example": "After touching plant material and then working in sunlight, a patient develops a patterned blistering eruption that later darkens. The distribution follows contact plus light, supporting a local phototoxic mechanism."
+      },
+      {
+        "title": "Recognize endogenous and idiopathic photosensitivity",
+        "text": "Polymorphous light eruption can recur after the first substantial exposures of a season. Solar urticaria instead tends to appear quickly as wheals. Photosensitive connective tissue disease may emerge with other systemic clues. Porphyrias have distinct presentations: some blister on exposed skin while erythropoietic protoporphyria can cause rapid, prominent pain. Timing, lesion morphology, whether covered areas are spared, and accompanying signs guide targeted serology, porphyrin studies, or phototesting. A deliberate history is often more discriminating than the simple fact that sunlight worsens symptoms.\n\nAsk what happens first after light exposure: immediate swelling, burning pain, or a later rash. Immediate transient wheals and persistent delayed lesions represent different pathways. In erythropoietic protoporphyria, accumulation of a heme pathway intermediate can cause pain at low exposure without the blistering expected in some other porphyrias. This makes the history of onset and sensation especially valuable when the visible findings are subtle.",
+        "page": 5,
+        "endPage": 8,
+        "example": "Minutes after light exposure, a patient develops wheals that soon recede after going indoors. The timing helps distinguish solar urticaria from an eruption that appears after a delay and persists."
+      },
+      {
+        "title": "Separate protection from prescribed phototherapy",
+        "text": "Photoprotection combines avoiding intense exposures, clothing, and appropriate broad-spectrum sunscreens. UV-A protection matters in conditions driven by longer wavelengths, and an exposure review may reveal a removable photosensitizer. Dermatologic phototherapy uses a defined wavelength and controlled dosing, including options such as narrow-band UV-B and psoralen plus UV-A for selected diseases. The administered radiation, monitoring, and expected response differ by modality. Prior exposure history and cumulative treatment risk influence selection and follow-up.\n\nSun protection has to fit the disease’s action spectrum, meaning the wavelengths that provoke it. A product judged mainly by protection from UV-B sunburn might not adequately address a predominantly UV-A reaction. Clothing, shade, and reducing exposure complement topical products. Prescribed light exposure can suppress inflammation in selected disorders, but the beneficial effect relies on controlled wavelengths and dosing.",
+        "page": 7,
+        "endPage": 8
+      }
+    ],
+    "case": {
+      "prompt": "Irregular streaks of blistering and later hyperpigmentation appear on exposed forearms after contact with plant sap during outdoor work. There was no prior reaction. What mechanism best explains this pattern?",
+      "choices": [
+        "An acquired photoallergic dermatitis",
+        "A phototoxic reaction to a plant compound",
+        "Solar urticaria"
+      ],
+      "answer": 1,
+      "explanation": "Plant furocoumarins can produce a phototoxic reaction when exposed to UV-A. The streaked configuration follows contact, and blistering with residual pigment is characteristic. It can occur without prior sensitization.",
+      "page": 6
+    },
+    "comparison": {
+      "title": "Photosensitivity patterns",
+      "columns": [
+        "Mechanism",
+        "Clinical pattern",
+        "Useful question"
+      ],
+      "rows": [
+        [
+          "Phototoxicity",
+          "Exaggerated sunburn-like change at exposed sites",
+          "Was a photosensitizing compound present?"
+        ],
+        [
+          "Photoallergy",
+          "Delayed eczematous eruption",
+          "Was there relevant prior contact or sensitization?"
+        ],
+        [
+          "Solar urticaria",
+          "Rapid wheals after exposure",
+          "How quickly do the lesions arise and fade?"
+        ],
+        [
+          "Erythropoietic protoporphyria",
+          "Prominent pain after exposure",
+          "Does pain occur with little visible blistering?"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can an eruption map to plant contact without prior sensitization?",
+        "answer": "A plant photosensitizer can absorb ultraviolet light and physically injure nearby tissue. This is phototoxicity rather than an acquired immune response."
+      },
+      {
+        "prompt": "Why distinguish depth of penetration from the wavelength that provokes a disease?",
+        "answer": "Depth helps explain tissue effects but does not identify the wavelengths a specific photosensitizer or disease responds to. The provoking spectrum determines appropriate protection or testing."
+      }
+    ]
+  },
+  "65": {
+    "summary": "Read the peripheral film in a consistent sequence, compare your findings with the automated count, and connect characteristic blood cell shapes with their plausible mechanisms.",
+    "focus": [
+      "peripheral smear",
+      "schistocytes",
+      "spherocytes",
+      "platelet clumping",
+      "Howell–Jolly bodies",
+      "Döhle bodies"
+    ],
+    "topics": [
+      {
+        "title": "Begin with the platelet estimate",
+        "text": "Review multiple representative fields and estimate platelet abundance, size, and granularity before examining the red and white cells. A smear estimate is approximate. A large discrepancy from the automated count calls for review of artifacts such as platelet clumping or cell fragments. Large platelets can occur when turnover is brisk or in inherited disorders, so size alone does not establish a diagnosis. Also check whether granule appearance is reproducible, since sample handling can alter the appearance of otherwise normal platelets.\n\nUse an area where red cells lie mostly separated and retain interpretable shape. Scan the slide more broadly for clumps because they may collect away from the area used for counting. Young platelets are often larger, so their presence can support increased turnover in the right setting. A consistent abnormal granule pattern is more persuasive than a change seen only in poorly prepared areas.",
+        "page": 1,
+        "example": "The analyzer reports a low platelet count, but several fields show clumps. The clumps can be counted as fewer particles even if the actual circulating count is adequate. Review sample quality before interpreting the reported count."
+      },
+      {
+        "title": "Assess red cell size, color, and production",
+        "text": "Compare typical red cells with a small lymphocyte when judging size and inspect central pallor for evidence of hypochromia. Iron deficiency can produce hypochromic microcytes. An automated mean corpuscular volume is an average and can hide two cell populations. Red cell distribution width and the direct film can expose variation in cell size that the mean misses. Larger bluish cells can represent polychromatophilia from younger red cells, while larger oval cells suggest a different maturation process.\n\nRed cell distribution width describes how spread out red cell sizes are. A wide range can make a mean look misleadingly ordinary when small and large populations offset each other. In iron deficiency, progressive restriction of hemoglobin synthesis favors smaller and less fully hemoglobinized cells. A polychromatophilic population, by contrast, suggests release of younger red cells and should be interpreted with the reticulocyte count.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient has an apparently normal average red cell volume. The film reveals both small pale cells and large cells. The mean concealed the two populations, so evaluate for more than one process."
+      },
+      {
+        "title": "Read abnormal shapes as mechanisms and clues",
+        "text": "Spherocytes lack central pallor and can reflect membrane loss. Fragmented red cells suggest mechanical injury and require clinical correlation with settings such as a damaged valve or microangiopathy. Target cells have a central area of staining surrounded by pallor and a peripheral rim. Also distinguish sickle cells, elliptocytes, and cells with irregular versus regularly spaced projections. Rouleaux forms stacks, whereas agglutinated red cells form irregular clumps. The chapter’s comparative images let you practice naming the shape before assigning a disease.\n\nSpherocytes shrink their surface area relative to their volume, making the usual central clearing disappear. Mechanical shear produces irregular fragments rather than smooth round cells. Small numbers of abnormal forms can occur for different reasons, so judge the extent and the presence of other features. Fragments with thrombocytopenia and signs of hemolysis create a different clinical question from a few fragments in a person with a prosthetic valve.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A patient with anemia and a low platelet count has many irregular red cell fragments. The combined pattern supports investigating microangiopathic hemolysis more strongly than small pale cells alone would."
+      },
+      {
+        "title": "Look for inclusions and review leukocytes",
+        "text": "Howell–Jolly bodies are nuclear remnants and can indicate absent or impaired splenic function. Basophilic stippling is a different pattern, while Heinz bodies require a suitable supravital preparation. Teardrops with nucleated red cells can support marrow infiltration or fibrosis in context. In leukocytes, inspect nuclear segmentation and granules. Döhle bodies can accompany reactive neutrophil changes. Pelger–Hüet morphology shows hyposegmentation, and giant granules evoke a granule disorder. Confirm whether a finding is widespread, because isolated unusual cells can mislead.\n\nNuclear shape and cytoplasmic changes can separate maturation, inflammation, and inherited functional defects. A neutrophil with altered granules and a cytoplasmic inclusion in an acutely ill patient may represent a reactive change. Repeated odd forms in multiple lineages raise concern for a broader marrow process. Normal lymphocytes, monocytes, eosinophils, and basophils have distinctive baseline appearances, making normal comparisons an important part of review.",
+        "page": 4,
+        "endPage": 6
+      },
+      {
+        "title": "Distinguish look-alike red cell arrangements and inclusions",
+        "text": "Rouleaux describes linear stacks that resemble coins. Altered plasma proteins can favor orderly stacking. Agglutination instead produces irregular clumps, and the pattern can affect automated red cell measurements as well as film interpretation. Identify the arrangement at low power, then confirm that it persists where the preparation is thin enough for assessment.\n\nAn inclusion requires separate interpretation. A Howell–Jolly body is a discrete remnant of nuclear material, normally removed during passage through the spleen. Basophilic stippling consists of multiple small granules instead. Heinz bodies are precipitated hemoglobin and are best demonstrated with a suitable supravital stain. Counting or describing inclusions without identifying their pattern misses the distinctions that make the film clinically useful. In the report, describe the pattern and its prevalence, since an occasional inclusion and a widespread population imply different questions.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A smear contains irregular red cell clumps and the automated indices look implausible. Distinguish agglutination from orderly rouleaux and consider analyzer interference before assigning the patient a true macrocytic disorder."
+      }
+    ],
+    "case": {
+      "prompt": "An automated platelet count is unexpectedly low. The smear shows many clusters of platelets with normal-appearing individual platelets. What best explains the discrepancy?",
+      "choices": [
+        "A microangiopathic process",
+        "A counting artifact caused by platelet clumping",
+        "Isolated impairment of marrow platelet production"
+      ],
+      "answer": 1,
+      "explanation": "Platelet clumps may not be counted as individual platelets by the automated analyzer. The film identifies a potential spurious result that should be resolved before concluding the patient has true thrombocytopenia.",
+      "page": 1
+    },
+    "comparison": {
+      "title": "Peripheral blood film patterns",
+      "columns": [
+        "Finding",
+        "Morphology",
+        "Reasoning clue"
+      ],
+      "rows": [
+        [
+          "Spherocyte",
+          "Round dense cell without central pallor",
+          "Loss of membrane area relative to volume"
+        ],
+        [
+          "Fragment",
+          "Irregular remnant of a red cell",
+          "Mechanical disruption, interpreted with platelets and hemolysis"
+        ],
+        [
+          "Target cell",
+          "Central staining surrounded by a pale ring",
+          "Relatively increased membrane area, with several possible causes"
+        ],
+        [
+          "Howell–Jolly body",
+          "Small nuclear remnant within a red cell",
+          "Reduced splenic filtering in the right context"
+        ],
+        [
+          "Platelet clumps",
+          "Groups of platelets",
+          "Potential spurious automated thrombocytopenia"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why view the film when the mean cell volume is normal?",
+        "answer": "An average can hide concurrent small and large red cell populations. The film reveals heterogeneity that a single reported mean cannot show."
+      },
+      {
+        "prompt": "Why compare a round red cell without central pallor with a fragment?",
+        "answer": "The appearances imply different mechanisms: membrane surface loss versus mechanical breakup. They generate different differentials even if both occur with hemolysis."
+      }
+    ]
+  },
+  "66": {
+    "summary": "Determine whether anemia reflects inadequate production, defective maturation, or red cell loss, then apply the same physiology to distinguish clonal erythrocytosis from secondary increases.",
+    "focus": [
+      "reticulocyte production index",
+      "microcytosis",
+      "anemia of inflammation",
+      "hemolysis",
+      "polycythemia vera",
+      "JAK2"
+    ],
+    "topics": [
+      {
+        "title": "Trace oxygen delivery to red cell production",
+        "text": "Renal erythropoietin production responds to reduced tissue oxygenation through hypoxia-sensing pathways. Erythropoietin supports erythroid precursors, but successful production also requires iron and the substrates for normal maturation. This helps explain why an anemic patient can have an inadequate erythropoietic response even with an increased hormone concentration. Chronic kidney disease can blunt the hormone response, whereas inflammation, iron restriction, and marrow disease affect other points in the pathway. The mechanism predicts which laboratory findings are most informative.\n\nHypoxia-inducible factors are oxygen-sensitive regulators of gene expression. When tissue oxygen availability falls, stabilization of these factors supports a rise in erythropoietin. How much red cell production follows depends on the marrow’s ability to respond and the availability of iron for hemoglobin. Improved oxygen delivery in turn reduces the stimulus. This feedback explains why a hormone result must be interpreted in the context of the hemoglobin.",
+        "page": 1,
+        "endPage": 2
+      },
+      {
+        "title": "Interpret indices and the film together",
+        "text": "Confirm a low hemoglobin using the appropriate reference range and compare with earlier results. The mean corpuscular volume groups anemia broadly, but the peripheral film and distribution width can detect mixed populations. Review red cell shape, pallor, and inclusions and examine the white cells and platelets for additional abnormalities. Morphology can reveal clues to iron deficiency, megaloblastic maturation, hemolysis, hyposplenism, and marrow infiltration. A morphologic clue is strongest when it is consistent with the clinical history and the other cell lines.\n\nMean corpuscular volume describes average cell size and is a useful sorting tool, but it does not identify the cause. A normal average can coexist with a mixed population. Likewise, a fall in several blood cell lines can point toward a shared marrow problem even if the individual red cells look ordinary. The film helps decide whether the red cell abnormality is isolated and which downstream tests are most informative.",
+        "page": 2,
+        "endPage": 5,
+        "example": "Red cell size averages into the reference interval but the film has both microcytes and macrocytes. This can reflect simultaneous mechanisms, such as iron restriction and a maturation defect, which a single size label would obscure."
+      },
+      {
+        "title": "Use reticulocytes to test marrow response",
+        "text": "Reticulocytes retain residual RNA after their release, so their count measures the marrow response. A percentage can appear deceptively reassuring in anemia because the denominator is reduced. Consider the absolute count or a corrected measure, with an adjustment for early release and prolonged maturation when appropriate. An inadequate response directs attention to production or maturation failure. An appropriately increased response supports loss or destruction when the timing fits. Acute blood loss can precede a detectable rise, so interpret the measurement alongside the clinical sequence.\n\nA patient with low hematocrit has fewer circulating red cells in the denominator. If the same absolute number of reticulocytes circulates, their percentage rises even without increased production. In more severe anemia, young reticulocytes also remain recognizable longer after release. Correcting for these effects prevents an apparently adequate percentage from disguising a weak response and helps localize the problem to the marrow or its inputs.",
+        "page": 5,
+        "endPage": 7,
+        "example": "A patient with a hematocrit of 23% and a 2% reticulocyte count has a hematocrit-corrected value of roughly 1%. The correction exposes the limited response before any separate maturation adjustment."
+      },
+      {
+        "title": "Separate production defects from loss and destruction",
+        "text": "Hypoproliferative anemia can reflect inflammation, kidney disease, or a primary marrow problem. Maturation defects can involve hemoglobin synthesis, as in iron deficiency or thalassemia, or nuclear maturation, as in vitamin B12 or folate deficiency. Iron studies help distinguish restricted iron delivery from depleted stores, with inflammation complicating ferritin interpretation. A brisk reticulocyte response leads toward blood loss or hemolysis. Bilirubin, lactate dehydrogenase, haptoglobin, and the smear help refine the hemolysis question. Treatment follows the cause and clinical impact.\n\nWhen stores are low, ferritin typically falls. In inflammation, ferritin can remain normal or elevated even when iron delivery to developing red cells is restricted, because inflammatory signaling changes iron handling. Consider other iron measures and the context before dismissing deficiency. If hemolysis is suspected, compare the strength of the laboratory evidence with the reticulocyte response, the smear, and the timeline.",
+        "page": 6,
+        "endPage": 9,
+        "example": "An anemic patient with systemic inflammation has low available iron but no clear reduction in ferritin. The profile can reflect restricted iron delivery, so evaluate iron studies and clinical features together."
+      },
+      {
+        "title": "Work up a persistent elevated hemoglobin",
+        "text": "Confirm persistence and assess for reduced plasma volume, which can raise hemoglobin concentration without increasing red cell mass. In true erythrocytosis, consider hypoxia, exogenous drivers, and renal or other sources of increased erythropoietin. A low erythropoietin level suggests autonomous erythropoiesis, and JAK2 testing helps evaluate polycythemia vera. Normal oxygen saturation does not eliminate every secondary cause, and lifelong or familial disease raises the possibility of inherited oxygen-sensing or hemoglobin-affinity differences. Clinical history and hormone results guide the next step.\n\nRelative erythrocytosis reflects hemoconcentration. Persistent absolute erythrocytosis then divides into a primary process and secondary stimulation. The hormone level gives a clue about which direction the stimulus comes from. An elevated or appropriately sustained erythropoietin response favors a stimulus outside the marrow, while a suppressed level favors autonomous production. Oxygen saturation, medications, renal findings, family history, and testing for a Janus kinase 2 mutation refine the interpretation.",
+        "page": 8,
+        "endPage": 10
+      },
+      {
+        "title": "Decide whether red cell loss or production best fits the trajectory",
+        "text": "Interpret the symptom timeline, hemoglobin trend, and reticulocyte response together. Acute bleeding can initially show little change in concentration until shifts in plasma volume occur. The production response also takes time to appear. In contrast, sustained red cell destruction often produces biochemical evidence of increased breakdown with a marrow response if the marrow and its substrates are intact.\n\nMorphology can then put the mechanism into context. Fragments suggest mechanical disruption, and spherocytes are consistent with membrane loss. Neither alone identifies the disease. Laboratory signs of hemolysis and the rest of the blood count guide whether targeted testing for immune, mechanical, or other causes is appropriate. When the reticulocyte response is unexpectedly weak, concurrent deficiencies or inadequate marrow reserve can help explain the mismatch. Interpreting markers together also helps when liver disease or another condition alters an individual result.",
+        "page": 5,
+        "endPage": 9,
+        "example": "After a brief acute hemorrhage, a patient has a falling hemoglobin but little immediate reticulocytosis. Compare the timing against marrow kinetics before concluding that the patient also has a production defect."
+      }
+    ],
+    "case": {
+      "prompt": "A patient has severe normocytic anemia and a reticulocyte percentage within the laboratory’s reference interval. What is the best interpretation?",
+      "choices": [
+        "The marrow response is necessarily normal",
+        "The result proves chronic hemolysis",
+        "The percentage may hide an inadequate absolute or corrected response"
+      ],
+      "answer": 2,
+      "explanation": "A normal fraction of an abnormally small red cell pool can represent too little production for the degree of anemia. The absolute or corrected response is more useful for classifying the mechanism.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Physiologic routes to anemia and erythrocytosis",
+      "columns": [
+        "Category",
+        "Mechanism",
+        "Finding that helps"
+      ],
+      "rows": [
+        [
+          "Hypoproliferation",
+          "Inadequate marrow output or stimulus",
+          "Low reticulocyte response for the degree of anemia"
+        ],
+        [
+          "Maturation defect",
+          "Ineffective red cell maturation",
+          "Abnormal size or morphology in context"
+        ],
+        [
+          "Blood loss or hemolysis",
+          "Red cell loss exceeds replacement",
+          "Reticulocyte rise when time and marrow reserve permit"
+        ],
+        [
+          "Relative erythrocytosis",
+          "Reduced plasma volume",
+          "Interpret persistence alongside volume status"
+        ],
+        [
+          "Primary erythrocytosis",
+          "Autonomous marrow production",
+          "Suppressed erythropoietin can support the diagnosis"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is a reticulocyte count an early branch point?",
+        "answer": "It shows whether marrow output is responding to the anemia. A brisk response suggests loss or destruction, whereas inadequate production redirects evaluation toward marrow, substrate, or hormonal factors."
+      },
+      {
+        "prompt": "Why can normal ferritin be misleading in inflammation?",
+        "answer": "Inflammation can raise ferritin independently while reducing delivery of stored iron to developing red cells. Interpret ferritin with other iron measures and the clinical context."
+      }
+    ]
+  },
+  "67": {
+    "summary": "Follow phagocytes from marrow production to recruitment and microbial killing, then use counts, morphology, infection patterns, and targeted functional assays to localize a suspected defect.",
+    "focus": [
+      "neutropenia",
+      "neutrophilia",
+      "leukocyte adhesion deficiency",
+      "oxidative burst",
+      "monocytes",
+      "eosinophilia"
+    ],
+    "topics": [
+      {
+        "title": "Map the neutrophil life cycle",
+        "text": "Granulocytes mature in the marrow, are released into circulating and marginated pools, and move into tissue after inflammatory signals induce rolling, adhesion, and migration. Circulating cells are measured in sampled blood. Marginated cells are temporarily distributed along vessel walls and can reenter the circulating pool. These pools explain why a blood count can change suddenly without a matching change in total cell production. Phagocytosis, granule release, and the oxidative burst then contribute to killing. The stages provide a clinical map: low counts, impaired recruitment, abnormal granules, and deficient oxidative activity each disrupt a different step and produce different clues.\n\nInflammatory signals first bring neutrophils into contact with the endothelial wall. Selectin-mediated interactions slow them, integrin-mediated adhesion lets them stop, and directional signals guide them into tissue. A blood count records cells still in circulation and cannot show whether they completed these steps. This explains why an individual can carry ample neutrophils in blood while having impaired defense at the site of infection.",
+        "page": 1,
+        "endPage": 4,
+        "example": "A differential reports 50% neutrophils with a total white count of 2,000 per microliter. The estimated absolute neutrophil count is 1,000 per microliter. The percentage alone would conceal the reduction."
+      },
+      {
+        "title": "Distinguish low counts from abnormal function",
+        "text": "Neutropenia can follow impaired production, drug effects, infection, immune destruction, or sequestration. The depth and duration of the deficit influence infection risk. Recurrent mouth ulcers, fever, and periodic symptoms can help frame the differential, and other abnormal cell lines point toward more general marrow disease. Neutrophilia may reflect infection, inflammation, stress-related redistribution, medication, or clonal disease. Evaluate persistence, the presence of immature cells, and the clinical context before deciding whether an elevated count represents reactive mobilization or a hematologic disorder.\n\nUse the absolute neutrophil count rather than the percentage alone. In a low total white count, a usual percentage can correspond to too few circulating neutrophils. Serial counts distinguish episodic, persistent, and acute changes. Conversely, movement from the marginated pool can rapidly raise circulating numbers without increased production. The pattern over time, additional cell counts, and medication history help identify which mechanism is plausible.",
+        "page": 4,
+        "endPage": 6,
+        "example": "Repeated bacterial infections occur with little pus and a high circulating neutrophil count. The mismatch can be explained by impaired neutrophil migration into infected tissue, rather than a shortage in blood."
+      },
+      {
+        "title": "Localize defects in recruitment, granules, and killing",
+        "text": "A patient with recurrent tissue infections can have an abnormal neutrophil function even if the circulating count is preserved or high. Leukocyte adhesion defects impair entry into tissue and can produce poor pus formation and delayed cord separation. Granule abnormalities may be evident on the smear. Chronic granulomatous disease reflects impaired phagocyte NADPH oxidase activity. The dihydrorhodamine (DHR) oxidation test assesses the oxidative burst, and its result is interpreted alongside the phenotype and confirmatory evaluation because other conditions can also affect the assay.\n\nUse the phenotype to identify what part of defense to test. In an adhesion disorder, cells reach the circulation but have difficulty exiting into tissue. In an oxidative-burst disorder, they can reach and ingest microbes but have difficulty generating reactive products required for killing. Granule diseases affect yet another stage. These mechanisms explain why a normal or elevated neutrophil number does not settle the question of phagocyte competence.",
+        "page": 6,
+        "endPage": 11,
+        "example": "A child has recurrent unusual infections and an adequate neutrophil count. An abnormal oxidation assay supports impaired killing within phagocytes, illustrating the distinction between checking how many cells are present and checking what they can do."
+      },
+      {
+        "title": "Connect monocytes and macrophages to host defense",
+        "text": "Circulating monocytes contribute to tissue phagocyte populations and help coordinate immune responses. Activated macrophages participate in microbial control and inflammatory signaling. Disorders can arise from altered cell number or from failure of communication between lymphocytes and macrophages, with some inherited signaling defects producing characteristic susceptibility to intracellular pathogens. The chapter’s schematic links the IL-12 and interferon-γ pathways. A pattern of unusual or recurrent disease can provide stronger evidence for a specific defect than a single monocyte count.\n\nSignals run in both directions. Macrophages can release interleukin-12, which stimulates lymphocyte production of interferon-gamma. Interferon-gamma in turn activates macrophages to improve defense against certain intracellular organisms. A defect in this loop can lead to a narrow susceptibility pattern despite a fairly ordinary blood count. Ask whether organisms, infection sites, recurrence, and family history suggest a functional pathway defect rather than a simple shortage of cells.",
+        "page": 8,
+        "endPage": 10
+      },
+      {
+        "title": "Investigate eosinophilia by context and organ effects",
+        "text": "Eosinophils participate in responses to invasive helminths and in allergic inflammation and can contribute to tissue injury through their granule products. Review medications, travel and exposure, allergic disease, and signs of organ involvement. A persistent or marked excess broadens the differential to primary or clonal causes and hypereosinophilic syndromes. The degree of blood eosinophilia alone does not specify the cause or the extent of tissue injury. The clinical context determines whether to pursue parasitologic, allergy, or hematologic investigation.\n\nEosinophil granules contain products that can injure host tissue as well as affect parasites. Persistent eosinophilia therefore generates two questions: what is driving the increase, and is any organ being injured? A compatible exposure or a new medicine may direct the first tests, while a high and sustained count without an obvious cause warrants consideration of other mechanisms. Severe potential organ involvement matters even without a definitive label.",
+        "page": 10,
+        "endPage": 11,
+        "example": "A patient develops eosinophilia after an exposure compatible with tissue-invasive helminths. The exposure helps narrow the cause, while symptoms of organ injury determine whether investigation must also assess the effects of eosinophils."
+      },
+      {
+        "title": "Use smear findings and specialized assays in sequence",
+        "text": "An abnormal differential or recurrent infections need an evaluation that starts with the absolute count, blood film, clinical trajectory, and exposure history. A film can reveal abnormal granules, immature forms, or changes across several cell types. The clinical phenotype then determines whether to investigate production, migration, phagocytosis, or killing. In suspected chronic granulomatous disease, stimulated dihydrorhodamine testing assesses oxidant generation and supports selection of confirmatory studies.\n\nA single functional test may be influenced by other cellular conditions or recent exposures. Interpret its pattern and degree with the clinical history. Granule disorders and adhesion defects may require different testing rather than repeating the same assay. This staged use of evidence helps distinguish an isolated functional defect from broader marrow suppression and prevents normal counts from ending the evaluation too early. Clinical findings still guide that selection.",
+        "page": 6,
+        "endPage": 11,
+        "example": "A child with recurrent serious bacterial infections has giant cytoplasmic granules on repeated films. The morphology keeps a granule disorder prominent and argues for targeted assessment rather than investigating cell number alone."
+      }
+    ],
+    "case": {
+      "prompt": "A child has recurrent deep infections despite an adequate neutrophil count. Testing is planned for chronic granulomatous disease. Which step is the assay designed to examine?",
+      "choices": [
+        "Oxidative burst after phagocyte stimulation",
+        "Marrow production of eosinophils",
+        "Platelet aggregation in response to ADP"
+      ],
+      "answer": 0,
+      "explanation": "Chronic granulomatous disease impairs phagocyte NADPH oxidase activity. Dihydrorhodamine oxidation measures the respiratory burst and can reveal the functional defect despite an adequate circulating neutrophil count.",
+      "page": 11
+    },
+    "comparison": {
+      "title": "Sites of phagocyte failure",
+      "columns": [
+        "Stage",
+        "Consequence if impaired",
+        "Clue"
+      ],
+      "rows": [
+        [
+          "Marrow production",
+          "Too few cells enter circulation",
+          "Low absolute cell count, sometimes with other cytopenias"
+        ],
+        [
+          "Recruitment into tissue",
+          "Cells fail to reach infection",
+          "Little pus despite circulating neutrophils"
+        ],
+        [
+          "Granule function",
+          "Abnormal storage or delivery of antimicrobial contents",
+          "Characteristic inclusions or granule morphology"
+        ],
+        [
+          "Oxidative killing",
+          "Cells ingest microbes but clear them poorly",
+          "Abnormal stimulated dihydrorhodamine oxidation"
+        ],
+        [
+          "Lymphocyte–macrophage signaling",
+          "Impaired response to intracellular infection",
+          "Characteristic infections despite ordinary counts"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why might a patient with leukocyte adhesion deficiency have neutrophilia?",
+        "answer": "Cells are produced and released but cannot enter tissues normally. Accumulation in circulation can accompany low delivery at the site where they are needed."
+      },
+      {
+        "prompt": "How does the oxidative burst test add information to a blood count?",
+        "answer": "A stimulated dihydrorhodamine assay measures the oxidative response of living phagocytes. It detects a functional defect that an ordinary cell count cannot."
+      }
+    ]
+  },
+  "68": {
+    "summary": "Recognize the syndrome of uncontrolled immune activation, relate familial disease to defective cytotoxicity, and distinguish the triggering conditions and treatment priorities of secondary HLH.",
+    "focus": [
+      "HLH",
+      "hemophagocytosis",
+      "ferritin",
+      "HScore",
+      "macrophage activation syndrome",
+      "perforin"
+    ],
+    "topics": [
+      {
+        "title": "Recognize the clinical constellation",
+        "text": "Hemophagocytic lymphohistiocytosis can present with sustained fever, splenomegaly, cytopenias, liver injury, and coagulopathy. High ferritin, raised triglycerides, low fibrinogen, and elevated soluble IL-2 receptor can support the syndrome in context. Severe sepsis and other inflammatory conditions can overlap substantially. Hemophagocytosis in marrow can be absent early and can occur in people without HLH, so neither the biopsy finding nor hyperferritinemia alone establishes the diagnosis. Examine the trend and the clustering of abnormalities across multiple organ systems.\n\nFollow several trends in parallel instead of anchoring on the ferritin value. Falling blood counts and fibrinogen alongside increasing fever, spleen size, and liver injury suggest worsening systemic activation. Finding a possible infection does not automatically resolve the question because infection can both mimic and precipitate this syndrome. Persistent progression despite treatment of an apparent trigger warrants continued assessment of the inflammatory response.",
+        "page": 1,
+        "endPage": 4,
+        "example": "A patient investigated for infection develops worsening cytopenias, falling fibrinogen, splenomegaly, and rapidly rising ferritin. Taken together, these findings add concern for uncontrolled immune activation. A high ferritin result alone would have been much less informative."
+      },
+      {
+        "title": "Understand familial defects of lymphocyte cytotoxicity",
+        "text": "Natural killer cells and cytotoxic T cells normally release granules whose perforin and granzymes permit targeted killing and help terminate immune stimulation. Genetic defects can impair granule trafficking, docking, fusion, or killing. When cytotoxic cells cannot control the initiating stimulus effectively, immune activation persists and drives systemic injury. Familial HLH includes defects in perforin and proteins required for granule release. Related inborn disorders can present with HLH and additional features such as partial albinism or unusual infectious susceptibility.\n\nPerforin helps make pores in the target membrane so that granzymes can reach the cytoplasm and initiate target cell death. Variants affecting perforin change killing even if the granule was released, whereas defects in trafficking or fusion prevent delivery. These distinct lesions converge on failed cytotoxicity and loss of immune control. Age, family history, and associated findings can guide which functional or genetic assays to prioritize.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A child with familial disease has a defect in granule fusion. The cytotoxic cell may recognize the target and contain perforin, yet still fail to kill effectively because it cannot deliver the granule contents."
+      },
+      {
+        "title": "Use criteria alongside time course and testing",
+        "text": "The chapter presents the HLH-2004 criteria, describes a revision for familial disease, and discusses the HScore for secondary disease. These approaches organize findings but cannot replace assessment of progression and competing diagnoses. Functional tests, perforin assays, and genetic testing can establish an underlying cytotoxicity defect in appropriate cases. Their availability and turnaround differ. An incomplete initial set of findings can evolve quickly, so repeated assessments matter alongside a focused search for triggers and complications, including central nervous system involvement.\n\nThe criteria describe observable results of the same syndrome, but their timing is variable. A patient can become critically ill while some assays remain pending or while fewer signs have developed. In an adult, the HScore combines weighted clinical and laboratory findings to estimate the probability of reactive disease. Use it to help integrate information, especially when findings already have another possible explanation.",
+        "page": 2,
+        "endPage": 5
+      },
+      {
+        "title": "Identify the trigger in secondary HLH",
+        "text": "Secondary HLH can accompany infections such as Epstein–Barr virus, malignancy, autoimmune or autoinflammatory disease, and transplant or cellular therapies. A threshold model illustrates how susceptibility, an inflammatory background, and new triggers may combine to overwhelm normal controls. When an underlying rheumatic disease is present, the syndrome is often termed macrophage activation syndrome. Distinguishing categories informs the search for the driver, but multiple contributors can coexist and the clinical phenotype can change during treatment.\n\nThe dominant trigger changes what must be controlled. Epstein–Barr virus can initiate disease in different immune contexts, while malignancy can provide a persistent stimulus requiring disease-directed treatment. In macrophage activation syndrome, assess the background inflammatory illness along with the new pattern of cytopenias and biochemical changes. These circumstances can overlap. New evidence of infection or malignant disease can change the treatment plan during evaluation.",
+        "page": 3,
+        "endPage": 6,
+        "example": "A patient with known inflammatory arthritis develops fever, cytopenias, and falling fibrinogen. Consider macrophage activation syndrome in this clinical context while evaluating infections or other triggers that might coexist."
+      },
+      {
+        "title": "Control inflammation and treat the driver",
+        "text": "Treatment aims to interrupt life-threatening inflammation and address the underlying disorder. In familial HLH, the chapter describes dexamethasone and etoposide–based protocols and other options for controlling inflammation before allogeneic hematopoietic stem cell transplantation, which addresses the inherited defect. In secondary HLH, decisions depend on trigger, severity, and immune context. Treating an infection or a malignancy and controlling concurrent hyperinflammation are separate priorities. Management of rheumatic macrophage activation syndrome and post-cellular-therapy disease can therefore differ from familial protocols.\n\nSuppressing cytokine-driven injury may buy time, but the source of repeated activation still matters. In familial disease, replacing defective hematopoietic immune cells is the reason transplantation can provide durable correction. In secondary disease, the driver may be removed without transplant. In either situation, infection, organ failure, and the effects of immunosuppression are part of the treatment balance and require coordinated monitoring.",
+        "page": 2,
+        "endPage": 6
+      }
+    ],
+    "case": {
+      "prompt": "A patient with suspected HLH has persistent fever, splenomegaly, worsening bicytopenia, falling fibrinogen, and rapidly rising ferritin. An initial marrow sample shows no hemophagocytosis. What is the best interpretation?",
+      "choices": [
+        "The marrow finding excludes HLH",
+        "The aggregate findings can still support HLH and require assessment",
+        "Ferritin alone establishes familial HLH"
+      ],
+      "answer": 1,
+      "explanation": "Marrow hemophagocytosis may be absent early and is not specific when present. The clinical and laboratory constellation and its trajectory are more informative than any single result, while the underlying trigger still requires investigation.",
+      "page": 4
+    },
+    "comparison": {
+      "title": "Clinical contexts for hemophagocytic lymphohistiocytosis",
+      "columns": [
+        "Context",
+        "Typical driver",
+        "Reasoning consequence"
+      ],
+      "rows": [
+        [
+          "Familial disease",
+          "Inherited cytotoxicity defect",
+          "Genetic or functional testing can establish the underlying mechanism"
+        ],
+        [
+          "Infection-associated disease",
+          "Activation in response to infection",
+          "Assess the pathogen and control the inflammatory syndrome"
+        ],
+        [
+          "Malignancy-associated disease",
+          "Underlying neoplasm or treatment context",
+          "Investigate the cancer and its role in persistent activation"
+        ],
+        [
+          "Macrophage activation syndrome",
+          "Systemic inflammatory or rheumatic disease",
+          "Interpret new findings against the patient’s inflammatory baseline"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is hemophagocytosis neither required early nor sufficient alone?",
+        "answer": "The tissue finding can be absent early and can occur in other conditions. Diagnosis comes from the overall pattern, its evolution, and appropriate additional evidence."
+      },
+      {
+        "prompt": "Why is transplantation used differently in familial and secondary disease?",
+        "answer": "Familial disease arises from an enduring defect in hematopoietic immune cells. Many secondary cases instead have a removable or treatable trigger without a lasting cellular defect."
+      }
+    ]
+  },
+  "69": {
+    "summary": "Connect platelet plug formation, coagulation, and fibrinolysis to bedside bleeding patterns, thrombosis risk, and the interpretation of targeted testing such as a mixing study.",
+    "focus": [
+      "hemostasis",
+      "von Willebrand factor",
+      "PT",
+      "aPTT",
+      "mixing study",
+      "thrombosis"
+    ],
+    "topics": [
+      {
+        "title": "Build a platelet plug at the site of injury",
+        "text": "Vascular injury exposes subendothelial structures, allowing von Willebrand factor–mediated platelet adhesion. Platelets activate, release mediators, and recruit additional platelets. The activated integrin αIIbβ3, a surface receptor on activated platelets, supports aggregation through fibrinogen bridges. Platelet count, adhesion, secretion, and aggregation are distinct properties, so a normal count does not rule out a primary hemostatic disorder. The process helps explain why defects in platelets or von Willebrand factor frequently present with mucosal bleeding, petechiae, or bleeding immediately after minor trauma.\n\nAdhesion and aggregation do different jobs. Adhesion anchors individual platelets to exposed structures under blood flow. Aggregation then joins activated platelets to one another to form a plug. Von Willebrand factor links injured surfaces to platelets and also stabilizes factor VIII in circulation. Deficiency can therefore affect primary hemostasis prominently while also influencing some coagulation results.",
+        "page": 1,
+        "endPage": 4,
+        "example": "Recurrent gum bleeding and epistaxis occur with a normal platelet count. Consider platelet function and von Willebrand factor because the number of platelets does not measure whether a plug forms effectively."
+      },
+      {
+        "title": "Stabilize the clot and limit its spread",
+        "text": "Tissue factor initiates coagulation and promotes thrombin generation. Thrombin amplifies the clotting response and converts fibrinogen to fibrin, which factor XIII cross-links. Antithrombin, tissue factor pathway inhibitor, and activated protein C restrain propagation at different steps. The plasminogen system breaks down fibrin and is itself regulated by activators and inhibitors. Clinical bleeding or thrombosis can result from changes in multiple parts of this balance. Routine clotting times assess selected components and cannot describe global hemostasis on their own.\n\nThe clot must form quickly on an injured surface but stop expanding once the breach is sealed. Thrombin generated locally activates more coagulation factors and platelets, creating positive feedback. Anticoagulant mechanisms restrain spread outside that site, while fibrinolysis removes excess fibrin later. This explains why bleeding and thrombosis cannot be inferred solely from a single clotting time that samples one part of the network.",
+        "page": 2,
+        "endPage": 4
+      },
+      {
+        "title": "Use the bleeding and thrombosis histories",
+        "text": "Early mucocutaneous bleeding suggests a problem with platelets or von Willebrand factor, while deep muscle bleeding, hemarthroses, and delayed bleeding can suggest deficient coagulation factors. Review bleeding after surgery, dental work, and childbirth and ask about medications and family history. For thrombosis, document site, provoking factors, age, recurrence, and relevant family events. An individual may have persistent and transient risks, including malignancy, immobilization, estrogen exposure, and inherited factors. The strength and timing of those risks guide the interpretation of an event.\n\nPattern recognition works best when anchored to specific events. Repeated epistaxis, heavy menstrual bleeding, and prolonged bleeding from small cuts support a mucosal pattern. Large muscle hematomas or reproducible late bleeding after procedures suggest another defect. For a clot, recent surgery or immobility can temporarily increase risk, while repeated unexplained episodes raise a different question. The event history determines which test is likely to be useful.",
+        "page": 4,
+        "endPage": 6,
+        "example": "Bleeding restarts hours after a procedure in a patient who initially formed a visible clot. Timing supports investigating clot formation or stability rather than assuming all procedural bleeding means defective platelet adhesion."
+      },
+      {
+        "title": "Investigate abnormal screening tests selectively",
+        "text": "A platelet count and smear, prothrombin time, activated partial thromboplastin time, and fibrinogen can narrow the mechanism when chosen for the clinical problem. A sustained correction of a prolonged clotting time after mixing with normal plasma supports a factor deficiency. Failure to correct suggests an inhibitor or drug effect. Loss of correction during incubation can occur with a time-dependent factor inhibitor. A normal screen does not exclude platelet dysfunction, von Willebrand disease, or factor XIII deficiency, so symptoms can justify more specific tests.\n\nProthrombin time emphasizes tissue factor–initiated and common components in the assay. Activated partial thromboplastin time emphasizes contact-activated and common components. A mixing study supplies factors from normal plasma. Persistent correction suggests a missing factor was replaced. An inhibitor can interfere immediately or only after incubation, so interpret both readings and assess anticoagulant exposure before assigning a cause.",
+        "page": 6,
+        "endPage": 8,
+        "example": "An isolated prolonged activated partial thromboplastin time corrects and remains corrected after the patient’s plasma is mixed with normal plasma. That behavior favors a factor deficiency, because the replacement plasma supplies the missing activity."
+      }
+    ],
+    "case": {
+      "prompt": "A patient with new soft tissue bleeding has a prolonged aPTT. Mixing with normal plasma initially corrects it, but the aPTT becomes prolonged again after incubation. Which explanation best fits?",
+      "choices": [
+        "A stable isolated factor deficiency",
+        "Primary platelet aggregation failure",
+        "A time-dependent clotting factor inhibitor"
+      ],
+      "answer": 2,
+      "explanation": "Normal plasma transiently supplies sufficient factor activity. Subsequent inhibition during incubation supports a time-dependent inhibitor, classically an acquired factor VIII inhibitor, rather than a simple deficiency that stays corrected.",
+      "page": 7
+    },
+    "comparison": {
+      "title": "Bleeding patterns and screening responses",
+      "columns": [
+        "Pattern",
+        "Potential mechanism",
+        "Evidence to seek"
+      ],
+      "rows": [
+        [
+          "Immediate mucosal bleeding",
+          "Defective platelet plug formation",
+          "Counts, platelet function, or von Willebrand testing as indicated"
+        ],
+        [
+          "Delayed or deep bleeding",
+          "Defective coagulation or clot stability",
+          "Clotting times and appropriate factor analysis"
+        ],
+        [
+          "Prolonged clotting time with sustained correction",
+          "Deficient coagulation factor",
+          "Correction after addition of normal plasma"
+        ],
+        [
+          "Correction disappears after incubation",
+          "Time-dependent inhibitor",
+          "Inhibitor evaluation interpreted with bleeding and exposures"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can normal platelet counts coexist with substantial mucosal bleeding?",
+        "answer": "The count does not test adhesion, secretion, or aggregation. Platelet dysfunction and von Willebrand disease can impair plug formation despite an adequate platelet number."
+      },
+      {
+        "prompt": "Why read a mixing study immediately and again after incubation?",
+        "answer": "Some inhibitors act slowly. An apparently corrected immediate result can become prolonged after the inhibitor has had time to neutralize factor activity from the normal plasma."
+      }
+    ]
+  },
+  "70": {
+    "summary": "Assess enlarged lymph nodes by drainage, distribution, and clinical risk, then use splenic anatomy and patterns of enlargement to decide what targeted investigation can reveal.",
+    "focus": [
+      "lymphadenopathy",
+      "supraclavicular nodes",
+      "node biopsy",
+      "splenomegaly",
+      "hypersplenism",
+      "splenectomy"
+    ],
+    "topics": [
+      {
+        "title": "Distinguish localized from generalized adenopathy",
+        "text": "Map the nodal distribution, progression, and drainage territory. Localized enlargement may follow local infection, inflammation, or malignancy, while generalized adenopathy more often reflects systemic infection, immune disease, medication, or a lymphoid disorder. Size, tenderness, fixation, consistency, and site modify the differential without determining it. Ask about fevers, drenching sweats, weight change, animal and travel exposures, sexual and occupational risks, and drugs. Examine other node groups and the spleen to test the apparent distribution.\n\nStart by determining whether the affected nodes can share one drainage territory. Cervical nodes may react to local oral or respiratory disease, while nodes from several nonadjacent regions imply a broader process. A supraclavicular node warrants special attention in the appropriate clinical context. Combining site, tenderness, persistence, and associated systemic findings is more useful than interpreting one feature, such as size, in isolation.",
+        "page": 1,
+        "endPage": 3,
+        "example": "Tender nodes develop near a local upper respiratory infection and regress with recovery. The drainage pattern and trajectory support a reactive process. Persistent enlargement elsewhere would require reconsidering that local explanation."
+      },
+      {
+        "title": "Choose investigations according to the risk pattern",
+        "text": "Tests can range from a CBC and exposure-directed studies to imaging or tissue sampling. A short period of observation can be appropriate when the history and examination favor a transient reactive process. A hard, fixed, painless, persistent, or high-risk node deserves prompt investigation, especially with systemic findings. When lymphoma or another process that requires tissue architecture is suspected, excisional biopsy of an appropriate node can provide more information than a limited aspirate. Use the full presentation to select the highest-yield target.\n\nA likely benign local cause can justify a documented reassessment interval, because resolution provides evidence for a reactive process. A progressive or unexplained high-risk presentation changes the value of waiting. Excisional tissue can preserve node architecture, important when assessing a possible lymphoid malignancy. A small sample can miss the distinction between reactive and abnormal patterns even when abnormal cells are present somewhere in the node.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A fixed supraclavicular node enlarges over several weeks and is accompanied by weight loss. The location and evolution lower the value of watchful waiting and favor evaluation capable of identifying a tissue diagnosis."
+      },
+      {
+        "title": "Relate splenic structure to function and enlargement",
+        "text": "White pulp participates in immune responses to blood-borne antigens. Red pulp filters circulating cells, removing poorly deformable erythrocytes and inclusions. Enlargement can follow congestion, immune and reticuloendothelial hyperplasia, infiltration, or extramedullary hematopoiesis. Portal hypertension, hemolysis, infection, and malignant or infiltrative disorders enlarge the spleen through different routes. Hypersplenism describes cytopenias associated with increased sequestration or destruction in an enlarged spleen. Cytopenias can also arise from the underlying disease, so a large spleen and low counts are not sufficient to attribute mechanism.\n\nThe spleen’s architecture lets it sample and filter blood. A splenic red cell passage is sensitive to cell deformability, and an enlarged spleen can sequester substantial numbers of circulating cells. Cytopenias in that setting can be due to sequestration, marrow dysfunction, or both. Establishing how many lineages are involved, how the marrow is responding, and whether the film shows abnormalities helps separate these processes.",
+        "page": 3,
+        "endPage": 6,
+        "example": "A patient with splenomegaly and low platelets also has an abnormal white cell population on the smear. Splenic sequestration alone is not an adequate explanation for a second finding that can reflect an underlying marrow disorder."
+      },
+      {
+        "title": "Confirm splenic enlargement and investigate the cause",
+        "text": "Physical examination may detect the moving splenic edge below the left costal margin but can miss enlargement. Ultrasound, CT, or MRI can confirm size and clarify associated abdominal pathology, with the choice informed by the clinical question. A CBC and smear can reveal hemolysis, cytopenias, or abnormal circulating cells. Consider the degree of enlargement, portal or liver findings, and lymphadenopathy. Massive enlargement narrows the differential toward particular hematologic and infectious conditions. Splenectomy has selected diagnostic and therapeutic roles, and loss of function has important infection implications.\n\nSize can narrow the differential but does not specify the mechanism. A very large spleen with constitutional symptoms and an abnormal film is a different starting point from moderate splenic enlargement with signs of portal hypertension. If splenectomy or functional asplenia is relevant, loss of filtering and immune function increases vulnerability to certain organisms. Preventive vaccination and attention to post-splenectomy infection are consequently part of managing that loss.",
+        "page": 4,
+        "endPage": 7
+      }
+    ],
+    "case": {
+      "prompt": "An adult has a progressively enlarging hard, painless supraclavicular node and drenching night sweats. Which general decision fits the chapter’s approach?",
+      "choices": [
+        "Pursue prompt evaluation and obtain adequate tissue when indicated",
+        "Observe for several weeks as a typical benign tender node",
+        "Attribute the finding to local bacterial infection without investigation"
+      ],
+      "answer": 0,
+      "explanation": "The site, consistency, progression, and systemic symptoms raise concern for malignancy or other significant systemic disease. Prompt investigation is warranted, and tissue architecture may be needed when lymphoma is suspected.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Interpreting lymph node and spleen patterns",
+      "columns": [
+        "Pattern",
+        "What it suggests",
+        "Useful discriminator"
+      ],
+      "rows": [
+        [
+          "Localized tender nodes",
+          "Reactive disease in a drainage territory",
+          "Local source and improvement on reassessment"
+        ],
+        [
+          "Generalized nodes",
+          "Systemic cause",
+          "Medication, infection, immune or hematologic clues"
+        ],
+        [
+          "Persistent high-risk node",
+          "Potential malignant or serious systemic process",
+          "Adequate tissue diagnosis when indicated"
+        ],
+        [
+          "Splenomegaly with cytopenias",
+          "Sequestration or an underlying disorder",
+          "Other cell lines, smear, and associated signs"
+        ],
+        [
+          "Splenomegaly with portal findings",
+          "Congestive mechanism",
+          "Evidence of liver disease and portal hypertension"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is knowing the drainage territory clinically useful?",
+        "answer": "It connects an enlarged node to a possible local source. An enlargement pattern outside one territory redirects assessment toward systemic conditions."
+      },
+      {
+        "prompt": "Why is splenomegaly with thrombocytopenia insufficient to diagnose hypersplenism?",
+        "answer": "An enlarged spleen can sequester platelets, but the same underlying disorder can also reduce production or increase destruction. The film, other cell lines, and clinical context distinguish these possibilities."
+      }
+    ]
+  }
+}

@@ -1,0 +1,3542 @@
+{
+  "sections": [
+    {
+      "id": "pain",
+      "title": "Pain",
+      "short": "Pain",
+      "color": "#a34534",
+      "icon": "pain"
+    },
+    {
+      "id": "temperature",
+      "title": "Alterations in Body Temperature",
+      "short": "Body temperature",
+      "color": "#a24e28",
+      "icon": "temperature"
+    },
+    {
+      "id": "neurology",
+      "title": "Nervous System Dysfunction",
+      "short": "Nervous system",
+      "color": "#514984",
+      "icon": "neurology"
+    },
+    {
+      "id": "senses",
+      "title": "Disorders of Eyes, Ears, Nose, and Throat",
+      "short": "Eyes, ears, nose & throat",
+      "color": "#315d86",
+      "icon": "senses"
+    },
+    {
+      "id": "circulation",
+      "title": "Alterations in Circulatory and Respiratory Functions",
+      "short": "Circulation & breathing",
+      "color": "#963a4b",
+      "icon": "circulation"
+    },
+    {
+      "id": "digestion",
+      "title": "Alterations in Gastrointestinal Function",
+      "short": "Gastrointestinal function",
+      "color": "#805222",
+      "icon": "digestion"
+    },
+    {
+      "id": "renal",
+      "title": "Alterations in Renal and Urinary Tract Function",
+      "short": "Renal & urinary function",
+      "color": "#286978",
+      "icon": "renal"
+    },
+    {
+      "id": "skin",
+      "title": "Alterations in the Skin",
+      "short": "Skin",
+      "color": "#8a3d68",
+      "icon": "skin"
+    },
+    {
+      "id": "hematology",
+      "title": "Hematologic Alterations",
+      "short": "Hematology",
+      "color": "#964137",
+      "icon": "hematology"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 14,
+      "title": "Pain: Pathophysiology and Management",
+      "section": "pain",
+      "pages": 9,
+      "printed": [
+        null,
+        101
+      ],
+      "source": "assets/source/ch-014.pdf",
+      "figures": [
+        {
+          "label": "Figure 14-1",
+          "description": "Components of a typical cutaneous nerve. There are two distinct functional categories of axons: primary afferents with cell bodies in the dorsal root ganglion and sympathetic postganglionic fibers with cell bodies in the sympathetic ganglion. Primary afferents include those with large-diameter myelinated (Aβ), small-diameter myelinated (Aδ), and unmyelinated (C) axons. All sympathetic postganglionic fibers are unmyelinated.",
+          "page": 1,
+          "image": "assets/figures/ch-014-p-01.webp",
+          "preview": "assets/figures/ch-014-p-01-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 14-2",
+          "description": "Events leading to activation, sensitization, and spread of sensitization of primary afferent nociceptor terminals. A. Direct activation by intense pressure and consequent cell damage. Cell damage induces lower pH (H+) and leads to release of potassium (K+) and to synthesis of prostaglandins (PGs) and bradykinin (BK). PGs increase the sensitivity of the terminal to BK and other pain-producing substances. B. Secondary activation. Impulses generated in the stimulated terminal propagate not only to the spinal cord but also into other terminal branches where they induce the release of peptides, including substance P (SP). Substance P causes vasodilation and neurogenic edema with further accumulation of BK. Substance P also causes the release of histamine (H) from mast cells and serotonin (5HT) from platelets.",
+          "page": 2,
+          "image": "assets/figures/ch-014-p-02-fig-2.webp",
+          "preview": "assets/figures/ch-014-p-02-fig-2-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 14-3",
+          "description": "The convergence-projection hypothesis of referred pain. According to this hypothesis, visceral afferent nociceptors converge on the same painprojection neurons as the afferents from the somatic structures in which the pain is perceived. The brain has no way of knowing the actual source of input and mistakenly “projects” the sensation to the somatic structure.",
+          "page": 3,
+          "image": "assets/figures/ch-014-p-03.webp",
+          "preview": "assets/figures/ch-014-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 14-4",
+          "description": "Pain-transmission and modulatory pathways. A. Transmission system for nociceptive messages. Noxious stimuli activate the sensitive peripheral ending of the primary afferent nociceptor by the process of transduction. The message is then transmitted over the peripheral nerve to the spinal cord, where it synapses with cells of origin of the major ascending pain pathway, the spinothalamic tract. The message is relayed in the thalamus to the anterior cingulate (C), frontal insular (F), and somatosensory cortex (SS). B. Pain-modulation network. Inputs from frontal cortex and hypothalamus activate cells in the midbrain that control spinal paintransmission cells via cells in the medulla.",
+          "page": 3,
+          "image": "assets/figures/ch-014-p-03.webp",
+          "preview": "assets/figures/ch-014-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 14-5",
+          "description": "Functional magnetic resonance imaging (fMRI) demonstrates placebo-enhanced brain activity in anatomic regions correlating with the opioidergic descending pain control system. Top panel: Frontal fMRI image shows placebo-enhanced brain activity in the dorsal lateral prefrontal cortex (DLPFC). Bottom panel: Sagittal fMRI images show placebo-enhanced responses in the rostral anterior cingulate cortex (rACC), the rostral ventral medullae (RVM), the periaqueductal gray (PAG) area, and the hypothalamus. The placebo-enhanced activity in all areas was reduced by naloxone, demonstrating the link between the descending opioidergic system and the placebo analgesic response. (Reproduced with permission from F Eippert et al: Activation of the opioidergic descending pain control system underlies placebo analgesia. Neuron 63:533, 2009.)",
+          "page": 3,
+          "image": "assets/figures/ch-014-p-03.webp",
+          "preview": "assets/figures/ch-014-p-03-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 14-1",
+          "description": "Drugs for Relief of Pain",
+          "page": 5
+        },
+        {
+          "label": "Table 14-2",
+          "description": "Painful Conditions That Respond to Tricyclic",
+          "page": 8
+        },
+        {
+          "label": "Table 14-3",
+          "description": "Guidelines for Selecting and Monitoring Patients",
+          "page": 9
+        },
+        {
+          "label": "Table 14-4",
+          "description": "Centers for Disease Control and Prevention Checklist for",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Chest Discomfort",
+      "section": "pain",
+      "pages": 8,
+      "printed": [
+        102,
+        109
+      ],
+      "source": "assets/source/ch-015.pdf",
+      "figures": [
+        {
+          "label": "Figure 15-1",
+          "description": "Distribution of final discharge diagnoses in patients with nontraumatic acute chest pain. (Figure prepared from data in P Fruergaard et al: Eur Heart J 17:1028, 1996.)",
+          "page": 1,
+          "image": "assets/figures/ch-015-p-01.webp",
+          "preview": "assets/figures/ch-015-p-01-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 15-2",
+          "description": "Association of chest pain characteristics with the probability of acute myocardial infarction (AMI). Note that a subsequent larger study showed a nonsignificant association with radiation to the right arm. (Figure prepared from data in CJ Swap, JT Nagurney: JAMA 294:2623, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-015-p-04.webp",
+          "preview": "assets/figures/ch-015-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 15-3",
+          "description": "Clinical classification of patients with elevated cardiac troponin (cTn). MI, myocardial infarction.",
+          "page": 6,
+          "image": "assets/figures/ch-015-p-06.webp",
+          "preview": "assets/figures/ch-015-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 15-4",
+          "description": "Examples of decision-aids used in conjunction with serial measurement of cardiac troponin (cTn) for evaluation of acute chest pain. The HEART score was modified by the authors in the presented study and omitting the assignment of 0, 1, or 2 points based on troponin. The negative predictive value (NPV) reported is for the composite endpoint of myocardial infarction (MI), cardiogenic shock, cardiac arrest, and all-cause mortality by 60 days. CABG, coronary artery bypass graft; CAD, coronary artery disease; ECG, electrocardiogram; PCI, percutaneous coronary intervention. (Figure prepared from data in DG Mark et al: J Am Coll Cardiol 13:606, 2018.)",
+          "page": 7,
+          "image": "assets/figures/ch-015-p-07.webp",
+          "preview": "assets/figures/ch-015-p-07-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 15-1",
+          "description": "Typical Clinical Features of Major Causes of Acute Chest Discomfort",
+          "page": 2
+        },
+        {
+          "label": "Table 15-2",
+          "description": "Considerations in the Assessment of the Patient with",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Abdominal Pain",
+      "section": "pain",
+      "pages": 5,
+      "printed": [
+        109,
+        113
+      ],
+      "source": "assets/source/ch-016.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 16-1",
+          "description": "Some Key Components of the Patient’s History",
+          "page": 1
+        },
+        {
+          "label": "Table 16-2",
+          "description": "Some Important Causes of Abdominal Pain",
+          "page": 2
+        },
+        {
+          "label": "Table 16-3",
+          "description": "Differential Diagnoses of Abdominal Pain by Usual Location",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Headache",
+      "section": "pain",
+      "pages": 5,
+      "printed": [
+        113,
+        117
+      ],
+      "source": "assets/source/ch-017.pdf",
+      "figures": [
+        {
+          "label": "Figure 17-1",
+          "description": "Magnetic resonance image showing diffuse meningeal enhancement after gadolinium administration in a patient with low cerebrospinal fluid (CSF) volume headache.",
+          "page": 4,
+          "image": "assets/figures/ch-017-p-04.webp",
+          "preview": "assets/figures/ch-017-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 17-1",
+          "description": "Common Causes of Headache",
+          "page": 1
+        },
+        {
+          "label": "Table 17-2",
+          "description": "Headache Symptoms That Suggest a Serious Underlying",
+          "page": 2
+        },
+        {
+          "label": "Table 17-3",
+          "description": "Classification of Daily or Near-Daily Headache",
+          "page": 3
+        },
+        {
+          "label": "Table 17-4",
+          "description": "Differential Diagnosis of New Daily Persistent Headache",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Low Back Pain",
+      "section": "pain",
+      "pages": 11,
+      "printed": [
+        118,
+        128
+      ],
+      "source": "assets/source/ch-018.pdf",
+      "figures": [
+        {
+          "label": "Figure 18-1",
+          "description": "Schematic drawing of a coronal view demonstrating a healthy intervertebral disc (left) and a degenerated disc (right). (Redrawn with permission from Seffrah Jin.)",
+          "page": 2,
+          "image": "assets/figures/ch-018-p-02.webp",
+          "preview": "assets/figures/ch-018-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 18-2",
+          "description": "Sagittal view of the lumbar spine depicting L4-5 spinal stenosis secondary to spondylolisthesis, a bulging disc and facet joint hypertrophy, and an L5-S1 herniated nucleus pulposus. (Redrawn with permission from Seffrah Jin.)",
+          "page": 5,
+          "image": "assets/figures/ch-018-p-05.webp",
+          "preview": "assets/figures/ch-018-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 18-3",
+          "description": "In this T2-weighted sagittal lumbar MRI, severe central canal stenosis secondary to a disk herniation is visualized at L4–5 (arrowhead). This patient appears to also have partial lumbarization of the sacrum, a risk factor for back pain.",
+          "page": 5,
+          "image": "assets/figures/ch-018-p-05-fig-3.webp",
+          "preview": "assets/figures/ch-018-p-05-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 18-4",
+          "description": "In this T2-weighted axial lumbar MRI, bilateral neuroforaminal narrowing secondary to protrusion of the L4–5 disk (arrowheads) and severe bilateral facet joint hypertrophy (asterisks) are visualized.",
+          "page": 5,
+          "image": "assets/figures/ch-018-p-05-fig-4.webp",
+          "preview": "assets/figures/ch-018-p-05-fig-4-sm.webp",
+          "focused": true
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 18-1",
+          "description": "Distinguishing Characteristics of Nociceptive, Neuropathic, and Nociplastic Low Back Pain",
+          "page": 1
+        },
+        {
+          "label": "Table 18-2",
+          "description": "Summary of Common Physical Exam Maneuvers for the Low Back",
+          "page": 4
+        },
+        {
+          "label": "Table 18-3",
+          "description": "Clinical Evaluation, Diagnosis, and Treatment of Low Back Pain Etiologies",
+          "page": 6
+        },
+        {
+          "label": "Table 18-4",
+          "description": "“Red Flag” Symptoms and Corresponding Pathology",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Neck Pain",
+      "section": "pain",
+      "pages": 5,
+      "printed": [
+        129,
+        133
+      ],
+      "source": "assets/source/ch-019.pdf",
+      "figures": [
+        {
+          "label": "Figure 19-1",
+          "description": "Cases of degenerative cervical disk disease and degenerative cervical myelopathy. Cervical x-ray shows a disk height reduction at the C5/C6 level (arrowhead) (A), and cervical magnetic resonance imaging (MRI) shows a herniated disk compressing the spinal cord (arrow) (B) in a case of degenerative cervical disk disease. Cervical x-ray shows osteophytic spurs at C5/C6 and C6/C7 levels (dotted arrow) (C), and cervical MRI shows a protruded disk (asterisk) and thickened ligamentum flavum (double arrows) (D) in a case of degenerative cervical myelopathy.",
+          "page": 3,
+          "image": "assets/figures/ch-019-p-03.webp",
+          "preview": "assets/figures/ch-019-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 19-2",
+          "description": "Cases of cervical metastasis and cervical epidural abscess. Cervical computed tomography shows osteolytic lesions at C6 and C7 that protrude into the spinal canal (arrow) (A, B) in a case of cervical metastasis. Sagittal (C) and axial (D) views of cervical fat-suppressed contrast-enhanced magnetic resonance imaging show enhanced epidural lesions at C2/3–C4/5, which compress the spinal cord drastically (dotted arrows) in this case of cervical epidural abscess.",
+          "page": 3,
+          "image": "assets/figures/ch-019-p-03.webp",
+          "preview": "assets/figures/ch-019-p-03-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 19-1",
+          "description": "Cervical Radiculopathy: Neurologic Features",
+          "page": 1
+        },
+        {
+          "label": "Table 19-2",
+          "description": "Clinical Features Suggesting a Need for Further",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Fever",
+      "section": "temperature",
+      "pages": 5,
+      "printed": [
+        133,
+        137
+      ],
+      "source": "assets/source/ch-020.pdf",
+      "figures": [
+        {
+          "label": "Figure 20-1",
+          "description": "Chronology of events required for the induction of fever. AMP, adenosine 5′-monophosphate; IFN, interferon; IL, interleukin; PGE2, prostaglandin E2; TNF, tumor necrosis factor.",
+          "page": 3,
+          "image": "assets/figures/ch-020-p-03.webp",
+          "preview": "assets/figures/ch-020-p-03-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 20-1",
+          "description": "Disease Categories That Present with Fever as a Cardinal Sign",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "Fever and Rash",
+      "section": "temperature",
+      "pages": 13,
+      "printed": [
+        137,
+        149
+      ],
+      "source": "assets/source/ch-021.pdf",
+      "figures": [
+        {
+          "label": "Figure 21-1",
+          "description": "Centrally distributed, maculopapular eruption on the trunk in a patient with measles. (From EJ Mayeaux Jr et al: Measles, in Usatine RP et al [eds]: Color Atlas and Synopsis of Family Medicine, 3rd ed. New York, McGraw-Hill, 2019, p. 797, Figure 132-2. Reproduced with permission from Richard P. Usatine, MD.)",
+          "page": 10,
+          "image": "assets/figures/ch-021-p-10-fig-1.webp",
+          "preview": "assets/figures/ch-021-p-10-fig-1-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 21-2",
+          "description": "Peripheral eruption on the wrist and palm exhibiting erythematous macules in the process of evolving into petechial lesions in a patient with Rocky Mountain spotted fever. (From K Wolff et al [eds]: Fitzpatrick’s Color Atlas and Synopsis of Clinical Dermatology, 8th ed. New York, McGraw-Hill, 2017, p. 562, Figure 25-50; with permission.)",
+          "page": 10,
+          "image": "assets/figures/ch-021-p-10-fig-2.webp",
+          "preview": "assets/figures/ch-021-p-10-fig-2-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 21-3",
+          "description": "Confluent desquamation in a patient with toxic epidermal necrolysis. (From KS-M Kane et al: Color Atlas & Synopsis of Pediatric Dermatology, 3rd ed. New York, McGraw Hill, 2017, Figure 15-6; with permission.)",
+          "page": 11,
+          "image": "assets/figures/ch-021-p-11-fig-3.webp",
+          "preview": "assets/figures/ch-021-p-11-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 21-4",
+          "description": "Vesicular and pustular lesions on the chest in a patient with varicella. (From K Wolff et al [eds]: Fitzpatrick’s Color Atlas and Synopsis of Clinical Dermatology, 8th ed. New York, McGraw-Hill, 2017, p. 695, Figure 27-48; with permission.)",
+          "page": 11,
+          "image": "assets/figures/ch-021-p-11.webp",
+          "preview": "assets/figures/ch-021-p-11-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 21-5",
+          "description": "Urticarial eruption. (From K Wolff et al [eds]: Fitzpatrick’s Color Atlas and Synopsis of Clinical Dermatology, 8th ed. New York, McGraw-Hill, 2017, p. 299, Figure 14-2; with permission.)",
+          "page": 11,
+          "image": "assets/figures/ch-021-p-11.webp",
+          "preview": "assets/figures/ch-021-p-11-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 21-6",
+          "description": "Nodular eruption on the face due to disseminated Cryptococcus in a patient living with HIV. (From K Wolff et al [eds]: Fitzpatrick’s Color Atlas and Synopsis of Clinical Dermatology, 8th ed. New York, McGraw-Hill, 2017, p. 641, Figure 26-57. Used with permission from Loïc Vallant, MD.)",
+          "page": 12,
+          "image": "assets/figures/ch-021-p-12.webp",
+          "preview": "assets/figures/ch-021-p-12-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 21-7",
+          "description": "Purpuric lesions of cutaneous small vessel vasculitis in a patient with Henoch-Schonlein purpura. (Courtesy of Peter Lio, MD; with permission)",
+          "page": 12,
+          "image": "assets/figures/ch-021-p-12-fig-7.webp",
+          "preview": "assets/figures/ch-021-p-12-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 21-8",
+          "description": "Eschar with surrounding erythema at the site of a tick bite in a patient with African tick-bite fever. (From K Wolff et al [eds]: Fitzpatrick’s Color Atlas and Synopsis of Clinical Dermatology, 8th ed. New York, McGraw-Hill, 2017, p. 561, Figure 25-49; with permission.)",
+          "page": 12,
+          "image": "assets/figures/ch-021-p-12-fig-8.webp",
+          "preview": "assets/figures/ch-021-p-12-fig-8-sm.webp",
+          "focused": true
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 21-1",
+          "description": "Diseases Associated with Fever and Rash",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "Fever of Unknown Origin",
+      "section": "temperature",
+      "pages": 7,
+      "printed": [
+        149,
+        155
+      ],
+      "source": "assets/source/ch-022.pdf",
+      "figures": [
+        {
+          "label": "Figure 22-1",
+          "description": "Structured approach to patients with FUO. ALT, alanine aminotransferase; AST, aspartate aminotransferase; CRP, C-reactive protein; ESR, erythrocyte sedimentation rate; 18F-FDG-PET/CT, 18F-fluorodeoxyglucose positron emission tomography combined with low-dose CT; IGRA, interferon γ release assay; LDH, lactate dehydrogenase; NSAID, nonsteroidal anti-inflammatory drug; PDCs, potentially diagnostic clues (all localizing signs, symptoms, and abnormalities potentially pointing toward a diagnosis). *If not available, gallium scintigraphy or labeled leukocyte scintigraphy is an acceptable alternative.",
+          "page": 4,
+          "image": "assets/figures/ch-022-p-04.webp",
+          "preview": "assets/figures/ch-022-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 22-2",
+          "description": "18F-FDG-PET/CT in a patient with FUO. This 72-year-old woman presented with a low-grade fever and severe fatigue of almost 3 months’ duration. An extensive history was taken, but the patient had no specific complaints and had not traveled recently. Her previous history was unremarkable, and she did not use any drugs. Physical examination, including palpation of the temporal arteries, yielded completely normal results. Laboratory examination showed normocytic anemia, a C-reactive protein level of 43 mg/L, an erythrocyte sedimentation rate of 87 mm/h, and mild hypoalbuminemia. Results of the other obligatory tests were all normal. 18F-FDG-PET/CT showed increased FDG uptake in all major arteries (carotid, jugular, and subclavian arteries; thoracic and abdominal aorta; iliac, femoral, and popliteal arteries) and in the soft tissue around the shoulders, hips, and knees—findings compatible with large-vessel vasculitis and polymyalgia rheumatica. Within 1 week after the initiation of treatment with prednisone (60 mg once daily), the patient completely recovered. After 1 month, the prednisone dose was slowly tapered.",
+          "page": 6,
+          "image": "assets/figures/ch-022-p-06.webp",
+          "preview": "assets/figures/ch-022-p-06-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 22-1",
+          "description": "Etiology of FUO: Pooled Results of Large Studies Published in the Past 20 Years (2003–2023)",
+          "page": 1
+        },
+        {
+          "label": "Table 22-2",
+          "description": "Reported Causes of Fever of Unknown Origin (FUO)a",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Syncope",
+      "section": "neurology",
+      "pages": 8,
+      "printed": [
+        155,
+        162
+      ],
+      "source": "assets/source/ch-023.pdf",
+      "figures": [
+        {
+          "label": "Figure 23-1",
+          "description": "The baroreflex. A decrease in arterial pressure unloads the baroreceptors—the terminals of afferent fibers of the glossopharyngeal and vagus nerves—that are situated in the carotid sinus and aortic arch. This leads to a reduction in the afferent impulses that are relayed from these mechanoreceptors through the glossopharyngeal and vagus nerves to the nucleus of the tractus solitarius (NTS) in the dorsomedial medulla. The reduced baroreceptor afferent activity produces a decrease in vagal nerve input to the sinus node that is mediated via connections of the NTS to the nucleus ambiguus (NA). There is an increase in sympathetic efferent activity that is mediated by the NTS projections to the caudal ventrolateral medulla (CVLM) (an excitatory pathway) and from there to the rostral ventrolateral medulla (RVLM) (an inhibitory pathway). The activation of RVLM presympathetic neurons in response to hypotension is thus predominantly due to disinhibition. In response to a sustained fall in blood pressure, vasopressin release is mediated by projections from the A1 noradrenergic cell group in the ventrolateral medulla. This projection activates vasopressin-synthesizing neurons in the magnocellular portion of the paraventricular nucleus (PVN) and the supraoptic nucleus (SON) of the hypothalamus. Blue denotes sympathetic neurons, and green denotes parasympathetic neurons. (From R Freeman: Neurogenic orthostatic hypotension. N Engl J Med 358:615, 2008. Copyright © 2008 Massachusetts Medical Society. Reprinted with permission.)",
+          "page": 3,
+          "image": "assets/figures/ch-023-p-03.webp",
+          "preview": "assets/figures/ch-023-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 23-2",
+          "description": "A. The paroxysmal hypotensive-bradycardic response that is characteristic of neurally mediated syncope. Noninvasive beat-to-beat blood pressure and heart rate are shown >5 min (from 60 to 360 s) of an upright tilt on a tilt table. B. The same tracing expanded to show 80 s of the episode (from 80 to 200 s). BP, blood pressure; bpm, beats per minute; HR, heart rate.",
+          "page": 3,
+          "image": "assets/figures/ch-023-p-03.webp",
+          "preview": "assets/figures/ch-023-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 23-3",
+          "description": "A. The gradual fall in blood pressure without a compensatory heart rate increase that is characteristic of orthostatic hypotension due to autonomic failure. Blood pressure and heart rate are shown >5 min (from 60 to 360 s) of an upright tilt on a tilt table. B. The same tracing expanded to show 40 s of the episode (from 180 to 220 s). BP, blood pressure; bpm, beats per minute; HR, heart rate.",
+          "page": 5,
+          "image": "assets/figures/ch-023-p-05.webp",
+          "preview": "assets/figures/ch-023-p-05-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 23-1",
+          "description": "High-Risk Features Indicating Hospitalization or Intensive",
+          "page": 2
+        },
+        {
+          "label": "Table 23-2",
+          "description": "Causes of Syncope",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Dizziness and Vertigo",
+      "section": "neurology",
+      "pages": 4,
+      "printed": [
+        162,
+        165
+      ],
+      "source": "assets/source/ch-024.pdf",
+      "figures": [
+        {
+          "label": "Figure 24-1",
+          "description": "Modified Epley maneuver for treatment of benign paroxysmal positional vertigo of the right (top panels) and left (bottom panels) posterior semicircular canals. Step 1. With the patient seated, turn the head 45 degrees toward the affected ear. Step 2. Keeping the head turned, lower the patient to the head-hanging position and hold for at least 30 s and until nystagmus disappears. Step 3. Without lifting the head, turn it 90 degrees toward the other side. Hold for another 30 s. Step 4. Rotate the patient onto their side while turning the head another 90 degrees, so that the nose is pointed down 45 degrees. Hold again for 30 s. Step 5. Have the patient sit up on the side of the table. After a brief rest, the maneuver should be repeated to confirm successful treatment. (Reproduced with permission from Chicago Dizziness and Hearing (CDH). Figure adapted from http://www.dizziness-and-balance.com/disorders/bppv/movies/Epley-480x640.avi.)",
+          "page": 3,
+          "image": "assets/figures/ch-024-p-03.webp",
+          "preview": "assets/figures/ch-024-p-03-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 24-1",
+          "description": "Features of Peripheral and Central Vertigo",
+          "page": 2
+        },
+        {
+          "label": "Table 24-2",
+          "description": "Treatment of Vertigo",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "title": "Fatigue",
+      "section": "neurology",
+      "pages": 4,
+      "printed": [
+        165,
+        168
+      ],
+      "source": "assets/source/ch-025.pdf",
+      "figures": [],
+      "tables": []
+    },
+    {
+      "number": 26,
+      "title": "Neurologic Causes of Weakness and Paralysis",
+      "section": "neurology",
+      "pages": 5,
+      "printed": [
+        168,
+        172
+      ],
+      "source": "assets/source/ch-026.pdf",
+      "figures": [
+        {
+          "label": "Figure 26-1",
+          "description": "The corticospinal and bulbospinal upper motor neuron pathways. Upper motor neurons have their cell bodies in layer V of the primary motor cortex (the precentral gyrus, or Brodmann area 4) and in the premotor and supplemental motor cortex (area 6). The upper motor neurons in the primary motor cortex are somatotopically organized (right side of figure). Axons of the upper motor neurons descend through the subcortical white matter and the posterior limb of the internal capsule. Axons of the pyramidal or corticospinal system descend through the brainstem in the cerebral peduncle of the midbrain, the basis pontis, and the medullary pyramids. At the cervicomedullary junction, most corticospinal axons decussate into the contralateral corticospinal tract of the lateral spinal cord, but 10–30% remain ipsilateral in the anterior spinal cord. Corticospinal neurons synapse on premotor interneurons, but some—especially in the cervical enlargement and those connecting with motor neurons to distal limb muscles— make direct monosynaptic connections with lower motor neurons. They innervate most densely the lower motor neurons of hand muscles and are involved in the execution of learned, fine movements. Corticobulbar neurons are similar to corticospinal neurons but innervate brainstem motor nuclei. Bulbospinal upper motor neurons influence strength and tone but are not part of the pyramidal system. The descending ventromedial bulbospinal pathways originate in the tectum of the midbrain (tectospinal pathway), the vestibular nuclei (vestibulospinal pathway), and the reticular formation (reticulospinal pathway). These pathways influence axial and proximal muscles and are involved in the maintenance of posture and integrated movements of the limbs and trunk. The descending ventrolateral bulbospinal pathways, which originate predominantly in the red nucleus (rubrospinal pathway), facilitate distal limb muscles. The bulbospinal system sometimes is referred to as the extrapyramidal upper motor neuron system. In all figures, nerve cell bodies and axon terminals are shown, respectively, as closed circles and forks.",
+          "page": 2,
+          "image": "assets/figures/ch-026-p-02.webp",
+          "preview": "assets/figures/ch-026-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 26-2",
+          "description": "Alpha motor neurons activate the extrafusal fibers that generate skeletal muscle force. Their loss causes lower motor neuron weakness. Gamma motor neurons act on intrafusal fibers within muscle spindles and help regulate the response to stretch.",
+          "page": 3,
+          "image": "assets/figures/ch-026-p-03.webp",
+          "preview": "assets/figures/ch-026-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 26-3",
+          "description": "An algorithm for the initial workup of a patient with weakness. CT, computed tomography; EMG, electromyography; LMN, lower motor neuron; MRI, magnetic resonance imaging; NCS, nerve conduction studies; UMN, upper motor neuron.",
+          "page": 4,
+          "image": "assets/figures/ch-026-p-04.webp",
+          "preview": "assets/figures/ch-026-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 26-1",
+          "description": "Signs That Distinguish the Origin of Weakness",
+          "page": 1
+        },
+        {
+          "label": "Table 26-2",
+          "description": "Causes of Episodic Generalized Weakness",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Numbness, Tingling, and Sensory Loss",
+      "section": "neurology",
+      "pages": 6,
+      "printed": [
+        172,
+        177
+      ],
+      "source": "assets/source/ch-027.pdf",
+      "figures": [
+        {
+          "label": "Figure 27-1",
+          "description": "The main somatosensory pathways. The spinothalamic tract (pain, thermal sense) and the posterior column–lemniscal system (touch, pressure, joint position) are shown. Offshoots from the ascending anterolateral fasciculus (spinothalamic tract) to nuclei in the medulla, pons, and mesencephalon and nuclear terminations of the tract are indicated. (Reproduced with permission from AH Ropper, MA Samuels: Adams and Victor’s Principles of Neurology, 9th ed. New York, McGraw-Hill, 2009.)",
+          "page": 2,
+          "image": "assets/figures/ch-027-p-02.webp",
+          "preview": "assets/figures/ch-027-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 27-2",
+          "description": "The cutaneous fields of peripheral nerves. (Reproduced with permission from W Haymaker, B Woodhall: Peripheral Nerve Injuries, 2nd ed. Philadelphia, Saunders, 1953.)",
+          "page": 3,
+          "image": "assets/figures/ch-027-p-03.webp",
+          "preview": "assets/figures/ch-027-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 27-3",
+          "description": "Distribution of the sensory spinal roots on the surface of the body (dermatomes). (Reproduced with permission from Receptors of the somatosensory system. In ER Kandel, JD Koester, SH Mack, SA Siegelbaum. Principles of Neural science, 6th ed. New York: McGraw Hill; 2021.)",
+          "page": 4,
+          "image": "assets/figures/ch-027-p-04.webp",
+          "preview": "assets/figures/ch-027-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 27-1",
+          "description": "Testing Primary Sensation",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "title": "Gait Disorders, Imbalance, and Falls",
+      "section": "neurology",
+      "pages": 5,
+      "printed": [
+        177,
+        181
+      ],
+      "source": "assets/source/ch-028.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 28-1",
+          "description": "Prevalence of Neurologic Gait Disorders",
+          "page": 1
+        },
+        {
+          "label": "Table 28-2",
+          "description": "Features of Cerebellar Ataxia, Sensory Ataxia, and Frontal Gait Disorders",
+          "page": 3
+        },
+        {
+          "label": "Table 28-3",
+          "description": "Common Risk Factors for Falls in Older Adults",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "title": "Confusion and Delirium",
+      "section": "neurology",
+      "pages": 6,
+      "printed": [
+        181,
+        186
+      ],
+      "source": "assets/source/ch-029.pdf",
+      "figures": [
+        {
+          "label": "Figure 29-1",
+          "description": "Delirium management and prevention: a checklist for hospitalized patients. Effective management of delirium relies on broad efforts to promote wakefulness (A) and sleep (B). CPO, continuous pulse oximetry.",
+          "page": 6,
+          "image": "assets/figures/ch-029-p-06.webp",
+          "preview": "assets/figures/ch-029-p-06-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 29-1",
+          "description": "Differential Diagnosis of Delirium",
+          "page": 4
+        },
+        {
+          "label": "Table 29-2",
+          "description": "Stepwise Evaluation of a Patient with Delirium",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "title": "Coma",
+      "section": "neurology",
+      "pages": 8,
+      "printed": [
+        186,
+        193
+      ],
+      "source": "assets/source/ch-030.pdf",
+      "figures": [
+        {
+          "label": "Figure 30-1",
+          "description": "Types of cerebral herniation: (A) uncal; (B) central; (C ) transfalcial; and (D) foraminal.",
+          "page": 2,
+          "image": "assets/figures/ch-030-p-02.webp",
+          "preview": "assets/figures/ch-030-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 30-2",
+          "description": "Axial (A) and coronal (B) T2-weighted magnetic resonance images from a stuporous patient with a left third nerve palsy from a large left-sided meningioma. A. The upper midbrain is compressed and displaced horizontally away from the mass, and there is transtentorial herniation of the medial temporal lobe structures, including the uncus. B. The lateral ventricle opposite to the mass has become enlarged as a result of compression of the third ventricle.",
+          "page": 3,
+          "image": "assets/figures/ch-030-p-03.webp",
+          "preview": "assets/figures/ch-030-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 30-3",
+          "description": "Examination of brainstem reflexes in coma. Midbrain and third nerve function are tested by pupillary reaction to light, pontine function by spontaneous and reflex eye movements and corneal responses, and medullary function by respiratory and pharyngeal responses. Reflex conjugate, horizontal eye movements are dependent on the medial longitudinal fasciculus (MLF) interconnecting the sixth and contralateral third nerve nuclei. Head rotation (oculocephalic reflex) or caloric stimulation of the labyrinths (oculovestibular reflex) elicits contraversive eye movements (for details, see text).",
+          "page": 5,
+          "image": "assets/figures/ch-030-p-05.webp",
+          "preview": "assets/figures/ch-030-p-05-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 30-1",
+          "description": "Differential Diagnosis of Coma",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "title": "Dementia",
+      "section": "neurology",
+      "pages": 8,
+      "printed": [
+        193,
+        200
+      ],
+      "source": "assets/source/ch-031.pdf",
+      "figures": [
+        {
+          "label": "Figure 31-1",
+          "description": "Alzheimer’s disease (AD). Axial T1-weighted MRI and 18F-florbetapir amyloid PET images from a 62-year-old healthy control (left) and 60-year-old with dementia due to AD (right panels). Note the reduction in medial temporal volumes and prominent sulci on MRI in the patient with AD. Amyloid PET demonstrates a white matter only binding pattern in the healthy control (negative scan), whild the patient with AD demonstrates diffuse neocortical binding and blurring of gray/white matter contrast (positive scan). (Images courtesy of Gil Rabinovici, University of California, San Francisco.)",
+          "page": 6,
+          "image": "assets/figures/ch-031-p-06.webp",
+          "preview": "assets/figures/ch-031-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 31-2",
+          "description": "Diffuse white matter disease. Axial fluid-attenuated inversion recovery (FLAIR) magnetic resonance image through the lateral ventricles reveals multiple areas of hyperintensity (arrows) involving the periventricular white matter as well as the corona radiata and striatum. Although seen in some individuals with normal cognition, this appearance is more pronounced in patients with dementia of a vascular etiology.",
+          "page": 6,
+          "image": "assets/figures/ch-031-p-06.webp",
+          "preview": "assets/figures/ch-031-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 31-3",
+          "description": "Normal-pressure hydrocephalus. A. Sagittal T1-weighted magnetic resonance image (MRI) demonstrates dilation of the lateral ventricle and stretching of the corpus callosum (arrows), depression of the floor of the third ventricle (single arrowhead), and enlargement of the aqueduct (double arrowheads). Note the diffuse dilation of the lateral, third, and fourth ventricles with a patent aqueduct, typical of communicating hydrocephalus. B. Axial T2-weighted MRIs demonstrate dilation of the lateral ventricles. This patient underwent successful ventriculoperitoneal shunting.",
+          "page": 6,
+          "image": "assets/figures/ch-031-p-06.webp",
+          "preview": "assets/figures/ch-031-p-06-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 31-1",
+          "description": "Differential Diagnosis of Dementia",
+          "page": 2
+        },
+        {
+          "label": "Table 31-2",
+          "description": "The Molecular Basis for Degenerative Dementia",
+          "page": 3
+        },
+        {
+          "label": "Table 31-3",
+          "description": "Evaluation of the Patient with Dementia",
+          "page": 3
+        },
+        {
+          "label": "Table 31-4",
+          "description": "Clinical Differentiation of the Major Dementias",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "title": "Aphasia, Memory Loss, and Other Cognitive Disorders",
+      "section": "neurology",
+      "pages": 10,
+      "printed": [
+        200,
+        209
+      ],
+      "source": "assets/source/ch-032.pdf",
+      "figures": [
+        {
+          "label": "Figure 32-1",
+          "description": "Lateral (top) and medial (bottom) views of the cerebral hemispheres. The numbers refer to the Brodmann cytoarchitectonic designations. Area 17 corresponds to the primary visual cortex, 41–42 to the primary auditory cortex, 1–3 to the primary somatosensory cortex, and 4 to the primary motor cortex. The rest of the cerebral cortex contains association areas. AG, angular gyrus; B, Broca’s area; CC, corpus callosum; CG, cingulate gyrus; DLPFC, dorsolateral prefrontal cortex; FEF, frontal eye fields (premotor cortex); FG, fusiform gyrus; IPL, inferior parietal lobule; ITG, inferior temporal gyrus; LG, lingual gyrus; MPFC, medial prefrontal cortex; MTG, middle temporal gyrus; OFC, orbitofrontal cortex; PHG, parahippocampal gyrus; PPC, posterior parietal cortex; PSC, peristriate cortex; SC, striate cortex; SMG, supramarginal gyrus; SPL, superior parietal lobule; STG, superior temporal gyrus; STS, superior temporal sulcus; TP, temporopolar cortex; W, Wernicke’s area.",
+          "page": 1,
+          "image": "assets/figures/ch-032-p-01-fig-1.webp",
+          "preview": "assets/figures/ch-032-p-01-fig-1-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 32-2",
+          "description": "Functional magnetic resonance imaging of language and spatial attention in neurologically intact subjects. The red and black areas show regions of task-related significant activation. (Top) The subjects were asked to determine if two words were synonymous. This language task led to the simultaneous activation of the two components of the language network, Broca’s area (B) and Wernicke’s area (W). The activations are exclusively in the left hemisphere. (Bottom) The subjects were asked to shift spatial attention to a peripheral target. This task led to the simultaneous activation of the three epicenters of the attentional network: the posterior parietal cortex (P), the frontal eye fields (F), and the cingulate gyrus (CG). The activations are predominantly in the right hemisphere. (Courtesy of Darren Gitelman, MD.)",
+          "page": 5,
+          "image": "assets/figures/ch-032-p-05.webp",
+          "preview": "assets/figures/ch-032-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 32-3",
+          "description": "A. A 47-year-old man with a large frontoparietal lesion in the right hemisphere was asked to circle all the A’s. Only targets on the right are circled. This is a manifestation of left hemispatial neglect. B. A 70-year-old woman with a 2-year history of degenerative dementia was able to circle most of the small targets but ignored the larger ones. This is a manifestation of simultanagnosia.",
+          "page": 6,
+          "image": "assets/figures/ch-032-p-06.webp",
+          "preview": "assets/figures/ch-032-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 32-4",
+          "description": "Four focal dementia syndromes and their most likely neuropathologic correlates. AD, Alzheimer’s disease; bvFTD, behavioral variant frontotemporal dementia; DAT, amnestic dementia of the Alzheimer type; FTLD, frontotemporal lobar degeneration (tau or TDP-43 type); LBD, Lewy body disease; PCA, posterior cortical atrophy syndrome; PPA, primary progressive aphasia.",
+          "page": 7,
+          "image": "assets/figures/ch-032-p-07.webp",
+          "preview": "assets/figures/ch-032-p-07-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 32-1",
+          "description": "Clinical Features of Aphasias and Related Conditions Commonly Seen in Cerebrovascular Accidents",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "title": "Sleep Disorders",
+      "section": "neurology",
+      "pages": 12,
+      "printed": [
+        209,
+        220
+      ],
+      "source": "assets/source/ch-033.pdf",
+      "figures": [
+        {
+          "label": "Figure 33-1",
+          "description": "Wake-sleep architecture. Alternating stages of wakefulness, the three stages of non–rapid eye movement sleep (N1–N3), and rapid eye movement (REM) sleep (solid bars) occur over the course of the night for representative young and older adult men. Characteristic features of sleep in older people include reduction of N3 slow-wave sleep, frequent spontaneous awakenings, early sleep onset, and early morning awakening.",
+          "page": 2,
+          "image": "assets/figures/ch-033-p-02.webp",
+          "preview": "assets/figures/ch-033-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 33-2",
+          "description": "Relationship of drugs for insomnia with wake-sleep systems. The arousal system in the brain (green) includes monoaminergic, glutamatergic, and cholinergic neurons in the brainstem that activate neurons in the hypothalamus, thalamus, basal forebrain, and cerebral cortex. Orexin neurons (blue) in the hypothalamus, which are lost in narcolepsy, reinforce and stabilize arousal by activating other components of the arousal system. The sleep-promoting system (red) consists of GABAergic neurons in the preoptic area and brainstem that inhibit the components of the arousal system, thus allowing sleep to occur. Drugs used to treat insomnia include those that block the effects of arousal system neurotransmitters (green and blue) and those that enhance the effects of γ-aminobutyric acid (GABA) produced by the sleep system (red).",
+          "page": 3,
+          "image": "assets/figures/ch-033-p-03.webp",
+          "preview": "assets/figures/ch-033-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 33-3",
+          "description": "Polysomnographic recordings of a healthy individual and a patient with narcolepsy. The healthy individual has a long period or NREM sleep before entering REM sleep, but the individual with narcolepsy enters rapid eye movement (REM) sleep quickly at night and has moderately fragmented sleep. During the day, the healthy participant stays awake from 8:00 A.M. until midnight, but the patient with narcolepsy dozes off frequently, with many daytime naps that include REM sleep.",
+          "page": 6,
+          "image": "assets/figures/ch-033-p-06.webp",
+          "preview": "assets/figures/ch-033-p-06-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 33-1",
+          "description": "Evaluation of the Patient with Excessive Daytime Sleepiness",
+          "page": 5
+        },
+        {
+          "label": "Table 33-2",
+          "description": "Methods to Improve Sleep Hygiene in Insomnia Patients",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "title": "Disorders of the Eye",
+      "section": "senses",
+      "pages": 18,
+      "printed": [
+        220,
+        237
+      ],
+      "source": "assets/source/ch-034.pdf",
+      "figures": [
+        {
+          "label": "Figure 34-1",
+          "description": "Ventral view of the brain, correlating patterns of visual field loss with the sites of lesions in the visual pathway. The visual fields overlap partially, creating 120° of central binocular field flanked by a 40° monocular crescent on either side. The visual field maps in this figure were done with a computer-driven perimeter (Humphrey Instruments, Carl Zeiss, Inc.). It plots the retinal sensitivity to light in the central 30° by using a gray scale format. Areas of visual field loss are shown in black. The examples of common monocular, prechiasmal field defects are all shown for the right eye. By convention, the visual fields are always recorded with the left eye’s field on the left and the right eye’s field on the right, just as the patient sees the world.",
+          "page": 4,
+          "image": "assets/figures/ch-034-p-04.webp",
+          "preview": "assets/figures/ch-034-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 34-2",
+          "description": "Roth’s spot, cotton-wool spot, and retinal hemorrhages in a 48-yearold liver transplant patient with candidemia from immunosuppression.",
+          "page": 6,
+          "image": "assets/figures/ch-034-p-06-fig-2.webp",
+          "preview": "assets/figures/ch-034-p-06-fig-2-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-4",
+          "description": "Central retinal artery occlusion in a 78-year-old man reducing acuity to counting fingers in the right eye. Note the splinter hemorrhage on the optic disc and the slightly milky appearance to the macula with a cherry-red fovea.",
+          "page": 7,
+          "image": "assets/figures/ch-034-p-07-fig-4.webp",
+          "preview": "assets/figures/ch-034-p-07-fig-4-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-5",
+          "description": "Hypertensive retinopathy with blurred optic disc, scattered hemorrhages, cotton-wool spots (nerve fiber layer infarcts), and foveal exudate in a 62-year-old man with chronic renal failure and a systolic blood pressure of 220.",
+          "page": 7,
+          "image": "assets/figures/ch-034-p-07-fig-5.webp",
+          "preview": "assets/figures/ch-034-p-07-fig-5-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-6",
+          "description": "Central retinal vein occlusion can produce massive retinal hemorrhage (“blood and thunder”), ischemia, and vision loss.",
+          "page": 7,
+          "image": "assets/figures/ch-034-p-07-fig-6.webp",
+          "preview": "assets/figures/ch-034-p-07-fig-6-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-3",
+          "description": "Hollenhorst plaque lodged at the bifurcation of a retinal arteriole proves that a patient is shedding emboli from the carotid artery, great vessels, or heart.",
+          "page": 7,
+          "image": "assets/figures/ch-034-p-07-fig-3.webp",
+          "preview": "assets/figures/ch-034-p-07-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-7",
+          "description": "Anterior ischemic optic neuropathy from temporal arteritis in a 64-year-old woman with acute disc swelling, splinter hemorrhages, visual loss, and an erythrocyte sedimentation rate of 60 mm/h.",
+          "page": 8,
+          "image": "assets/figures/ch-034-p-08-fig-7.webp",
+          "preview": "assets/figures/ch-034-p-08-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-8",
+          "description": "Retrobulbar optic neuritis is characterized by a normal fundus examination initially, hence the rubric “the doctor sees nothing, and the patient sees nothing.” Optic atrophy develops after severe or repeated attacks.",
+          "page": 8,
+          "image": "assets/figures/ch-034-p-08-fig-8.webp",
+          "preview": "assets/figures/ch-034-p-08-fig-8-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-9",
+          "description": "Optic atrophy is not a specific diagnosis but refers to the combination of optic disc pallor, arteriolar narrowing, and nerve fiber layer destruction produced by a host of eye diseases, especially optic neuropathies.",
+          "page": 9,
+          "image": "assets/figures/ch-034-p-09-fig-9.webp",
+          "preview": "assets/figures/ch-034-p-09-fig-9-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-10",
+          "description": "Papilledema in a young, obese woman with idiopathic intracranial hypertension (top), showing resolution after placement of a lumboperitoneal shunt (bottom).",
+          "page": 9,
+          "image": "assets/figures/ch-034-p-09-fig-10.webp",
+          "preview": "assets/figures/ch-034-p-09-fig-10-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-11",
+          "description": "Optic disc drusen are calcified, mulberry-like deposits of unknown etiology within the optic disc, giving rise to “pseudopapilledema.”",
+          "page": 10,
+          "image": "assets/figures/ch-034-p-10-fig-11.webp",
+          "preview": "assets/figures/ch-034-p-10-fig-11-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-12",
+          "description": "Retinal detachment appears as an elevated sheet of retinal tissue with folds. In this patient, the fovea was spared, so acuity was normal, but an inferior detachment produced a superior scotoma.",
+          "page": 10,
+          "image": "assets/figures/ch-034-p-10-fig-12.webp",
+          "preview": "assets/figures/ch-034-p-10-fig-12-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-13",
+          "description": "Glaucoma results in “cupping” as the neural rim is destroyed and the central cup becomes enlarged and excavated. The cup-to-disc ratio is about 0.8 in this patient.",
+          "page": 11,
+          "image": "assets/figures/ch-034-p-11-fig-13.webp",
+          "preview": "assets/figures/ch-034-p-11-fig-13-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-14",
+          "description": "Age-related macular degeneration consisting of scattered yellow drusen in the macula (dry form) and a crescent of fresh hemorrhage temporal to the fovea from a subretinal neovascular membrane (wet form).",
+          "page": 12,
+          "image": "assets/figures/ch-034-p-12-fig-14.webp",
+          "preview": "assets/figures/ch-034-p-12-fig-14-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-15",
+          "description": "Proliferative diabetic retinopathy in a 25-year-old man with an 18-year history of diabetes, showing neovascular vessels emanating from the optic disc, retinal and vitreous hemorrhage, cotton-wool spots, and macular exudate. Round spots in the periphery represent recently applied panretinal photocoagulation.",
+          "page": 12,
+          "image": "assets/figures/ch-034-p-12-fig-15.webp",
+          "preview": "assets/figures/ch-034-p-12-fig-15-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-16",
+          "description": "Retinitis pigmentosa with black clumps of pigment known as “bone spicules.” The patient had peripheral visual field loss with sparing of central (macular) vision.",
+          "page": 13,
+          "image": "assets/figures/ch-034-p-13-fig-16.webp",
+          "preview": "assets/figures/ch-034-p-13-fig-16-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-17",
+          "description": "Melanoma of the choroid, appearing as an elevated dark mass in the inferior fundus, with overlying hemorrhage. The black line denotes the plane of the optical coherence tomography scan (below) showing the subretinal tumor.",
+          "page": 13,
+          "image": "assets/figures/ch-034-p-13-fig-17.webp",
+          "preview": "assets/figures/ch-034-p-13-fig-17-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 34-18",
+          "description": "Bitemporal hemianopia (top), with corresponding thinning of the ganglion cell complex in the nasal maculae bilaterally (middle) and reduced retinal nerve fiber layer thickness along the temporal and nasal edges of the optic discs (red zone <1%) from compression of the optic chiasm by a pituitary adenoma (bottom).",
+          "page": 14,
+          "image": "assets/figures/ch-034-p-14.webp",
+          "preview": "assets/figures/ch-034-p-14-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 34-19",
+          "description": "Left internuclear ophthalmoplegia (INO). A. In primary position of gaze, the eyes appear normal. B. Horizontal gaze to the left is intact. C. On attempted horizontal gaze to the right, the left eye fails to adduct. In mildly affected patients, the eye may adduct partially or more slowly than normal. Nystagmus is usually present in the abducted eye. D. T2-weighted axial magnetic resonance image through the pons showing a demyelinating plaque in the left medial longitudinal fasciculus (arrow).",
+          "page": 17,
+          "image": "assets/figures/ch-034-p-17.webp",
+          "preview": "assets/figures/ch-034-p-17-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": []
+    },
+    {
+      "number": 35,
+      "title": "Disorders of Smell and Taste",
+      "section": "senses",
+      "pages": 8,
+      "printed": [
+        237,
+        244
+      ],
+      "source": "assets/source/ch-035.pdf",
+      "figures": [
+        {
+          "label": "Figure 35-1",
+          "description": "Anatomy of the nose, showing the distribution of olfactory receptors in the roof of the nasal cavity. (Copyright David Klemm, Faculty and Curriculum Support [FACS], Georgetown University Medical Center.)",
+          "page": 2,
+          "image": "assets/figures/ch-035-p-02.webp",
+          "preview": "assets/figures/ch-035-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 35-2",
+          "description": "Schematic of the layers and wiring of the olfactory bulb. Each receptor type (red, green, blue) projects to a common glomerulus. The neural activity within each glomerulus is modulated by periglomerular cells. The activity of the primary projection cells, the mitral and tufted cells, is modulated by granule cells, periglomerular cells, and secondary dendrites from adjacent mitral and tufted cells. (Adapted from https://medicine.yale.edu/.)",
+          "page": 2,
+          "image": "assets/figures/ch-035-p-02.webp",
+          "preview": "assets/figures/ch-035-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 35-3",
+          "description": "Anatomy of the base of the brain showing the primary olfactory cortex.",
+          "page": 2,
+          "image": "assets/figures/ch-035-p-02.webp",
+          "preview": "assets/figures/ch-035-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 35-4",
+          "description": "Schematic of the taste bud and its opening (pore), as well as the location of buds on the three major types of papillae: fungiform (anterior), foliate (lateral), and circumvallate (posterior). TRC, taste receptor cell.",
+          "page": 3,
+          "image": "assets/figures/ch-035-p-03.webp",
+          "preview": "assets/figures/ch-035-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 35-5",
+          "description": "Schematic of the cranial nerves (CNs) that mediate taste function, including the chorda tympani nerve (CN VII), the glossopharyngeal nerve (CN IX), and the vagus nerve (CN X). (Copyright David Klemm, Faculty and Curriculum Support [FACS], Georgetown University Medical Center.)",
+          "page": 3,
+          "image": "assets/figures/ch-035-p-03-fig-5.webp",
+          "preview": "assets/figures/ch-035-p-03-fig-5-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 35-6",
+          "description": "Scores on the University of Pennsylvania Smell Identification Test (UPSIT) as a function of subject age and sex. Numbers by each data point indicate sample sizes. Women identify odorants better than men at all ages. (Reproduced with permission from RL Doty. Measurement of chemosensory function. WJOHNS 4:11-28, 2018.)",
+          "page": 4,
+          "image": "assets/figures/ch-035-p-04.webp",
+          "preview": "assets/figures/ch-035-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 35-1",
+          "description": "Disorders and Conditions Associated with Compromised Olfactory Function, as Measured by Olfactory Testing",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "title": "Disorders of Hearing",
+      "section": "senses",
+      "pages": 9,
+      "printed": [
+        244,
+        252
+      ],
+      "source": "assets/source/ch-036.pdf",
+      "figures": [
+        {
+          "label": "Figure 36-1",
+          "description": "Ear anatomy. A. Drawing of modified coronal section through external ear and temporal bone, with structures of the middle and inner ear demonstrated. B. High-resolution view of inner ear.",
+          "page": 2,
+          "image": "assets/figures/ch-036-p-02.webp",
+          "preview": "assets/figures/ch-036-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 36-2",
+          "description": "Presbycusis or age-related hearing loss. The audiogram shows a moderate to severe downsloping sensorineural hearing loss typical of presbycusis. The loss of high-frequency hearing is associated with a decreased speech discrimination score; consequently, patients complain of lack of clarity of hearing, especially in a noisy background. HL, hearing threshold level; SRT, speech reception threshold.",
+          "page": 3,
+          "image": "assets/figures/ch-036-p-03.webp",
+          "preview": "assets/figures/ch-036-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 36-3",
+          "description": "Stapedectomy. The fixation of stapes in otosclerosis can be addressed by placing a piston prosthesis from the incus to a small fenestration in the stapes footplate. This operation is successful in addressing the conductive hearing loss associated with otosclerosis. (Reproduced with permission from Julia Lerner.)",
+          "page": 6,
+          "image": "assets/figures/ch-036-p-06-fig-3.webp",
+          "preview": "assets/figures/ch-036-p-06-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 36-4",
+          "description": "A cochlear implant is composed of an external microphone and speech processor worn on the ear and a receiver implanted underneath the temporalis muscle. The internal receiver is attached to an electrode that is placed surgically in the cochlea.",
+          "page": 8,
+          "image": "assets/figures/ch-036-p-08-fig-4.webp",
+          "preview": "assets/figures/ch-036-p-08-fig-4-sm.webp",
+          "focused": true
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 36-1",
+          "description": "Common Causes of Conductive, Mixed, and Sensorineural",
+          "page": 3
+        },
+        {
+          "label": "Table 36-2",
+          "description": "Signs and Symptoms Suggestive of Hearing Loss",
+          "page": 5
+        },
+        {
+          "label": "Table 36-3",
+          "description": "Decibel (Loudness) Level of Common",
+          "page": 8
+        },
+        {
+          "label": "Table 36-4",
+          "description": "OSHA Daily Permissible Noise Level Exposure",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "title": "Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat",
+      "section": "senses",
+      "pages": 9,
+      "printed": [
+        252,
+        260
+      ],
+      "source": "assets/source/ch-037.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 37-1",
+          "description": "Indications for Antibiotic Treatment of Acute Otitis Media",
+          "page": 3
+        },
+        {
+          "label": "Table 37-2",
+          "description": "Indications for Antibiotic Treatment of Acute Sinusitis",
+          "page": 5
+        },
+        {
+          "label": "Table 37-3",
+          "description": "Clinical Findings That Suggest Various Forms of",
+          "page": 6
+        },
+        {
+          "label": "Table 37-4",
+          "description": "The Centor Criteria and the Probability of Streptococcal",
+          "page": 7
+        },
+        {
+          "label": "Table 37-5",
+          "description": "Antibiotic Treatment of Group A Streptococcal",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "title": "Oral Manifestations of Disease",
+      "section": "senses",
+      "pages": 8,
+      "printed": [
+        260,
+        267
+      ],
+      "source": "assets/source/ch-038.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 38-1",
+          "description": "Vesicular, Bullous, or Ulcerative Lesions of the Oral Mucosa",
+          "page": 3
+        },
+        {
+          "label": "Table 38-3",
+          "description": "White Lesions of Oral Mucosa",
+          "page": 5
+        },
+        {
+          "label": "Table 38-2",
+          "description": "Pigmented Lesions of the Oral Mucosa",
+          "page": 5
+        },
+        {
+          "label": "Table 38-4",
+          "description": "Alterations of the Tongue",
+          "page": 6
+        },
+        {
+          "label": "Table 38-5",
+          "description": "Oral Lesions Associated with HIV Infection",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "title": "Dyspnea",
+      "section": "circulation",
+      "pages": 5,
+      "printed": [
+        267,
+        271
+      ],
+      "source": "assets/source/ch-039.pdf",
+      "figures": [
+        {
+          "label": "Figure 39-1",
+          "description": "Potential signaling pathways underlying the sensation of dyspnea. Dyspnea is a complex sensation that can arise from a variety of physiologic stimuli (examples in pink boxes include hypoxemia, hypercapnia, acidemia, increase in airway resistance, and decrease in lung and/or chest wall compliance). Physiologic signals are mediated via relevant receptors (examples in yellow boxes include central chemoreceptors in the medulla; peripheral chemoreceptors in the carotid body and aortic arch; mechanoreceptors in upper airways, lungs, and chest wall; and metaboreceptors in skeletal muscle) that send afferent signals to the brainstem and sensory cortex. Efferent signals are sent from the brainstem and motor cortex to the respiratory muscles and sensory cortex. Potential symptoms associated with dyspnea that may be generated by these signals are indicated in italics.",
+          "page": 2,
+          "image": "assets/figures/ch-039-p-02.webp",
+          "preview": "assets/figures/ch-039-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 39-2",
+          "description": "Possible algorithm for the evaluation of the patient with dyspnea. As described in the text, the approach should begin with a detailed history and physical examination, followed by progressive testing and ultimately more invasive testing and subspecialty referral as is indicated to determine the underlying cause of dyspnea. CBC, complete blood count; DLCO, diffusing capacity of the lungs for carbon monoxide; ECG, electrocardiogram. (Adapted from NG Karnani et al: Am Fam Physician 71:1529, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-039-p-04.webp",
+          "preview": "assets/figures/ch-039-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 39-1",
+          "description": "An Example of a Clinical Method for Rating Dyspnea:",
+          "page": 2
+        },
+        {
+          "label": "Table 39-2",
+          "description": "Differential Diagnosis of Disease Processes Underlying Dyspnea",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "title": "Cough",
+      "section": "circulation",
+      "pages": 3,
+      "printed": [
+        272,
+        274
+      ],
+      "source": "assets/source/ch-040.pdf",
+      "figures": [
+        {
+          "label": "Figure 40-1",
+          "description": "Flow-volume curve shows spikes of high expiratory flow achieved with cough.",
+          "page": 1,
+          "image": "assets/figures/ch-040-p-01.webp",
+          "preview": "assets/figures/ch-040-p-01-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 40-1",
+          "description": "Causes of Impaired Cough and Airway Clearance",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "number": 41,
+      "title": "Hemoptysis",
+      "section": "circulation",
+      "pages": 3,
+      "printed": [
+        274,
+        276
+      ],
+      "source": "assets/source/ch-041.pdf",
+      "figures": [
+        {
+          "label": "Figure 41-1",
+          "description": "Approach to the management of hemoptysis. CBC, complete blood count; CT, computed tomography; CXR, chest x-ray; UA, urinalysis.",
+          "page": 2,
+          "image": "assets/figures/ch-041-p-02.webp",
+          "preview": "assets/figures/ch-041-p-02-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": []
+    },
+    {
+      "number": 42,
+      "title": "Hypoxia and Cyanosis",
+      "section": "circulation",
+      "pages": 4,
+      "printed": [
+        276,
+        279
+      ],
+      "source": "assets/source/ch-042.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 42-1",
+          "description": "Causes of Cyanosis",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "number": 43,
+      "title": "Edema",
+      "section": "circulation",
+      "pages": 5,
+      "printed": [
+        279,
+        283
+      ],
+      "source": "assets/source/ch-043.pdf",
+      "figures": [
+        {
+          "label": "Figure 43-1",
+          "description": "Clinical conditions in which a decrease in cardiac output (A) and systemic vascular resistance (B) cause arterial underfilling with resulting neurohumoral activation and renal sodium and water retention. In addition to activating the neurohumoral axis, adrenergic stimulation causes renal vasoconstriction and enhances sodium and fluid transport by the proximal tubule epithelium. AVP, arginine vasopressin; RAAS, renin-angiotensin aldosterone system; SNS, sympathetic nervous system. (From Annals of Internal Medicine, RW Schrier: Body fluid volume regulation in health and disease: A unifying hypothesis. 113(2):155-159, 1990. Copyright © 1990, American College of Physicians. All Rights Reserved. Reprinted with the permission of American College of Physicians, Inc.)",
+          "page": 2,
+          "image": "assets/figures/ch-043-p-02.webp",
+          "preview": "assets/figures/ch-043-p-02-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 43-1",
+          "description": "Principal Causes of Generalized Edema: History, Physical Examination, and Laboratory Findings",
+          "page": 3
+        },
+        {
+          "label": "Table 43-2",
+          "description": "Drugs Associated with Edema Formation",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 44,
+      "title": "Approach to the Patient with a Heart Murmur",
+      "section": "circulation",
+      "pages": 8,
+      "printed": [
+        283,
+        290
+      ],
+      "source": "assets/source/ch-044.pdf",
+      "figures": [
+        {
+          "label": "Figure 44-1",
+          "description": "Diagram depicting principal heart murmurs. A. Presystolic murmur of mitral or tricuspid stenosis in a patient with sinus rhythm. B. Holosystolic (pansystolic) murmur of mitral or tricuspid regurgitation or of ventricular septal defect. C. Aortic ejection murmur beginning with an ejection click and fading before the second heart sound. D. Systolic murmur in pulmonic stenosis spilling through the aortic second sound, pulmonic valve closure being delayed. E. Aortic or pulmonary diastolic murmur. F. Long diastolic murmur of mitral stenosis after the opening snap (OS). G. Short mid-diastolic inflow murmur after a third heart sound. H. Continuous murmur of patent ductus arteriosus. (Courtesy of Antony and Julie Wood.)",
+          "page": 1,
+          "image": "assets/figures/ch-044-p-01.webp",
+          "preview": "assets/figures/ch-044-p-01-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-2",
+          "description": "Maximal intensity and radiation of six isolated systolic murmurs. Aortic, aortic stenosis; HCM, hypertrophic obstructive cardiomyopathy; MR, mitral regurgitation; Pulm, pulmonic stenosis; VSD, ventricular septal defect. (From JB Barlow: Perspectives on the Mitral Valve. Philadelphia, FA Davis, 1987, p 140.)",
+          "page": 2,
+          "image": "assets/figures/ch-044-p-02.webp",
+          "preview": "assets/figures/ch-044-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-3",
+          "description": "A midsystolic nonejection sound (C) occurs in mitral valve prolapse and is followed by a mid-late systolic murmur that crescendos to the second heart sound (S2). Standing decreases venous return; the heart becomes smaller; C moves closer to the first heart sound (S1), and the mitral regurgitant murmur has an earlier onset and longer duration. With prompt squatting, venous return and afterload increase; the heart becomes larger; C moves toward S2; and the duration of the murmur shortens. The systolic murmur of hypertrophic obstructive cardiomyopathy behaves similarly. (Reprinted with permission from Examination of the Heart, Part IV: Auscultation of the Heart © American Heart Association, Inc.)",
+          "page": 3,
+          "image": "assets/figures/ch-044-p-03.webp",
+          "preview": "assets/figures/ch-044-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-4",
+          "description": "Left. In valvular pulmonic stenosis with intact ventricular septum, right ventricular systolic ejection becomes progressively longer, with increasing obstruction to flow. As a result, the murmur becomes longer and louder, enveloping the aortic component of the second heart sound (A2). The pulmonic component (P2) occurs later, and splitting becomes wider but more difficult to hear because A2 is lost in the murmur and P2 becomes progressively fainter and lower pitched. As the pulmonic gradient increases, the isometric contraction phase shortens until the pulmonic valve ejection sound fuses with the first heart sound (S1). In severe pulmonic stenosis with concentric hypertrophy and decreasing right ventricular compliance, a fourth heart sound appears. Right. In tetralogy of Fallot with increasing obstruction at the pulmonic infundibular area, an increasing amount of right ventricular blood is shunted across the silent ventricular septal defect and flow across the obstructed outflow tract decreases. Therefore, with increasing obstruction, the murmur becomes shorter, earlier, and fainter. P2 is absent in severe tetralogy of Fallot. A large aortic root receives almost all cardiac output from both ventricular chambers, and the aorta dilates and is accompanied by a root ejection sound that does not vary with respiration. (Reprinted with permission from Examination of the Heart, Part IV: Auscultation of the Heart © American Heart Association, Inc.)",
+          "page": 4,
+          "image": "assets/figures/ch-044-p-04.webp",
+          "preview": "assets/figures/ch-044-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-5",
+          "description": "Differential diagnosis of a holosystolic murmur. The murmur of mitral regurgitation is best heard over the left ventricular apex. The radiation of the murmur depends on the direction in which the jet of mitral regurgitation enters into the left atrium. Differentiation of primary and secondary causes of mitral regurgitation is usually accomplished with transthoracic echocardiography, although the presence of a nonejection click and a mid-late apical systolic murmur, for example, can establish a bedside diagnosis of mitral valve prolapse (primary mitral regurgitation). Secondary mitral regurgitation can occur as a result of left ventricular remodeling. The murmur may be soft and difficult to hear. Other signs of left ventricular dysfunction may be present. Alternatively, mitral regurgitation may occur in the context of long-standing atrial fibrillation with left atrial enlargement and annular dilation (atrial functional mitral regurgitation). Ventricular size may be normal and an S4 would not be present. Greater than 80% of the tricuspid regurgitation encountered clinically is due to a secondary cause. Severe pulmonary hypertension can be appreciated by a loud, single P2. Tricuspid regurgitation may be present in the setting of pacemaker leads (see text) or in patients with carcinoid syndrome (primary tricuspid regurgitation) who usually have signs of liver involvement. A ventricular septal defect is usually manifested by a holosystolic murmur with a palpable thrill along the midto lower left sternal edge.",
+          "page": 5,
+          "image": "assets/figures/ch-044-p-05.webp",
+          "preview": "assets/figures/ch-044-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-6",
+          "description": "Diastolic filling murmur (rumble) in mitral stenosis. In mild mitral stenosis, the diastolic gradient across the valve is limited to the phases of rapid ventricular filling in early diastole and presystole. The rumble may occur during either or both periods. As the stenotic process becomes severe, a large pressure gradient exists across the valve during the entire diastolic filling period, and the rumble persists throughout diastole. As the left atrial pressure becomes greater, the interval between A2 (or P2) and the opening snap (O.S.) shortens. In severe mitral stenosis, secondary pulmonary hypertension develops and results in a loud P2 and the splitting interval usually narrows. ECG, electrocardiogram. (Reprinted with permission from Examination of the Heart, Part IV: Auscultation of the Heart. © American Heart Association, Inc.)",
+          "page": 5,
+          "image": "assets/figures/ch-044-p-05.webp",
+          "preview": "assets/figures/ch-044-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-7",
+          "description": "Comparison of the continuous murmur and the to-fro murmur. During abnormal communication between high-pressure and low-pressure systems, a large pressure gradient exists throughout the cardiac cycle, producing a continuous murmur. A classic example is patent ductus arteriosus. At times, this type of murmur can be confused with a to-fro murmur, which is a combination of systolic ejection murmur and a murmur of semilunar valve incompetence. A classic example of a to-fro murmur is aortic stenosis and regurgitation. A continuous murmur crescendos to near the second heart sound (S2), whereas a to-fro murmur has two components. The midsystolic ejection component decrescendos and disappears as it approaches S2. (Reprinted with permission from Examination of the Heart, Part IV: Auscultation of the Heart. © American Heart Association, Inc.)",
+          "page": 6,
+          "image": "assets/figures/ch-044-p-06.webp",
+          "preview": "assets/figures/ch-044-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 44-8",
+          "description": "Top. Normal physiologic splitting of the second heart sound. During expiration, the aortic (A2) and pulmonic (P2) components of the second heart sound are separated by <30 ms and are appreciated as a single sound. During inspiration, the splitting interval widens, and A2 and P2 are clearly separated into two distinct sounds. Bottom. Audible expiratory splitting. Wide physiologic splitting is caused by a delay in P2 (as, for example, with right bundle branch block) or by early closure of the aortic valve (A2, as for example with severe mitral regurgitation). Reversed splitting is caused by a delay in A2, resulting in paradoxical movement, i.e., with inspiration P2 moves toward A2, and the splitting interval narrows. Narrow physiologic splitting occurs in pulmonary hypertension, and both A2 and P2 are heard during expiration at a narrow splitting interval because of the increased intensity and high-frequency composition of P2. (Reprinted with permission from Examination of the Heart, Part IV: Auscultation of the Heart © American Heart Association, Inc.)",
+          "page": 7,
+          "image": "assets/figures/ch-044-p-07.webp",
+          "preview": "assets/figures/ch-044-p-07-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 44-1",
+          "description": "Principal Causes of Heart Murmurs",
+          "page": 2
+        },
+        {
+          "label": "Table 44-2",
+          "description": "Dynamic Auscultation: Bedside Maneuvers That Can Be",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "Palpitations",
+      "section": "circulation",
+      "pages": 1,
+      "printed": [
+        291,
+        291
+      ],
+      "source": "assets/source/ch-045.pdf",
+      "figures": [],
+      "tables": []
+    },
+    {
+      "number": 46,
+      "title": "Exercise Intolerance",
+      "section": "circulation",
+      "pages": 2,
+      "printed": [
+        291,
+        292
+      ],
+      "source": "assets/source/ch-046.pdf",
+      "figures": [
+        {
+          "label": "Figure 46-1",
+          "description": "Oxygen delivery and utilization pathway.",
+          "page": 2,
+          "image": "assets/figures/ch-046-p-02.webp",
+          "preview": "assets/figures/ch-046-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 46-2",
+          "description": "Determinants of exercise intolerance in heart failure with preserved ejection fraction (HFpEF).",
+          "page": 2,
+          "image": "assets/figures/ch-046-p-02.webp",
+          "preview": "assets/figures/ch-046-p-02-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": []
+    },
+    {
+      "number": 47,
+      "title": "Dysphagia",
+      "section": "digestion",
+      "pages": 4,
+      "printed": [
+        293,
+        296
+      ],
+      "source": "assets/source/ch-047.pdf",
+      "figures": [
+        {
+          "label": "Figure 47-1",
+          "description": "Sagittal and diagrammatic views of the musculature involved in enacting oropharyngeal swallowing. Note the dominance of the tongue in the sagittal view and the intimate relationship between the entrance to the larynx (airway) and the esophagus. In the resting configuration illustrated, the esophageal inlet is closed. This is transiently reconfigured such that the esophageal inlet is open and the laryngeal inlet closed during swallowing. (Adapted from PJ Kahrilas, in DW Gelfand and JE Richter [eds]: Dysphagia: Diagnosis and Treatment. New York, Igaku-Shoin Medical Publishers, 1989, pp. 11–28.)",
+          "page": 2,
+          "image": "assets/figures/ch-047-p-02.webp",
+          "preview": "assets/figures/ch-047-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 47-2",
+          "description": "Approach to the patient with dysphagia. Etiologies in bold print are the most common. ENT, ear, nose, and throat; GERD, gastroesophageal reflux disease.",
+          "page": 3,
+          "image": "assets/figures/ch-047-p-03.webp",
+          "preview": "assets/figures/ch-047-p-03-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": []
+    },
+    {
+      "number": 48,
+      "title": "Nausea, Vomiting, and Indigestion",
+      "section": "digestion",
+      "pages": 7,
+      "printed": [
+        296,
+        302
+      ],
+      "source": "assets/source/ch-048.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 48-1",
+          "description": "Causes of Nausea and Vomiting",
+          "page": 2
+        },
+        {
+          "label": "Table 48-2",
+          "description": "Treatment of Nausea and Vomiting",
+          "page": 4
+        },
+        {
+          "label": "Table 48-3",
+          "description": "Alarm Symptoms in Gastroesophageal Reflux Disease",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "number": 49,
+      "title": "Diarrhea and Constipation",
+      "section": "digestion",
+      "pages": 13,
+      "printed": [
+        302,
+        314
+      ],
+      "source": "assets/source/ch-049.pdf",
+      "figures": [
+        {
+          "label": "Figure 49-1",
+          "description": "Important ion transport mechanisms in the jejunum and colon, and the site of action of medications used as secretagogues in the treatment of chronic constipation. CFTR, cystic fibrosis transmembrane regulator; ClC2, type 2 chloride channel, DRA, downregulated in adenoma (also called SLC26A3); ENaC, epithelial sodium channel; GC-C, guanylate cyclase C; Na+-K+ ATPase, sodium-potassium adenosine triphosphatase; NHE3, sodium-hydrogen exchanger; NKCC1, Na-K-Cl cotransporter; SAACT, sodium amino acid co-transporters; SGLT, sodium glucose transporters.",
+          "page": 3,
+          "image": "assets/figures/ch-049-p-03.webp",
+          "preview": "assets/figures/ch-049-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 49-2",
+          "description": "Sagittal view of the anorectum (A) at rest and (B) during straining to defecate. Continence is maintained by normal rectal sensation and tonic contraction of the internal anal sphincter and the puborectalis muscle, which wraps around the anorectum, maintaining an anorectal angle between 80° and 110°. During defecation, the pelvic floor muscles (including the puborectalis) relax, allowing the anorectal angle to straighten by at least 15°, and the perineum descends by 1–3.5 cm. The external anal sphincter also relaxes and reduces pressure on the anal canal. (From The New England Journal of Medicine, A Lembo, M Camilleri; Chronic constipation, 349:1360, Copyright © 2003, Massachusetts Medical Society. Reprinted with permission from Massachusetts Medical Society.)",
+          "page": 3,
+          "image": "assets/figures/ch-049-p-03.webp",
+          "preview": "assets/figures/ch-049-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 49-3",
+          "description": "Algorithm for the management of acute diarrhea. Consider empirical treatment before evaluation with (*) metronidazole and with (†) quinolone. WBCs, white blood cells.",
+          "page": 6,
+          "image": "assets/figures/ch-049-p-06.webp",
+          "preview": "assets/figures/ch-049-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 49-4",
+          "description": "Algorithm for management of chronic diarrhea. Patients undergo an initial evaluation based on different symptom presentations, leading to selection of patients for imaging, biopsy analysis, and limited screens for organic diseases. Alb, albumin; BA, bile acid; BM, bowel movement; C4, 7 α-hydroxy-4-cholesten-3-one; CRP, C-reactive protein; ESR, erythrocyte sedimentation rate; Hb, hemoglobin; Hx, history; IBS, irritable bowel syndrome; MCH, mean corpuscular hemoglobin; MCV, mean corpuscular volume; osm, osmolality; p.r., per rectum; Rx, treatment; TTG, tissue transglutaminase. (Reproduced with permission from M Camilleri, JH Sellin, KE Barrett: Pathophysiology, evaluation, and management of chronic watery diarrhea. Gastroenterology 152:515, 2017.)",
+          "page": 9,
+          "image": "assets/figures/ch-049-p-09.webp",
+          "preview": "assets/figures/ch-049-p-09-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 49-5",
+          "description": "Algorithm for the management of constipation. abd, abdominal; Rx, treatment.",
+          "page": 12,
+          "image": "assets/figures/ch-049-p-12.webp",
+          "preview": "assets/figures/ch-049-p-12-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 49-1",
+          "description": "Normal Gastrointestinal Motility: Functions at Different",
+          "page": 2
+        },
+        {
+          "label": "Table 49-2",
+          "description": "Association Between Pathobiology of Causative Agents and Clinical Features in Acute Infectious Diarrhea",
+          "page": 5
+        },
+        {
+          "label": "Table 49-3",
+          "description": "Major Causes of Chronic Diarrhea According to",
+          "page": 7
+        },
+        {
+          "label": "Table 49-4",
+          "description": "Physical Examination in Patients with Chronic Diarrhea",
+          "page": 10
+        },
+        {
+          "label": "Table 49-5",
+          "description": "Causes of Constipation in Adults",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "number": 50,
+      "title": "Unintentional Weight Loss",
+      "section": "digestion",
+      "pages": 3,
+      "printed": [
+        314,
+        316
+      ],
+      "source": "assets/source/ch-050.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 50-1",
+          "description": "Causes of Involuntary Weight Loss",
+          "page": 2
+        },
+        {
+          "label": "Table 50-2",
+          "description": "Assessment and Testing for Involuntary Weight Loss",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "number": 51,
+      "title": "Gastrointestinal Bleeding",
+      "section": "digestion",
+      "pages": 5,
+      "printed": [
+        316,
+        320
+      ],
+      "source": "assets/source/ch-051.pdf",
+      "figures": [
+        {
+          "label": "Figure 51-1",
+          "description": "Suggested algorithm for patients with acute upper gastrointestinal bleeding (hematemesis, melena) based on endoscopic findings. aIntravenous bolus (80 mg) followed by infusion (8 mg/h) or by intermittent oral or intravenous doses (e.g., 40 mg 2–4 times per day) for 3 days. bIntravenous 50 μg bolus followed by 50 μg/h infusion for 2–5 days. cDiet after endoscopy, assuming no nausea or vomiting. dDuration after endoscopy assuming patient stable without further bleeding or concurrent medical conditions requiring hospitalization. PPI, proton pump inhibitor.",
+          "page": 2,
+          "image": "assets/figures/ch-051-p-02.webp",
+          "preview": "assets/figures/ch-051-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 51-2",
+          "description": "Suggested algorithm for patients with acute lower gastrointestinal (GI) bleeding (hematochezia). aFor patients <35 years old with minor bleeding (e.g., blood on toilet paper), normal blood pressure and heart rate, normal hemoglobin and iron panel, and no family history of colorectal cancer, some would suggest flexible sigmoidoscopy is adequate.",
+          "page": 4,
+          "image": "assets/figures/ch-051-p-04.webp",
+          "preview": "assets/figures/ch-051-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 51-1",
+          "description": "Glasgow-Blatchford Score",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "title": "Jaundice",
+      "section": "digestion",
+      "pages": 7,
+      "printed": [
+        320,
+        326
+      ],
+      "source": "assets/source/ch-052.pdf",
+      "figures": [
+        {
+          "label": "Figure 52-1",
+          "description": "Evaluation of the patient with jaundice. ALT, alanine aminotransferase; AMA, antimitochondrial antibody; ANA, antinuclear antibody; AST, aspartate aminotransferase; CMV, cytomegalovirus; EBV, Epstein-Barr virus; ERCP, endoscopic retrograde cholangiopancreatography; LKM, liver-kidney microsomal antibody; MRCP, magnetic resonance cholangiopancreatography; SMA, smooth-muscle antibody; SPEP, serum protein electrophoresis.",
+          "page": 3,
+          "image": "assets/figures/ch-052-p-03.webp",
+          "preview": "assets/figures/ch-052-p-03-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 52-1",
+          "description": "Causes of Isolated Hyperbilirubinemia",
+          "page": 4
+        },
+        {
+          "label": "Table 52-2",
+          "description": "Hepatocellular Conditions That May Produce Jaundice",
+          "page": 5
+        },
+        {
+          "label": "Table 52-3",
+          "description": "Cholestatic Conditions That May Produce Jaundice",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "number": 53,
+      "title": "Abdominal Swelling and Ascites",
+      "section": "digestion",
+      "pages": 5,
+      "printed": [
+        326,
+        330
+      ],
+      "source": "assets/source/ch-053.pdf",
+      "figures": [
+        {
+          "label": "Figure 53-1",
+          "description": "CT of a patient with a cirrhotic, nodular liver (white arrow), splenomegaly (yellow arrow), and ascites (arrowheads).",
+          "page": 2,
+          "image": "assets/figures/ch-053-p-02-fig-1.webp",
+          "preview": "assets/figures/ch-053-p-02-fig-1-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 53-2",
+          "description": "CT of a patient with peritoneal carcinomatosis (white arrow) and ascites (yellow arrow).",
+          "page": 3,
+          "image": "assets/figures/ch-053-p-03-fig-2.webp",
+          "preview": "assets/figures/ch-053-p-03-fig-2-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 53-3",
+          "description": "Algorithm for the diagnosis of ascites according to the serum-ascites albumin gradient (SAAG). IVC, inferior vena cava.",
+          "page": 4,
+          "image": "assets/figures/ch-053-p-04.webp",
+          "preview": "assets/figures/ch-053-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": []
+    },
+    {
+      "number": 54,
+      "title": "Interstitial Cystitis/Bladder Pain Syndrome",
+      "section": "renal",
+      "pages": 8,
+      "printed": [
+        330,
+        337
+      ],
+      "source": "assets/source/ch-054.pdf",
+      "figures": [
+        {
+          "label": "Figure 54-1",
+          "description": "Proposed management paradigm for the treatment of interstitial cystitis (IC)/bladder pain syndrome (BPS). HLs, Hunner lesions.",
+          "page": 6,
+          "image": "assets/figures/ch-054-p-06.webp",
+          "preview": "assets/figures/ch-054-p-06-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 54-1",
+          "description": "Workup of Patients by a Primary Care Practitioner or",
+          "page": 3
+        },
+        {
+          "label": "Table 54-2",
+          "description": "Recommendations for Investigations in Patients with",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 55,
+      "title": "Azotemia and Urinary Abnormalities",
+      "section": "renal",
+      "pages": 8,
+      "printed": [
+        337,
+        344
+      ],
+      "source": "assets/source/ch-055.pdf",
+      "figures": [
+        {
+          "label": "Figure 55-1",
+          "description": "Approach to the patient with azotemia. FeNa, fractional excretion of sodium; GBM, glomerular basement membrane; RBC, red blood cell; U, urine; WBC, white blood cell.",
+          "page": 3,
+          "image": "assets/figures/ch-055-p-03.webp",
+          "preview": "assets/figures/ch-055-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 55-2",
+          "description": "Approach to the patient with hematuria. ANCA, antineutrophil cytoplasmic antibody; ASLO, antistreptolysin O; CT, computed tomography; GBM, glomerular basement membrane; IVP, intravenous pyelography; RBC, red blood cell; UA, urinalysis; VDRL, Venereal Disease Research Laboratory; WBC, white blood cell.",
+          "page": 5,
+          "image": "assets/figures/ch-055-p-05.webp",
+          "preview": "assets/figures/ch-055-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 55-3",
+          "description": "Approach to the patient with proteinuria. Investigation of proteinuria is often initiated by a positive dipstick on routine urinalysis. Conventional dipsticks detect predominantly albumin and provide a semiquantitative assessment (trace, 1+, 2+, or 3+), which is influenced by urinary concentration as reflected by urine specific gravity (minimum, <1.005; maximum, 1.030). However, more exact determination of proteinuria should employ a spot morning protein/creatinine ratio (mg/g) or a 24-h urine collection (mg/24 h). FSGS, focal segmental glomerulosclerosis; RBC, red blood cell; UPEP, urine protein electrophoresis.",
+          "page": 6,
+          "image": "assets/figures/ch-055-p-06.webp",
+          "preview": "assets/figures/ch-055-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 55-4",
+          "description": "Approach to the patient with polyuria. ADH, antidiuretic hormone; ATN, acute tubular necrosis.",
+          "page": 7,
+          "image": "assets/figures/ch-055-p-07.webp",
+          "preview": "assets/figures/ch-055-p-07-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 55-1",
+          "description": "Initial Clinical and Laboratory Database for Defining Major Syndromes in Nephrology",
+          "page": 2
+        },
+        {
+          "label": "Table 55-2",
+          "description": "Laboratory Findings in Acute Renal Failure",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "title": "Fluid and Electrolyte Disturbances",
+      "section": "renal",
+      "pages": 19,
+      "printed": [
+        344,
+        362
+      ],
+      "source": "assets/source/ch-056.pdf",
+      "figures": [
+        {
+          "label": "Figure 56-1",
+          "description": "Circulating levels of vasopressin (AVP) in response to changes in osmolality. Plasma AVP becomes detectable in euvolemic, healthy individuals at a threshold of ~285 mOsm/kg, above which there is a linear relationship between osmolality and circulating AVP. The AVP response to osmolality is modulated strongly by volume status. The osmotic threshold is thus slightly lower in hypovolemia, with a steeper response curve; hypervolemia reduces the sensitivity of circulating AVP levels to osmolality.",
+          "page": 1,
+          "image": "assets/figures/ch-056-p-01.webp",
+          "preview": "assets/figures/ch-056-p-01-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-2",
+          "description": "The renal concentrating mechanism. Water, salt, and solute transport by both proximal and distal nephron segments participates in the renal concentrating mechanism (see text for details). Diagram showing the location of the major transport proteins involved; a loop of Henle is depicted on the left, collecting duct on the right. AQP, aquaporin; CLC-K1, chloride channel; NKCC2, Na-K-2Cl cotransporter; ROMK, renal outer medullary K+ channel; UT, urea transporter. (Reproduced with permission from JM Sands: Molecular approaches to urea transporters. J Am Soc Nephro 13(11):2795, 2002.)",
+          "page": 2,
+          "image": "assets/figures/ch-056-p-02.webp",
+          "preview": "assets/figures/ch-056-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-3",
+          "description": "Vasopressin and the regulation of water permeability in the renal collecting duct. Vasopressin binds to the type 2 vasopressin receptor (V2R) on the basolateral membrane of principal cells, activates adenylyl cyclase (AC), increases intracellular cyclic adenosine monophosphatase (cAMP), and stimulates protein kinase A (PKA) activity. Cytoplasmic vesicles carrying aquaporin-2 (AQP) water channel proteins are inserted into the luminal membrane in response to vasopressin, thereby increasing the water permeability of this membrane. When vasopressin stimulation ends, water channels are retrieved by an endocytic process and water permeability returns to its low basal rate. The AQP3 and AQP4 water channels are expressed on the basolateral membrane and complete the transcellular pathway for water reabsorption. pAQP2, phosphorylated aquaporin-2. (From Annals of Internal Medicine JM Sands, DG Bichet: Nephrogenic diabetes insipidus. 144:186, 2006. Copyright © 2006 American College of Physicians. All Rights Reserved. Reprinted with the permission of American College of Physicians, Inc.)",
+          "page": 2,
+          "image": "assets/figures/ch-056-p-02.webp",
+          "preview": "assets/figures/ch-056-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-4",
+          "description": "In a collecting-duct principal cell, sodium enters through the epithelial sodium channel (ENaC). This makes the tubular lumen electrically negative and favors potassium secretion through the ROMK and BK channels. Nearby beta-intercalated cells transport chloride through pendrin and basolateral chloride channels. Water follows the osmotic gradient through aquaporin-2 on the luminal side and aquaporins 3 and 4 on the opposite side.",
+          "page": 3,
+          "image": "assets/figures/ch-056-p-03.webp",
+          "preview": "assets/figures/ch-056-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-5",
+          "description": "The diagnostic approach to hyponatremia. (Reproduced with permission from S Kumar, T Berl: Diseases of water metabolism, in RW Schrier [ed], Atlas of Diseases of the Kidney, Philadelphia, Current Medicine, Inc, 1999.)",
+          "page": 5,
+          "image": "assets/figures/ch-056-p-05.webp",
+          "preview": "assets/figures/ch-056-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-6",
+          "description": "The diagnostic approach to hypernatremia. ECF, extracellular fluid.",
+          "page": 9,
+          "image": "assets/figures/ch-056-p-09.webp",
+          "preview": "assets/figures/ch-056-p-09-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-7",
+          "description": "The diagnostic approach to hypokalemia. See text for details. AME, apparent mineralocorticoid excess; BP, blood pressure; CCD, cortical collecting duct; DKA, diabetic ketoacidosis; FH-I, familial hyperaldosteronism type I; FHPP, familial hypokalemic periodic paralysis; GI, gastrointestinal; GRA, glucocorticoid remediable aldosteronism; HTN, hypertension; PA, primary aldosteronism; RAS, renal artery stenosis; RST, renin-secreting tumor; RTA, renal tubular acidosis; SAME, syndrome of apparent mineralocorticoid excess; TTKG, transtubular potassium gradient. (Reproduced with permission from DB Mount, K Zandi-Nejad: Disorders of potassium balance, in BM Brenner [ed], Brenner and Rector’s The Kidney, 8th ed, Philadelphia, W.B. Saunders & Company, 2008.)",
+          "page": 14,
+          "image": "assets/figures/ch-056-p-14.webp",
+          "preview": "assets/figures/ch-056-p-14-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 56-8",
+          "description": "The diagnostic approach to hyperkalemia. See text for details. ACE-I, angiotensin-converting enzyme inhibitor; ARB, angiotensin II receptor blocker; CCD, cortical collecting duct; ECG, electrocardiogram; ECV, effective circulatory volume; GFR, glomerular filtration rate; GN, glomerulonephritis; HIV, human immunodeficiency virus; LMW heparin, low-molecular-weight heparin; NSAIDs, nonsteroidal anti-inflammatory drugs; PHA, pseudohypoaldosteronism; SLE, systemic lupus erythematosus; TTKG, transtubular potassium gradient. (Reproduced with permission from DB Mount, K Zandi-Nejad: Disorders of potassium balance, in BM Brenner [ed], Brenner and Rector’s The Kidney, 8th ed, Philadelphia, W.B. Saunders & Company, 2008.)",
+          "page": 17,
+          "image": "assets/figures/ch-056-p-17.webp",
+          "preview": "assets/figures/ch-056-p-17-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 56-1",
+          "description": "Causes of the Syndrome of Inappropriate Antidiuresis (SIAD)",
+          "page": 6
+        },
+        {
+          "label": "Table 56-2",
+          "description": "Causes of Acute Hyponatremia",
+          "page": 6
+        },
+        {
+          "label": "Table 56-3",
+          "description": "Management of Hypernatremia",
+          "page": 8
+        },
+        {
+          "label": "Table 56-4",
+          "description": "Causes of Hypokalemia",
+          "page": 11
+        },
+        {
+          "label": "Table 56-5",
+          "description": "Causes of Hyperkalemia",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "number": 57,
+      "title": "Hypercalcemia and Hypocalcemia",
+      "section": "renal",
+      "pages": 5,
+      "printed": [
+        362,
+        366
+      ],
+      "source": "assets/source/ch-057.pdf",
+      "figures": [
+        {
+          "label": "Figure 57-1",
+          "description": "Homeostatic feedback mechanisms maintain extracellular calcium concentrations within a narrow physiologic range, typically 8.5–10.5 mg/dL (2.1–2.6 mM) (reference values vary slightly by lab). A decrease in extracellular (ECF) calcium (Ca2+) triggers an increase in parathyroid hormone (PTH) secretion (1) via the calcium sensor receptor (CaSR) on parathyroid chief cells. PTH, in turn, increases resorption of calcium from bone (2, left) and distal renal tubule reabsorption of filtered urinary calcium (2, right), and also stimulates renal proximal tubule 1,25(OH)2D production (3). Circulating 1,25(OH)2D acts on the small intestine to increase dietary calcium absorption (4). Collectively, these homeostatic mechanisms defend against life-threatening hypocalcemia and serve to restore serum calcium levels to normal.",
+          "page": 1,
+          "image": "assets/figures/ch-057-p-01.webp",
+          "preview": "assets/figures/ch-057-p-01-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 57-1",
+          "description": "Causes of Hypercalcemia",
+          "page": 1
+        },
+        {
+          "label": "Table 57-2",
+          "description": "Causes of Hypocalcemia",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "number": 58,
+      "title": "Acidosis and Alkalosis",
+      "section": "renal",
+      "pages": 12,
+      "printed": [
+        366,
+        377
+      ],
+      "source": "assets/source/ch-058.pdf",
+      "figures": [
+        {
+          "label": "Figure 58-1",
+          "description": "Acid-base nomogram. Shown are the 90% confidence limits (range of values) of the normal respiratory and metabolic compensations for primary acidbase disturbances. (Reproduced with permission from LL Hamm and TD DuBose Jr, in Alan S.L. Yu, et al (eds): Brenner and Rector’s The Kidney, 11th ed. Philadelphia, Elsevier, 2020.)",
+          "page": 2,
+          "image": "assets/figures/ch-058-p-02.webp",
+          "preview": "assets/figures/ch-058-p-02-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 58-1",
+          "description": "Prediction of Compensatory Responses to Simple",
+          "page": 2
+        },
+        {
+          "label": "Table 58-2",
+          "description": "Clinical Examples of Mixed Acid-Base Disorders",
+          "page": 3
+        },
+        {
+          "label": "Table 58-3",
+          "description": "Steps in Accurate Diagnosis of Acid-Base Disorders",
+          "page": 3
+        },
+        {
+          "label": "Table 58-4",
+          "description": "Causes of High-Anion Gap Metabolic Acidosis",
+          "page": 4
+        },
+        {
+          "label": "Table 58-5",
+          "description": "Causes of Non–Anion Gap Acidosis",
+          "page": 7
+        },
+        {
+          "label": "Table 58-6",
+          "description": "Causes of Metabolic Alkalosis",
+          "page": 9
+        },
+        {
+          "label": "Table 58-7",
+          "description": "Respiratory Acid-Base Disorders",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "number": 59,
+      "title": "Approach to the Patient with a Skin Disorder",
+      "section": "skin",
+      "pages": 6,
+      "printed": [
+        377,
+        382
+      ],
+      "source": "assets/source/ch-059.pdf",
+      "figures": [
+        {
+          "label": "Figure 59-1",
+          "description": "Superficial spreading melanoma. This is the most common type of melanoma. Such lesions usually demonstrate asymmetry, border irregularity, color variegation (black, blue, brown, pink, and white), a diameter >6 mm, and a history of change (e.g., an increase in size or development of associated symptoms such as pruritus or pain).",
+          "page": 1,
+          "image": "assets/figures/ch-059-p-01.webp",
+          "preview": "assets/figures/ch-059-p-01-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 59-2",
+          "description": "Nevomelanocytic nevus. Nevi are benign proliferations of nevomelanocytes characterized by regularly shaped hyperpigmented macules or papules of a uniform color.",
+          "page": 1,
+          "image": "assets/figures/ch-059-p-01-fig-2.webp",
+          "preview": "assets/figures/ch-059-p-01-fig-2-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 59-3",
+          "description": "A schematic representation of several common primary skin lesions (see Table 59-1).",
+          "page": 2,
+          "image": "assets/figures/ch-059-p-02.webp",
+          "preview": "assets/figures/ch-059-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 59-4",
+          "description": "Necrotizing vasculitis. Palpable purpuric papules on the lower legs are seen in this patient with cutaneous small-vessel vasculitis. (Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 3,
+          "image": "assets/figures/ch-059-p-03.webp",
+          "preview": "assets/figures/ch-059-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 59-5",
+          "description": "Meningococcemia. An example of fulminant meningococcemia with extensive angular purpuric patches. (Courtesy of Stephen E. Gellis, MD; with permission.)",
+          "page": 3,
+          "image": "assets/figures/ch-059-p-03-fig-5.webp",
+          "preview": "assets/figures/ch-059-p-03-fig-5-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 59-6",
+          "description": "Distribution of some common dermatologic diseases and lesions.",
+          "page": 4,
+          "image": "assets/figures/ch-059-p-04.webp",
+          "preview": "assets/figures/ch-059-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 59-7",
+          "description": "Psoriasis. This papulosquamous skin disease is characterized by small and large erythematous papules and plaques with overlying adherent silvery scale.",
+          "page": 4,
+          "image": "assets/figures/ch-059-p-04-fig-7.webp",
+          "preview": "assets/figures/ch-059-p-04-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 59-8",
+          "description": "Dermatitis herpetiformis. This disorder typically displays pruritic, grouped papulovesicles on elbows, knees, buttocks, and posterior scalp. Vesicles are often excoriated due to associated pruritus.",
+          "page": 4,
+          "image": "assets/figures/ch-059-p-04-fig-8.webp",
+          "preview": "assets/figures/ch-059-p-04-fig-8-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 59-9",
+          "description": "Erythema multiforme. This eruption is characterized by multiple erythematous plaques with a target or iris morphology. It usually represents a hypersensitivity reaction to drugs (e.g., sulfonamides) or infections (e.g., herpes simplex virus). (Courtesy of the Yale Resident’s Slide Collection; with permission.)",
+          "page": 5,
+          "image": "assets/figures/ch-059-p-05-fig-9.webp",
+          "preview": "assets/figures/ch-059-p-05-fig-9-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 59-10",
+          "description": "Allergic contact dermatitis (ACD). A. An example of ACD in its acute phase, with sharply demarcated, weeping, eczematous plaques in a perioral distribution. B. ACD in its chronic phase, with an erythematous, lichenified, weeping plaque on skin chronically exposed to nickel in a metal snap. (B, Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 5,
+          "image": "assets/figures/ch-059-p-05.webp",
+          "preview": "assets/figures/ch-059-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 59-11",
+          "description": "Urticaria. Discrete and confluent, edematous, erythematous papules and plaques are characteristic of this whealing eruption.",
+          "page": 6,
+          "image": "assets/figures/ch-059-p-06-fig-11.webp",
+          "preview": "assets/figures/ch-059-p-06-fig-11-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 59-12",
+          "description": "Vitiligo. Characteristic lesions display an acral distribution and striking depigmentation as a result of loss of melanocytes.",
+          "page": 6,
+          "image": "assets/figures/ch-059-p-06-fig-12.webp",
+          "preview": "assets/figures/ch-059-p-06-fig-12-sm.webp",
+          "focused": true
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 59-1",
+          "description": "Description of Primary Skin Lesions",
+          "page": 1
+        },
+        {
+          "label": "Table 59-2",
+          "description": "Description of Secondary Skin Lesions",
+          "page": 1
+        },
+        {
+          "label": "Table 59-3",
+          "description": "Common Dermatologic Terms",
+          "page": 2
+        },
+        {
+          "label": "Table 59-4",
+          "description": "Selected Common Dermatologic Conditions",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "number": 60,
+      "title": "Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
+      "section": "skin",
+      "pages": 11,
+      "printed": [
+        382,
+        392
+      ],
+      "source": "assets/source/ch-060.pdf",
+      "figures": [
+        {
+          "label": "Figure 60-1",
+          "description": "Atopic dermatitis. Hyperpigmentation, lichenification, and scaling in the antecubital fossae are seen in this patient with atopic dermatitis. (Courtesy of Robert Swerlick, MD.)",
+          "page": 2,
+          "image": "assets/figures/ch-060-p-02-fig-1.webp",
+          "preview": "assets/figures/ch-060-p-02-fig-1-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 60-2",
+          "description": "Dyshidrotic eczema. Deep-seated vesicles and papules on the lateral fingers. The disease is often associated with an atopic diathesis. (Courtesy of Justin T. Cheeley, MD.)",
+          "page": 3,
+          "image": "assets/figures/ch-060-p-03.webp",
+          "preview": "assets/figures/ch-060-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 60-3",
+          "description": "Stasis dermatitis. Brawny red patches overlaid with yellow scale primarily on the distal anteromedial leg. Phlebectasia around the medial malleolus is visible. (Courtesy of Justin T. Cheeley, MD.)",
+          "page": 4,
+          "image": "assets/figures/ch-060-p-04.webp",
+          "preview": "assets/figures/ch-060-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 60-4",
+          "description": "Seborrheic dermatitis. Central facial erythema with overlying greasy, yellowish scale is seen in this patient. (Courtesy of Jean Bolognia, MD; with permission.)",
+          "page": 5,
+          "image": "assets/figures/ch-060-p-05.webp",
+          "preview": "assets/figures/ch-060-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 60-5",
+          "description": "Lichen planus. An example of lichen planus showing multiple flattopped, violaceous papules and plaques. Nail dystrophy, as seen in this patient’s thumbnail, may also be a feature. (Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 7,
+          "image": "assets/figures/ch-060-p-07-fig-5.webp",
+          "preview": "assets/figures/ch-060-p-07-fig-5-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 60-6",
+          "description": "Pityriasis rosea. Multiple, round to oval, pink papules with fine central scale and hyperpigmentation are distributed along skin tension lines on the trunk. (Courtesy of Justin T. Cheeley, MD.)",
+          "page": 7,
+          "image": "assets/figures/ch-060-p-07.webp",
+          "preview": "assets/figures/ch-060-p-07-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 60-7",
+          "description": "Acne vulgaris. An example of acne vulgaris with inflammatory papules, pustules, and comedones. (Courtesy of Kalman Watsky, MD; with permission.)",
+          "page": 10,
+          "image": "assets/figures/ch-060-p-10-fig-7.webp",
+          "preview": "assets/figures/ch-060-p-10-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 60-8",
+          "description": "Acne rosacea. Prominent facial erythema, telangiectasia, scattered papules, and small pustules are seen in this patient with acne rosacea. (Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 10,
+          "image": "assets/figures/ch-060-p-10-fig-8.webp",
+          "preview": "assets/figures/ch-060-p-10-fig-8-sm.webp",
+          "focused": true
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 60-1",
+          "description": "Clinical Features of Atopic Dermatitis",
+          "page": 2
+        },
+        {
+          "label": "Table 60-2",
+          "description": "Papulosquamous Disorders",
+          "page": 5
+        },
+        {
+          "label": "Table 60-3",
+          "description": "FDA-Approved Systemic Therapy for Psoriasis",
+          "page": 6
+        },
+        {
+          "label": "Table 60-4",
+          "description": "FDA-Approved Biologics for Psoriasis or Psoriatic Arthritis",
+          "page": 6
+        },
+        {
+          "label": "Table 60-5",
+          "description": "Common Skin Infections",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "title": "Skin Manifestations of Internal Disease",
+      "section": "skin",
+      "pages": 18,
+      "printed": [
+        392,
+        409
+      ],
+      "source": "assets/source/ch-061.pdf",
+      "figures": [],
+      "tables": [
+        {
+          "label": "Table 61-1",
+          "description": "Selected Causes of Papulosquamous Skin Lesions",
+          "page": 1
+        },
+        {
+          "label": "Table 61-2",
+          "description": "Causes of Erythroderma",
+          "page": 2
+        },
+        {
+          "label": "Table 61-3",
+          "description": "Erythroderma (Primary Cutaneous Disorders)",
+          "page": 2
+        },
+        {
+          "label": "Table 61-4",
+          "description": "Causes of Alopecia",
+          "page": 3
+        },
+        {
+          "label": "Table 61-5",
+          "description": "Nonscarring Alopecia (Primary Cutaneous Disorders)",
+          "page": 4
+        },
+        {
+          "label": "Table 61-6",
+          "description": "Causes of Figurate Skin Lesions",
+          "page": 4
+        },
+        {
+          "label": "Table 61-7",
+          "description": "Causes of Acneiform Eruptions",
+          "page": 4
+        },
+        {
+          "label": "Table 61-8",
+          "description": "Causes of Telangiectasias",
+          "page": 5
+        },
+        {
+          "label": "Table 61-9",
+          "description": "Causes of Hypopigmentation",
+          "page": 6
+        },
+        {
+          "label": "Table 61-10",
+          "description": "Hypopigmentation (Primary Cutaneous Disorders, Localized)",
+          "page": 7
+        },
+        {
+          "label": "Table 61-11",
+          "description": "Causes of Hyperpigmentation",
+          "page": 8
+        },
+        {
+          "label": "Table 61-12",
+          "description": "Causes of Vesicles/Bullae",
+          "page": 9
+        },
+        {
+          "label": "Table 61-13",
+          "description": "Causes of Exanthems",
+          "page": 10
+        },
+        {
+          "label": "Table 61-14",
+          "description": "Causes of Urticaria and Angioedema",
+          "page": 11
+        },
+        {
+          "label": "Table 61-15",
+          "description": "Papulonodular Skin Lesions According to Color Groups",
+          "page": 12
+        },
+        {
+          "label": "Table 61-16",
+          "description": "Causes of Purpura",
+          "page": 16
+        },
+        {
+          "label": "Table 61-17",
+          "description": "Causes of Mucocutaneous Ulcers",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "number": 62,
+      "title": "Immunologically Mediated Skin Diseases",
+      "section": "skin",
+      "pages": 8,
+      "printed": [
+        409,
+        416
+      ],
+      "source": "assets/source/ch-062.pdf",
+      "figures": [
+        {
+          "label": "Figure 62-1",
+          "description": "Pemphigus vulgaris. A. Flaccid bullae are easily ruptured, resulting in multiple erosions and crusted plaques. B. Involvement of the oral mucosa, which is almost invariable, may present with erosions on the gingiva, buccal mucosa, palate, posterior pharynx, or tongue. (Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 3,
+          "image": "assets/figures/ch-062-p-03.webp",
+          "preview": "assets/figures/ch-062-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 62-2",
+          "description": "Bullous pemphigoid with tense vesicles and bullae on erythematous, urticarial bases. (Courtesy of the Yale Resident’s Slide Collection; with permission.)",
+          "page": 3,
+          "image": "assets/figures/ch-062-p-03.webp",
+          "preview": "assets/figures/ch-062-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 62-3",
+          "description": "Dermatomyositis. Periorbital violaceous erythema characterizes the classic heliotrope rash. (Courtesy of James Krell, MD; with permission.)",
+          "page": 6,
+          "image": "assets/figures/ch-062-p-06.webp",
+          "preview": "assets/figures/ch-062-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 62-4",
+          "description": "Dermatomyositis showing involvement of the hands with erythematous flat-topped papules over the joints (i.e., Gottron’s papules) as well as periungual erythema and telangiectasias. (Courtesy of Justin Cheeley, MD; with permission.)",
+          "page": 6,
+          "image": "assets/figures/ch-062-p-06.webp",
+          "preview": "assets/figures/ch-062-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 62-5",
+          "description": "Acute cutaneous lupus erythematosus (LE). A. Acute cutaneous LE on the face, showing prominent, scaly, malar erythema. Involvement of other sun-exposed sites is also common. B. Acute cutaneous LE on the upper chest, demonstrating brightly erythematous and slightly edematous papules and plaques. (Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 7,
+          "image": "assets/figures/ch-062-p-07.webp",
+          "preview": "assets/figures/ch-062-p-07-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 62-6",
+          "description": "Discoid lupus erythematosus (DLE). Erythematous to violaceous, dyspigmented, atrophic plaques with scarring of the face and scalp. (Courtesy of Robert Swerlick, MD; with permission.)",
+          "page": 7,
+          "image": "assets/figures/ch-062-p-07.webp",
+          "preview": "assets/figures/ch-062-p-07-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 62-7",
+          "description": "Scleroderma showing acral sclerosis, matlike telangiectasias, and focal digital ulcers. (Courtesy of Justin Cheeley, MD; with permission.)",
+          "page": 7,
+          "image": "assets/figures/ch-062-p-07-fig-7.webp",
+          "preview": "assets/figures/ch-062-p-07-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 62-8",
+          "description": "Development of an expressionless, masklike facies in a patient with scleroderma. (Courtesy of Thomas J. Lawley, MD; with permission.)",
+          "page": 8,
+          "image": "assets/figures/ch-062-p-08.webp",
+          "preview": "assets/figures/ch-062-p-08-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 62-1",
+          "description": "Immunologically Mediated Blistering Diseases",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "number": 63,
+      "title": "Cutaneous Drug Reactions",
+      "section": "skin",
+      "pages": 14,
+      "printed": [
+        416,
+        429
+      ],
+      "source": "assets/source/ch-063.pdf",
+      "figures": [
+        {
+          "label": "Figure 63-1",
+          "description": "Clinical manifestations and mechanisms of immune-mediated cutaneous drug reactions. Antibody-mediated reactions include IgE-mediated reactions, cytotoxic reactions, and immune complex reactions. IgE-mediated reactions, also classified as type I immediate reactions, require a period of prior exposure and sensitization to a drug (e.g., penicillin). Drug-specific IgE is bound to high-affinity IgE receptors on mast cells and then cross-linked by the drug. This leads to activation of mast cells and release of mediators including tryptase and histamine, which are responsible for clinical symptoms such as urticaria, hypotension, bronchospasm, and anaphylaxis. In type II cytotoxic reactions, antibodies target the cell membrane of red or white blood cells and platelets, leading to cell destruction and cytopenia. In type III immune complex reactions, antibodies react with a drug protein carrier forming soluble immune complexes. This leads to complement activation and deposition, ultimately leading to tissue damage and small vessel vasculitis. Cell- (T-cell) mediated reactions generally occur more than 6 hours after the first exposure to a drug. In these reactions, an antigen presenting cell processes peptides modified by the drug and presents them in the antigen binding groove of HLA for recognition by the T-cell receptor on CD8+ or CD4+ T cells, which leads to activation of T cells and release of specific cytokines (dependent on the specific reaction). Specific cytokine and cellular features defining these reactions are shown in Table 63-1, and specific clinical features and causative drugs are listed in Table 63-3. (From M Castells et al: Penicillin allergy. N Engl J Med 381:2338. Copyright © (2019) Massachusetts Medical Society. Reprinted with permission from Massachusetts Medical Society.)",
+          "page": 3,
+          "image": "assets/figures/ch-063-p-03.webp",
+          "preview": "assets/figures/ch-063-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-2",
+          "description": "Subcutaneous lupus erythematosus due to medication.",
+          "page": 5,
+          "image": "assets/figures/ch-063-p-05.webp",
+          "preview": "assets/figures/ch-063-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-3",
+          "description": "Warfarin necrosis involving the breasts.",
+          "page": 6,
+          "image": "assets/figures/ch-063-p-06.webp",
+          "preview": "assets/figures/ch-063-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-4",
+          "description": "Toxic erythema of chemotherapy.",
+          "page": 6,
+          "image": "assets/figures/ch-063-p-06.webp",
+          "preview": "assets/figures/ch-063-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-5",
+          "description": "Morbilliform drug eruption.",
+          "page": 7,
+          "image": "assets/figures/ch-063-p-07.webp",
+          "preview": "assets/figures/ch-063-p-07-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-6",
+          "description": "Allergic contact dermatitis (bullous) due to adhesive tape.",
+          "page": 8,
+          "image": "assets/figures/ch-063-p-08.webp",
+          "preview": "assets/figures/ch-063-p-08-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-7",
+          "description": "Fixed drug eruption.",
+          "page": 8,
+          "image": "assets/figures/ch-063-p-08.webp",
+          "preview": "assets/figures/ch-063-p-08-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-8",
+          "description": "Drug-induced hypersensitivity syndrome/drug rash with eosinophilia and systemic symptoms (DIHS/DRESS).",
+          "page": 8,
+          "image": "assets/figures/ch-063-p-08.webp",
+          "preview": "assets/figures/ch-063-p-08-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-9",
+          "description": "Stevens-Johnson syndrome (SJS).",
+          "page": 9,
+          "image": "assets/figures/ch-063-p-09.webp",
+          "preview": "assets/figures/ch-063-p-09-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-10",
+          "description": "SJS-TEN overlap.",
+          "page": 9,
+          "image": "assets/figures/ch-063-p-09.webp",
+          "preview": "assets/figures/ch-063-p-09-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-11",
+          "description": "Toxic epidermal necrolysis, hand.",
+          "page": 9,
+          "image": "assets/figures/ch-063-p-09.webp",
+          "preview": "assets/figures/ch-063-p-09-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-12",
+          "description": "Toxic epidermal necrolysis.",
+          "page": 10,
+          "image": "assets/figures/ch-063-p-10.webp",
+          "preview": "assets/figures/ch-063-p-10-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-13",
+          "description": "Target-like lesion in SJS.",
+          "page": 10,
+          "image": "assets/figures/ch-063-p-10.webp",
+          "preview": "assets/figures/ch-063-p-10-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-14",
+          "description": "Atypical target-like lesion in SJS.",
+          "page": 10,
+          "image": "assets/figures/ch-063-p-10.webp",
+          "preview": "assets/figures/ch-063-p-10-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-15",
+          "description": "Acute generalized exanthematous pustulosis.",
+          "page": 10,
+          "image": "assets/figures/ch-063-p-10.webp",
+          "preview": "assets/figures/ch-063-p-10-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-16",
+          "description": "Cutaneous small-vessel vasculitis (CSVV, leukocytoclastic vasculitis).",
+          "page": 11,
+          "image": "assets/figures/ch-063-p-11.webp",
+          "preview": "assets/figures/ch-063-p-11-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 63-17",
+          "description": "Latency is the time between drug exposure and the reaction. Immediate reactions mediated by immunoglobulin E (IgE), and other immediate reactions, typically occur in less than six hours. Delayed reactions may take hours, days, or weeks. Use timing alongside the clinical findings to narrow the reaction pattern.",
+          "page": 13,
+          "image": "assets/figures/ch-063-p-13.webp",
+          "preview": "assets/figures/ch-063-p-13-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 63-1",
+          "description": "Revised Classification of Adverse Drug Reactions Based on Immune Pathway",
+          "page": 2
+        },
+        {
+          "label": "Table 63-2",
+          "description": "Clinical and Laboratory Findings Suggestive of Severe",
+          "page": 11
+        },
+        {
+          "label": "Table 63-3",
+          "description": "Clinical Features of Severe Cutaneous Drug Reactions",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "number": 64,
+      "title": "Photosensitivity and Other Reactions to Sunlight",
+      "section": "skin",
+      "pages": 9,
+      "printed": [
+        429,
+        437
+      ],
+      "source": "assets/source/ch-064.pdf",
+      "figures": [
+        {
+          "label": "Figure 64-1",
+          "description": "Algorithm for the diagnosis of a patient with photosensitivity. ANA, antinuclear antibody; MED, minimal erythemal dose; UV-A and UV-B, ultraviolet spectrum segments including wavelengths of 320–400 nm and 290–320 nm, respectively.",
+          "page": 8,
+          "image": "assets/figures/ch-064-p-08.webp",
+          "preview": "assets/figures/ch-064-p-08-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 64-1",
+          "description": "Skin Type and Sunburn Sensitivity (Fitzpatrick",
+          "page": 2
+        },
+        {
+          "label": "Table 64-2",
+          "description": "Classification of Photosensitivity Diseases",
+          "page": 5
+        },
+        {
+          "label": "Table 64-4",
+          "description": "Drugs That May Cause a Photoallergic Reaction",
+          "page": 6
+        },
+        {
+          "label": "Table 64-3",
+          "description": "Drugs That May Cause a Phototoxic Reaction",
+          "page": 6
+        },
+        {
+          "label": "Table 64-5",
+          "description": "FDA Category I Monographed Sunscreen Active",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "title": "Interpreting Peripheral Blood Smears",
+      "section": "hematology",
+      "pages": 6,
+      "printed": [
+        437,
+        442
+      ],
+      "source": "assets/source/ch-065.pdf",
+      "figures": [
+        {
+          "label": "Figure 65-1",
+          "description": "Normal peripheral blood smear. Small lymphocyte in center of field. Note that the diameter of the red blood cell is similar to the diameter of the small lymphocyte nucleus. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault, Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 2,
+          "image": "assets/figures/ch-065-p-02-fig-1.webp",
+          "preview": "assets/figures/ch-065-p-02-fig-1-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-2",
+          "description": "Reticulocyte count preparation. This new methylene blue–stained blood smear shows large numbers of heavily stained reticulocytes (the cells containing the dark blue–staining RNA precipitates). (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 2,
+          "image": "assets/figures/ch-065-p-02-fig-2.webp",
+          "preview": "assets/figures/ch-065-p-02-fig-2-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-3",
+          "description": "Hypochromic microcytic anemia of iron deficiency. Small lymphocyte in field helps assess the red blood cell size. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 2,
+          "image": "assets/figures/ch-065-p-02-fig-3.webp",
+          "preview": "assets/figures/ch-065-p-02-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-4",
+          "description": "Iron deficiency anemia next to normal red blood cells. Microcytes (right panel) are smaller than normal red blood cells (cell diameter <7 μm) and may or may not be poorly hemoglobinized (hypochromic). (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault, Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 2,
+          "image": "assets/figures/ch-065-p-02.webp",
+          "preview": "assets/figures/ch-065-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 65-5",
+          "description": "Polychromatophilia. Note large red cells with light purple coloring. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 2,
+          "image": "assets/figures/ch-065-p-02-fig-5.webp",
+          "preview": "assets/figures/ch-065-p-02-fig-5-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-6",
+          "description": "Macrocytosis. These cells are both larger than normal (mean corpuscular volume >100) and somewhat oval in shape. Some morphologists call these cells macroovalocytes. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 2,
+          "image": "assets/figures/ch-065-p-02-fig-6.webp",
+          "preview": "assets/figures/ch-065-p-02-fig-6-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-7",
+          "description": "Hypersegmented neutrophils. Hypersegmented neutrophils (multilobed polymorphonuclear leukocytes) are larger than normal neutrophils with five or more segmented nuclear lobes. They are commonly seen with folic acid or vitamin B12 deficiency. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 3,
+          "image": "assets/figures/ch-065-p-03-fig-7.webp",
+          "preview": "assets/figures/ch-065-p-03-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-8",
+          "description": "Spherocytosis. Note small hyperchromatic cells without the usual clear area in the center. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 3,
+          "image": "assets/figures/ch-065-p-03-fig-8.webp",
+          "preview": "assets/figures/ch-065-p-03-fig-8-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-9",
+          "description": "Rouleaux formation. Small lymphocyte in center of field. These red cells align themselves in stacks and are related to increased serum protein levels. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 3,
+          "image": "assets/figures/ch-065-p-03-fig-9.webp",
+          "preview": "assets/figures/ch-065-p-03-fig-9-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-10",
+          "description": "Red cell agglutination. Small lymphocyte and segmented neutrophil in upper left center. Note irregular collections of aggregated red cells. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw- Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 3,
+          "image": "assets/figures/ch-065-p-03-fig-10.webp",
+          "preview": "assets/figures/ch-065-p-03-fig-10-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-11",
+          "description": "Fragmented red cells. Heart valve hemolysis. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 3,
+          "image": "assets/figures/ch-065-p-03-fig-11.webp",
+          "preview": "assets/figures/ch-065-p-03-fig-11-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-12",
+          "description": "Sickle cells. Homozygous sickle cell disease. A nucleated red cell and neutrophil are also in the field. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 3,
+          "image": "assets/figures/ch-065-p-03-fig-12.webp",
+          "preview": "assets/figures/ch-065-p-03-fig-12-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-13",
+          "description": "Target cells. Target cells are recognized by the bull’s-eye appearance of the cell. Small numbers of target cells are seen with liver disease and thalassemia. Larger numbers are typical of hemoglobin C disease. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-065-p-04-fig-13.webp",
+          "preview": "assets/figures/ch-065-p-04-fig-13-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-14",
+          "description": "Elliptocytosis. Small lymphocyte in center of field. Elliptical shape of red cells related to weakened membrane structure, usually due to mutations in spectrin. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-065-p-04-fig-14.webp",
+          "preview": "assets/figures/ch-065-p-04-fig-14-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-15",
+          "description": "Stomatocytosis. Red cells characterized by a wide transverse slit or stoma. This often is seen as an artifact in a dehydrated blood smear. These cells can be seen in hemolytic anemias and in conditions in which the red cell is overhydrated or dehydrated. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-065-p-04-fig-15.webp",
+          "preview": "assets/figures/ch-065-p-04-fig-15-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-16",
+          "description": "Acanthocytosis. Spiculated red cells are of two types: acanthocytes are contracted dense cells with irregular membrane projections that vary in length and width; echinocytes have small, uniform, and evenly spaced membrane projections. Acanthocytes are present in severe liver disease, in patients with abetalipoproteinemia, and in rare patients with McLeod blood group. Echinocytes are found in patients with severe uremia, in glycolytic red cell enzyme defects, and in microangiopathic hemolytic anemia. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-065-p-04-fig-16.webp",
+          "preview": "assets/figures/ch-065-p-04-fig-16-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-17",
+          "description": "Howell-Jolly bodies. Howell-Jolly bodies are tiny nuclear remnants that normally are removed by the spleen. They appear in the blood after splenectomy (defect in removal) and with maturation/dysplastic disorders (excess production). (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-065-p-04-fig-17.webp",
+          "preview": "assets/figures/ch-065-p-04-fig-17-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-18",
+          "description": "Teardrop cells and nucleated red blood cells characteristic of myelofibrosis. A teardrop-shaped red blood cell (left panel) and a nucleated red blood cell (right panel) as typically seen with myelofibrosis and extramedullary hematopoiesis. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-065-p-04.webp",
+          "preview": "assets/figures/ch-065-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 65-19",
+          "description": "Myelofibrosis of the bone marrow. Total replacement of marrow precursors and fat cells by a dense infiltrate of reticulin fibers and collagen (hematoxylin and eosin stain). (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 5,
+          "image": "assets/figures/ch-065-p-05-fig-19.webp",
+          "preview": "assets/figures/ch-065-p-05-fig-19-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-20",
+          "description": "Reticulin stain of marrow myelofibrosis. Silver stain of a myelofibrotic marrow showing an increase in reticulin fibers (black-staining threads). (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw- Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 5,
+          "image": "assets/figures/ch-065-p-05-fig-20.webp",
+          "preview": "assets/figures/ch-065-p-05-fig-20-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-21",
+          "description": "Stippled red cell in lead poisoning. Mild hypochromia. Coarsely stippled red cell. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 5,
+          "image": "assets/figures/ch-065-p-05-fig-21.webp",
+          "preview": "assets/figures/ch-065-p-05-fig-21-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-22",
+          "description": "Heinz bodies. Blood mixed with hypotonic solution of crystal violet. The stained material is precipitates of denatured hemoglobin within cells. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw- Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 5,
+          "image": "assets/figures/ch-065-p-05-fig-22.webp",
+          "preview": "assets/figures/ch-065-p-05-fig-22-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-23",
+          "description": "Giant platelets. Giant platelets, together with a marked increase in the platelet count, are seen in myeloproliferative disorders, especially primary thrombocythemia. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 5,
+          "image": "assets/figures/ch-065-p-05-fig-23.webp",
+          "preview": "assets/figures/ch-065-p-05-fig-23-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-24",
+          "description": "Normal granulocytes. The normal granulocyte has a segmented nucleus with heavy, clumped chromatin; fine neutrophilic granules are dispersed throughout the cytoplasm. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 5,
+          "image": "assets/figures/ch-065-p-05.webp",
+          "preview": "assets/figures/ch-065-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 65-25",
+          "description": "Normal monocytes. The film was prepared from the buffy coat of the blood from a normal donor. L, lymphocyte; M, monocyte; N, neutrophil. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw- Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 6,
+          "image": "assets/figures/ch-065-p-06-fig-25.webp",
+          "preview": "assets/figures/ch-065-p-06-fig-25-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-26",
+          "description": "Normal eosinophils. The film was prepared from the buffy coat of the blood from a normal donor. E, eosinophil; L, lymphocyte; N, neutrophil. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw- Hill, 2005.)",
+          "page": 6,
+          "image": "assets/figures/ch-065-p-06-fig-26.webp",
+          "preview": "assets/figures/ch-065-p-06-fig-26-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-27",
+          "description": "Normal basophil. The film was prepared from the buffy coat of the blood from a normal donor. B, basophil; L, lymphocyte. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 6,
+          "image": "assets/figures/ch-065-p-06-fig-27.webp",
+          "preview": "assets/figures/ch-065-p-06-fig-27-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-28",
+          "description": "Pelger-Hüet anomaly. In this benign disorder, the majority of granulocytes are bilobed. The nucleus frequently has a spectacle-like, or “pince-nez,” configuration. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 6,
+          "image": "assets/figures/ch-065-p-06-fig-28.webp",
+          "preview": "assets/figures/ch-065-p-06-fig-28-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-29",
+          "description": "Döhle body. Neutrophil band with Döhle body. The neutrophil with a sausage-shaped nucleus in the center of the field is a band form. Döhle bodies are discrete, blue-staining nongranular areas found in the periphery of the cytoplasm of the neutrophil in infections and other toxic states. They represent aggregates of rough endoplasmic reticulum. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 6,
+          "image": "assets/figures/ch-065-p-06-fig-29.webp",
+          "preview": "assets/figures/ch-065-p-06-fig-29-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 65-30",
+          "description": "Chédiak-Higashi disease. Note giant granules in neutrophil. (Source: From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw- Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 6,
+          "image": "assets/figures/ch-065-p-06-fig-30.webp",
+          "preview": "assets/figures/ch-065-p-06-fig-30-sm.webp",
+          "focused": true
+        }
+      ],
+      "tables": []
+    },
+    {
+      "number": 66,
+      "title": "Anemia and Polycythemia",
+      "section": "hematology",
+      "pages": 11,
+      "printed": [
+        443,
+        453
+      ],
+      "source": "assets/source/ch-066.pdf",
+      "figures": [
+        {
+          "label": "Figure 66-1",
+          "description": "The physiologic regulation of red cell production by tissue oxygen tension. Hb, hemoglobin.",
+          "page": 1,
+          "image": "assets/figures/ch-066-p-01.webp",
+          "preview": "assets/figures/ch-066-p-01-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 66-2",
+          "description": "Erythropoietin (EPO) levels in response to anemia. When the hemoglobin level falls to 120 g/L (12 g/dL), plasma EPO levels increase logarithmically. In the presence of chronic kidney disease or chronic inflammation, EPO levels are typically lower than expected for the degree of anemia. As individuals age, the level of EPO needed to sustain normal hemoglobin levels appears to increase. (Reproduced with permission from RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 2,
+          "image": "assets/figures/ch-066-p-02.webp",
+          "preview": "assets/figures/ch-066-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 66-3",
+          "description": "Normal blood smear (Wright stain). High-power field showing normal red cells, a neutrophil, and a few platelets. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 3,
+          "image": "assets/figures/ch-066-p-03-fig-3.webp",
+          "preview": "assets/figures/ch-066-p-03-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-4",
+          "description": "Severe iron-deficiency anemia. Microcytic and hypochromic red cells smaller than the nucleus of a lymphocyte associated with marked variation in size (anisocytosis) and shape (poikilocytosis). (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 3,
+          "image": "assets/figures/ch-066-p-03-fig-4.webp",
+          "preview": "assets/figures/ch-066-p-03-fig-4-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-5",
+          "description": "Macrocytosis. Red cells are larger than a small lymphocyte and well hemoglobinized. Often macrocytes are oval shaped (macro-ovalocytes). (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 3,
+          "image": "assets/figures/ch-066-p-03-fig-5.webp",
+          "preview": "assets/figures/ch-066-p-03-fig-5-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-6",
+          "description": "Howell-Jolly bodies. In the absence of a functional spleen, nuclear remnants are not culled from the red cells and remain as small homogeneously staining blue inclusions on Wright stain. (From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-066-p-04-fig-6.webp",
+          "preview": "assets/figures/ch-066-p-04-fig-6-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-7",
+          "description": "Red cell changes in myelofibrosis. The left panel shows a teardropshaped cell. The right panel shows a nucleated red cell. These forms can be seen in myelofibrosis. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 4,
+          "image": "assets/figures/ch-066-p-04.webp",
+          "preview": "assets/figures/ch-066-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 66-8",
+          "description": "Target cells. Target cells have a bull’s-eye appearance and are seen in thalassemia and in liver disease. (From M Lichtman et al (eds): Williams Hematology, 7th ed. New York, McGraw-Hill, 2005; RS Hillman, KA Ault: Hematology in General Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-066-p-04-fig-8.webp",
+          "preview": "assets/figures/ch-066-p-04-fig-8-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-9",
+          "description": "Red cell fragmentation. Red cells may become fragmented in the presence of foreign bodies in the circulation, such as mechanical heart valves, or in the setting of thermal injury. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 4,
+          "image": "assets/figures/ch-066-p-04-fig-9.webp",
+          "preview": "assets/figures/ch-066-p-04-fig-9-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-10",
+          "description": "Uremia. The red cells in uremia may acquire numerous regularly spaced, small, spiny projections. Such cells, called burr cells or echinocytes, are readily distinguishable from irregularly spiculated acanthocytes shown in Fig. 66-11. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw- Hill, 2010.)",
+          "page": 4,
+          "image": "assets/figures/ch-066-p-04-fig-10.webp",
+          "preview": "assets/figures/ch-066-p-04-fig-10-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-11",
+          "description": "Spur cells. Spur cells are recognized as distorted red cells containing several irregularly distributed thorn-like projections. Cells with this morphologic abnormality are also called acanthocytes. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 4,
+          "image": "assets/figures/ch-066-p-04-fig-11.webp",
+          "preview": "assets/figures/ch-066-p-04-fig-11-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-12",
+          "description": "Reticulocytes. Methylene blue stain demonstrates residual RNA in newly made red cells. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 5,
+          "image": "assets/figures/ch-066-p-05-fig-12.webp",
+          "preview": "assets/figures/ch-066-p-05-fig-12-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-13",
+          "description": "Interpretation of reticulocyte counts. If the absolute reticulocyte count is not provided, the percent reticulocytes must be adjusted based on the hematocrit.",
+          "page": 5,
+          "image": "assets/figures/ch-066-p-05.webp",
+          "preview": "assets/figures/ch-066-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 66-14",
+          "description": "Normal bone marrow. This is a low-power view of a section of a normal bone marrow biopsy stained with hematoxylin and eosin (H&E). Note that the nucleated cellular elements account for ∼40–50% and the fat (clear areas) accounts for ∼50–60% of the area. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 6,
+          "image": "assets/figures/ch-066-p-06-fig-14.webp",
+          "preview": "assets/figures/ch-066-p-06-fig-14-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-15",
+          "description": "Erythroid hyperplasia. This marrow shows an increase in the fraction of cells in the erythroid lineage as might be seen when a normal marrow compensates for acute blood loss or hemolysis. The myeloid/erythroid (M/E) ratio is about 1:1. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 6,
+          "image": "assets/figures/ch-066-p-06-fig-15.webp",
+          "preview": "assets/figures/ch-066-p-06-fig-15-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-16",
+          "description": "Myeloid hyperplasia. This marrow shows an increase in the fraction of cells in the myeloid or granulocytic lineage as might be seen in a normal marrow responding to infection. The myeloid/erythroid (M/E) ratio is >3:1. (From RS Hillman et al: Hematology in Clinical Practice, 5th ed. New York, McGraw-Hill, 2010.)",
+          "page": 6,
+          "image": "assets/figures/ch-066-p-06-fig-16.webp",
+          "preview": "assets/figures/ch-066-p-06-fig-16-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 66-17",
+          "description": "The physiologic classification of anemia. BUN, blood urea nitrogen; CBC, complete blood count; EPO, erythropoietin level; MCV, mean corpuscular volume; SPEP, serum protein electrophoresis.",
+          "page": 9,
+          "image": "assets/figures/ch-066-p-09.webp",
+          "preview": "assets/figures/ch-066-p-09-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 66-18",
+          "description": "An approach to the differential diagnosis of patients with an elevated hemoglobin (possible polycythemia). VAF, variant allele frequency; VHL, von Hippel- Lindau syndrome. (Reproduced with permission from Jerry L. Spivak.)",
+          "page": 10,
+          "image": "assets/figures/ch-066-p-10.webp",
+          "preview": "assets/figures/ch-066-p-10-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 66-1",
+          "description": "Red Cell Indices",
+          "page": 3
+        },
+        {
+          "label": "Table 66-2",
+          "description": "Changes in Normal Hemoglobin/Hematocrit Values with",
+          "page": 3
+        },
+        {
+          "label": "Table 66-3",
+          "description": "Red Cell Morphology",
+          "page": 5
+        },
+        {
+          "label": "Table 66-4",
+          "description": "Classification of Anemia",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "number": 67,
+      "title": "Disorders of Granulocytes and Monocytes",
+      "section": "hematology",
+      "pages": 12,
+      "printed": [
+        453,
+        464
+      ],
+      "source": "assets/source/ch-067.pdf",
+      "figures": [
+        {
+          "label": "Figure 67-2",
+          "description": "Stages of neutrophil development shown schematically. Granulocyte colonystimulating factor (G-CSF) and granulocyte-macrophage colony-stimulating factor (GM-CSF) are critical to this process. Identifying cellular characteristics and specific cell-surface markers are listed for each maturational stage.",
+          "page": 2,
+          "image": "assets/figures/ch-067-p-02.webp",
+          "preview": "assets/figures/ch-067-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-1",
+          "description": "Schematic events in neutrophil production, recruitment, and inflammation. The four cardinal signs of inflammation (rubor, tumor, calor, dolor) are indicated, as are the interactions of neutrophils with other cells and cytokines. G-CSF, granulocyte colony-stimulating factor; IL, interleukin; PMN, polymorphonuclear leukocyte; TNF-α, tumor necrosis factor α.",
+          "page": 2,
+          "image": "assets/figures/ch-067-p-02.webp",
+          "preview": "assets/figures/ch-067-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-3",
+          "description": "Neutrophil band with Döhle body. The neutrophil with a sausageshaped nucleus in the center of the field is a band form. Döhle bodies (arrow) are discrete, blue-staining, nongranular areas found in the periphery of the cytoplasm of the neutrophil in infections and other toxic states. They represent aggregates of rough endoplasmic reticulum.",
+          "page": 3,
+          "image": "assets/figures/ch-067-p-03-fig-3.webp",
+          "preview": "assets/figures/ch-067-p-03-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 67-4",
+          "description": "Normal granulocyte. The normal granulocyte has a segmented nucleus with heavy, clumped chromatin; fine neutrophilic granules are dispersed throughout the cytoplasm.",
+          "page": 3,
+          "image": "assets/figures/ch-067-p-03-fig-4.webp",
+          "preview": "assets/figures/ch-067-p-03-fig-4-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 67-5",
+          "description": "Pelger-Hüet anomaly. In this disorder, granulocytes are bilobed. In the benign, genetic form (due to mutations in LBR), most granulocytes have this appearance. In the acquired form, which is associated with myelodysplastic syndrome, it may be more occasional. The nucleus frequently has a spectacle-like, or “pince-nez,” configuration. (Courtesy of Dr. Katherine Calvo, Hematopathology Laboratory, Department of Laboratory Medicine, Clinical Center, NIH.) endothelial cells. The endothelial responses (increased blood flow from increased vasodilation and permeability) are mediated by anaphylatoxins (e.g., C3a and C5a) as well as vasodilators such as histamine, bradykinin, serotonin, nitric oxide, vascular endothelial growth factor (VEGF), and prostaglandins E and I. Cytokines regulate some of these processes (e.g., TNF-α induction of VEGF, interferon [IFN] γ inhibition of prostaglandin E).",
+          "page": 3,
+          "image": "assets/figures/ch-067-p-03.webp",
+          "preview": "assets/figures/ch-067-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-6",
+          "description": "COVID-19: Vacuolization in peripheral blood monocytes and neutrophils of COVID-19 patients. Peripheral blood smear showing vacuolization in (A) monocytes and (B) neutrophils from hospitalized hypoxemic COVID-19 patients relative to healthy volunteers. Increased vacuoles were noted in ∼80% of monocytes and ∼50% of neutrophils in each COVID-19 patient throughout their hospitalization.",
+          "page": 4,
+          "image": "assets/figures/ch-067-p-04.webp",
+          "preview": "assets/figures/ch-067-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-7",
+          "description": "The normal eosinophil seen here contains large, bright orange granules and usually a bilobed nucleus. (Courtesy of Dr. Katherine Calvo, Hematopathology Laboratory, Department of Laboratory Medicine, Clinical Center, NIH.)",
+          "page": 4,
+          "image": "assets/figures/ch-067-p-04-fig-7.webp",
+          "preview": "assets/figures/ch-067-p-04-fig-7-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 67-8",
+          "description": "Schematic neutrophil distribution and kinetics between the different anatomic and functional pools.",
+          "page": 4,
+          "image": "assets/figures/ch-067-p-04.webp",
+          "preview": "assets/figures/ch-067-p-04-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-9",
+          "description": "Neutrophil travel through the pulmonary capillaries is dependent on neutrophil deformability. Neutrophil rigidity (e.g., caused by C5a) enhances pulmonary trapping and response to pulmonary pathogens in a way that is not so dependent on cell-surface receptors. Intraalveolar chemotactic factors, such as those caused by certain bacteria (e.g., Streptococcus pneumoniae), lead to diapedesis of neutrophils from the pulmonary capillaries into the alveolar space. Neutrophil interaction with the endothelium of the systemic postcapillary venules is dependent on molecules of attachment. The neutrophil “rolls” along the endothelium using selectins: neutrophil CD15s (sialyl-Lewisx) binds to CD62E (E-selectin) and CD62P (P-selectin) on endothelial cells; CD62L (L-selectin) on neutrophils binds to CD34 and other molecules (e.g., GlyCAM-1) expressed on endothelium. Chemokines or other activation factors stimulate integrin-mediated “tight adhesion”: CD11a/CD18 (LFA-1) and CD11b/CD18 (Mac-1, CR3) bind to CD54 (ICAM-1) and CD102 (ICAM-2) on the endothelium. Diapedesis occurs between endothelial cells: CD31 (PECAM-1) expressed by the emigrating neutrophil interacts with CD31 expressed at the endothelial cell-cell junction. CD, cluster determinant; GlyCAM, glycosylation-dependent cell adhesion molecule; ICAM, intercellular adhesion molecule; PECAM, platelet/ endothelial cell adhesion molecule.",
+          "page": 5,
+          "image": "assets/figures/ch-067-p-05.webp",
+          "preview": "assets/figures/ch-067-p-05-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-10",
+          "description": "Chédiak-Higashi syndrome. The granulocytes contain huge cytoplasmic granules formed from aggregation and fusion of azurophilic and specific granules. Large abnormal granules are found in other granule-containing cells throughout the body.",
+          "page": 8,
+          "image": "assets/figures/ch-067-p-08.webp",
+          "preview": "assets/figures/ch-067-p-08-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 67-11",
+          "description": "Lymphocyte-macrophage interactions underlying resistance to mycobacteria and other intracellular pathogens such as Salmonella, Histoplasma, and Coccidioides. Mycobacteria (and others) infect macrophages, leading to the production of IL-12, which activates T or NK cells through its receptor, leading to production of IL-2 and IFN-γ. IFN-γ acts through its receptor on macrophages to upregulate TNF-γ and IL-12 and kill intracellular pathogens. Other critical interacting molecules include signal transducer and activator of transcription 1 (STAT1), interferon regulatory factor 8 (IRF8), GATA2, and ISG15. Mutant forms of the cytokines and receptors shown in bold type have been found in severe cases of nontuberculous mycobacterial infection, salmonellosis, and other intracellular pathogens. AFB, acid-fast bacilli; IFN, interferon; IL, interleukin; NEMO, nuclear factor-κB essential modulator; NK, natural killer; TLR, Toll-like receptor; TNF, tumor necrosis factor.",
+          "page": 9,
+          "image": "assets/figures/ch-067-p-09.webp",
+          "preview": "assets/figures/ch-067-p-09-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 67-1",
+          "description": "Causes of Neutropenia",
+          "page": 5
+        },
+        {
+          "label": "Table 67-2",
+          "description": "Causes of Neutrophilia",
+          "page": 6
+        },
+        {
+          "label": "Table 67-3",
+          "description": "Types of Granulocyte and Monocyte Disorders",
+          "page": 6
+        },
+        {
+          "label": "Table 67-4",
+          "description": "Inherited Disorders of Phagocyte Function: Differential Features",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "number": 68,
+      "title": "Primary and Secondary Hemophagocytic Lymphohistiocytosis",
+      "section": "hematology",
+      "pages": 6,
+      "printed": [
+        464,
+        469
+      ],
+      "source": "assets/source/ch-068.pdf",
+      "figures": [
+        {
+          "label": "Figure 68-1",
+          "description": "Inborn errors in the cytotoxic activity of lymphocytes. The genetic defects causing hemophagocytic lymphohistiocytosis (HLH) affect a precise step of the cytotoxic machinery, i.e., granule content, docking, priming, or fusion. Only the defects causing Griscelli syndrome (type 2) and familial hemophagocytic lymphohistiocytosis (FHL) are shown. (Reproduced with permission from JP Schmid et al: Inherited defects in lymphocyte cytotoxic activity. J Immunol Rev 235:10, 2010.)",
+          "page": 2,
+          "image": "assets/figures/ch-068-p-02.webp",
+          "preview": "assets/figures/ch-068-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 68-2",
+          "description": "The threshold model on the multifactorial pathogenesis of hemophagocytic lymphohistiocytosis (HLH). Genetic factors, background inflammation, underlying immunosuppression, and infectious triggers are superimposed until a certain threshold point where inflammation becomes uncontrolled and HLH develops. EBV, Epstein-Barr virus; IBD, inflammatory bowel disease; RA, rheumatoid arthritis; sJIA, systemic juvenile idiopathic arthritis; SLE, systemic lupus erythematosus. (Reproduced with permission from E Brisse et al: Advances in the pathogenesis of primary and secondary haemophagocytic lymphohistiocytosis: differences and similarities. Br J Haematology 174:203, 2016.)",
+          "page": 4,
+          "image": "assets/figures/ch-068-p-04.webp",
+          "preview": "assets/figures/ch-068-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 68-1",
+          "description": "Simplified Classification of Hemophagocytic",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "number": 69,
+      "title": "Bleeding and Thrombosis",
+      "section": "hematology",
+      "pages": 8,
+      "printed": [
+        469,
+        476
+      ],
+      "source": "assets/source/ch-069.pdf",
+      "figures": [
+        {
+          "label": "Figure 69-1",
+          "description": "Coagulation is initiated by tissue factor (TF) exposure, which, with factor (F) VIIa, activates FIX and FX, which in turn, with FVIII and FV as cofactors, respectively, results in thrombin formation and subsequent conversion of fibrinogen to fibrin. Thrombin activates FXI, FVIII, and FV, amplifying the coagulation signal. Once the TF/FVIIa/ FXa complex is formed, tissue factor pathway inhibitor (TFPI) inhibits the TF/FVIIa pathway, making coagulation dependent on the amplification loop through FIX/FVIII. Coagulation requires calcium (not shown) and takes place on phospholipid surfaces, usually the activated platelet membrane.",
+          "page": 2,
+          "image": "assets/figures/ch-069-p-02.webp",
+          "preview": "assets/figures/ch-069-p-02-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 69-2",
+          "description": "Fibrin formation and dissolution. (A) Fibrinogen is a trinodular structure consisting of two D domains and one E domain. Thrombin activation results in an ordered lateral assembly of protofibrils (B) with noncovalent associations. Factor XIIIa cross-links the D domains on adjacent molecules (C). Fibrin and fibrinogen (not shown) lysis by plasmin occurs at discrete sites and results in intermediary fibrin(ogen) degradation products (not shown). d-Dimers are the product of complete lysis of fibrin (D), maintaining the cross-linked D domains.",
+          "page": 3,
+          "image": "assets/figures/ch-069-p-03.webp",
+          "preview": "assets/figures/ch-069-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 69-3",
+          "description": "The activated protein C pathway in regulation of thrombosis. Thrombin generation results in protein C activation through interaction with thrombomodulin and protein C bound to the endothelial protein C receptor (EPCR). Activated protein C (APC) with free protein S converts activated factors (F) VIII and V to inactivate forms, thus in turn decreasing thrombin generation. C4BP, C4 binding protein; EC, endothelial cell; F, factor; IIa, thrombin; PC, protein C; PS, protein S; TM, thrombomodulin.",
+          "page": 3,
+          "image": "assets/figures/ch-069-p-03-fig-3.webp",
+          "preview": "assets/figures/ch-069-p-03-fig-3-sm.webp",
+          "focused": true
+        },
+        {
+          "label": "Figure 69-4",
+          "description": "A schematic diagram of the fibrinolytic system. Tissue plasminogen activator (tPA) is released from endothelial cells, binds the fibrin clot, and activates plasminogen to plasmin. Release of plasminogen activator inhibitors (PAI-1 and PAI-2) inhibits tPA and urokinase (uPA). Excess fibrin is degraded by plasmin to distinct degradation products [FDPs (d-dimers)]. Any free plasmin is complexed with α2-antiplasmin (α2Pl). PAI, plasminogen activator inhibitor; uPA, urokinase-type plasminogen activator.",
+          "page": 3,
+          "image": "assets/figures/ch-069-p-03.webp",
+          "preview": "assets/figures/ch-069-p-03-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 69-5",
+          "description": "Thrombotic risk over time. Shown schematically is an individual’s thrombotic risk over time. An underlying factor V Leiden variant provides a “theoretically” constant increased risk. The thrombotic risk increases with age and, intermittently, with oral contraceptive (OCP) or oral hormone replacement therapy (HRT) use; other events, like major surgery or illness, will increase the risk further. At some point, the cumulative risk may increase to the threshold for thrombosis and result in deep venous thrombosis (DVT). Note: The magnitude and duration of risk portrayed in the figure are meant for example only and may not precisely reflect the relative risk determined by clinical study. (Sources: From BA Konkle, A Schafer, in DP Zipes et al [eds]: Braunwald’s Heart Disease, 7th ed. Philadelphia, Saunders, 2005; from FR Rosendaal: Venous thrombosis: A multicausal disease. Lancet 353:1167, 1999.)",
+          "page": 6,
+          "image": "assets/figures/ch-069-p-06.webp",
+          "preview": "assets/figures/ch-069-p-06-sm.webp",
+          "focused": false
+        },
+        {
+          "label": "Figure 69-6",
+          "description": "Coagulation factor activity tested in the activated partial thromboplastin time (aPTT) in red and prothrombin time (PT) in green, or both. F, factor; HMWK, high-molecular-weight kininogen; PK, prekallikrein.",
+          "page": 6,
+          "image": "assets/figures/ch-069-p-06.webp",
+          "preview": "assets/figures/ch-069-p-06-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 69-1",
+          "description": "Primary Hemostatic (Platelet Plug) Disorders",
+          "page": 4
+        },
+        {
+          "label": "Table 69-2",
+          "description": "Some Risk Factors for Thrombosis",
+          "page": 5
+        },
+        {
+          "label": "Table 69-3",
+          "description": "Hemostatic Disorders and Coagulation Test Abnormalities",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "number": 70,
+      "title": "Enlargement of Lymph Nodes and Spleen",
+      "section": "hematology",
+      "pages": 8,
+      "printed": [
+        476,
+        null
+      ],
+      "source": "assets/source/ch-070.pdf",
+      "figures": [
+        {
+          "label": "Figure 70-1",
+          "description": "Schematic spleen structure. The spleen comprises many units of red and white pulp centered around small branches of the splenic artery, called central arteries. White pulp is lymphoid in nature and contains B-cell follicles, a marginal zone around the follicles, and T-cell–rich areas sheathing arterioles. The red pulp areas include pulp sinuses and pulp cords. The cords are dead ends. In order to regain access to the circulation, red blood cells must traverse tiny openings in the sinusoidal lining. Stiff, damaged, or old red cells cannot enter the sinuses. RE, reticuloendothelial. (Bottom portion of figure reproduced with permission from RS Hillman, KA Ault: Hematology in Clinical Practice, 4th ed. New York, McGraw-Hill, 2005.)",
+          "page": 4,
+          "image": "assets/figures/ch-070-p-04.webp",
+          "preview": "assets/figures/ch-070-p-04-sm.webp",
+          "focused": false
+        }
+      ],
+      "tables": [
+        {
+          "label": "Table 70-1",
+          "description": "Diseases Associated with Lymphadenopathy",
+          "page": 2
+        },
+        {
+          "label": "Table 70-2",
+          "description": "Diseases Associated with Splenomegaly Grouped by Pathogenic Mechanism",
+          "page": 6
+        },
+        {
+          "label": "Table 70-3",
+          "description": "Diseases Associated with Massive Splenomegalya",
+          "page": 6
+        }
+      ]
+    }
+  ]
+}

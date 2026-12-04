@@ -1,0 +1,1788 @@
+{
+  "33": {
+    "summary": "Separate sleepiness, insomnia, and nocturnal behaviors, then connect each presentation to normal sleep architecture, circadian timing, arousal circuitry, and the tests that distinguish common disorders.",
+    "focus": [
+      "sleep architecture",
+      "polysomnography",
+      "narcolepsy",
+      "circadian rhythm",
+      "insomnia",
+      "sleep apnea"
+    ],
+    "topics": [
+      {
+        "title": "How sleep stages and arousal circuits interact",
+        "text": "Electroencephalography (EEG), eye movements, and muscle activity separate rapid eye movement (REM) sleep from three non-REM stages. Slow-wave sleep is concentrated early and REM becomes more prominent later. Ascending arousal systems activate the forebrain, preoptic inhibitory systems promote sleep, and hypothalamic orexin (also called hypocretin) helps stabilize waking. Homeostatic pressure builds with time awake. The suprachiasmatic nuclei synchronize circadian rhythms to light, while allostatic responses to threat can oppose sleep. Their interaction explains why a person can be sleep-deprived yet alert at a particular circadian time.\r\n\r\nTwo patients with the same bedtime can have very different sleep physiology. One whose internal clock still promotes wakefulness may have little difficulty sleeping at a later hour. Another whose arousal systems remain activated by worry may struggle even at an appropriately timed bedtime. Sleep loss also has different effects on different stages. Early recovery sleep tends to prioritize non-REM sleep, and REM pressure may become apparent later in recovery. These patterns matter when interpreting a sleep study performed after a disrupted schedule.",
+        "page": 1,
+        "endPage": 4,
+        "example": "After an overnight call, a trainee can briefly feel alert near their usual evening wake-promoting period despite having been awake all day. Circadian alerting has temporarily opposed accumulated sleep pressure, but that feeling does not establish normal vigilance."
+      },
+      {
+        "title": "Distinguish sleepiness from fatigue",
+        "text": "Sleepiness is a tendency to doze, especially during quiet activities. Fatigue denotes low energy and can occur without dozing. Ask about sleep opportunity, time asleep on days off, inadvertent naps, driving, medications, snoring, and witnessed apneas. A sleep log can expose chronic restriction or irregular timing. With obstructive apnea, respiratory effort persists despite interrupted airflow. Central apnea lacks respiratory effort. Polysomnography samples sleep state, airflow, effort, oxygenation, and movements. Selected patients can be evaluated with home testing focused on respiration.\r\n\r\nA useful next question is what happens when the person has unrestricted sleep opportunity. Weekend catch-up and improved daytime alertness suggest chronic restriction. Witnessed pauses or gasping despite adequate time in bed suggest disrupted sleep, and sleepiness that persists despite an adequate schedule brings central disorders of wakefulness into consideration. Objective testing answers different questions. A multiple sleep latency test measures ease of falling asleep, while a maintenance of wakefulness test measures the ability to stay awake under standardized, quiet conditions.",
+        "page": 4,
+        "endPage": 6,
+        "example": "A clerk reports feeling drained at midday but never dozes during a lecture, reading, or a long ride. That history suggests fatigue. Falling asleep unintentionally in the same situations would point toward impaired wakefulness and a different evaluation."
+      },
+      {
+        "title": "Recognize REM intrusions in narcolepsy",
+        "text": "Type 1 narcolepsy typically reflects loss of hypothalamic orexin-producing neurons. Cataplexy is sudden loss of skeletal muscle tone, often with laughter or surprise, during preserved awareness. Sleep paralysis and dreamlike hallucinations at sleep–wake transitions can occur with or without cataplexy. An overnight polysomnogram can exclude competing causes and document sleep before the multiple sleep latency test, which measures time to sleep and looks for sleep-onset REM during naps. Treatment targets daytime sleepiness and, when present, cataplexy.\r\n\r\nOrexin neurons help prevent the sleep and wake systems from switching at inappropriate times. Their loss helps explain why a patient can be profoundly sleepy by day yet have fragmented sleep at night. Sleep paralysis or hallucinations alone are less specific because they can occur in other settings. Sleep restriction and misaligned testing schedules can complicate interpretation of short sleep latencies and early REM. Careful attention to the clinical pattern and preceding sleep therefore matters as much as the numerical test result.",
+        "page": 6,
+        "endPage": 7,
+        "example": "A patient remembers hearing a joke while their jaw briefly went slack. Continued awareness and the emotional trigger support cataplexy. They are more informative than occasional dreamlike images on falling asleep, which have several possible explanations."
+      },
+      {
+        "title": "Evaluate persistent insomnia in context",
+        "text": "Insomnia is difficulty initiating or maintaining sleep despite adequate opportunity, with associated daytime consequences. Examine the timing of symptoms, sleep habits, and potential contributors such as pain, mood disorders, medications, substances, and other sleep disorders. A diary can reveal extended time in bed and a mismatch between attempted and actual sleep. Cognitive behavioral therapy for insomnia addresses conditioned arousal and beliefs about sleep, using measures such as stimulus control and sleep restriction. Medication choice, when indicated, depends on symptom pattern and adverse effects.\r\n\r\nSpending extra hours in bed can perpetuate insomnia if it increases the association between bed and frustration or reduces accumulated sleep pressure by the intended bedtime. Stimulus control aims to reconnect bed with sleeping. Restricting time in bed within a structured program can consolidate sleep, after which the window expands as sleep becomes more efficient. Sleep hygiene addresses light, substances, and routines but is only one component of cognitive behavioral therapy. The sleep complaint may persist after an initial trigger resolves because learned patterns maintain it.",
+        "page": 7,
+        "endPage": 8,
+        "example": "After a period of pain resolves, a patient still goes to bed early, checks the clock, and spends several wakeful hours in bed. Those behaviors provide a plausible means for insomnia to persist even after the original trigger has improved."
+      },
+      {
+        "title": "Separate restless legs, limb movements, and parasomnias",
+        "text": "Restless legs syndrome is an urge to move, usually with unpleasant sensations, that worsens with rest and in the evening and improves with movement. Look for associated iron deficiency or renal disease. Periodic limb movements occur during sleep and are not equivalent to the waking urge. Sleepwalking and sleep terrors typically arise from deep non-REM sleep, often early in the night. REM sleep behavior disorder involves loss of normal REM atonia and dream enactment, with implications for injury prevention and possible neurodegenerative disease.\r\n\r\nThe timing and awareness of an event provide useful clues. Restlessness that a patient feels during quiet wakefulness and can relieve by moving is different from repetitive limb jerks seen by a bed partner, and a finding of periodic movements on a recording does not alone explain symptoms. For dream enactment, ask about remembered dream content and injury, then consider polysomnography to document REM sleep without atonia. Common non-REM parasomnias often involve incomplete awakening and little subsequent recall.",
+        "page": 9,
+        "endPage": 10,
+        "example": "A bed partner describes striking movements during a vivid dream in the second half of the night. The later timing and recalled dream favor REM sleep behavior disorder over a typical early-night sleep terror."
+      },
+      {
+        "title": "Diagnose a mistimed sleep window",
+        "text": "A person with delayed sleep–wake phase can sleep normally on a later schedule but struggles to fall asleep and wake at conventional times. Advanced phase shifts sleep earlier. Shift work and travel can misalign the internal clock with required behavior, and a free-running rhythm can occur in people without effective light input. A sleep diary and, where useful, actigraphy document the timing pattern. Light and melatonin can shift circadian phase in different directions depending on when they are used.\r\n\r\nA circadian disorder shifts when sleep is physiologically easiest. Therefore, documenting sleep when obligations are removed can separate a stable timing shift from insomnia that persists at any hour. Light in the biological evening generally delays the clock, whereas light later in the biological night or early morning can advance it. Because clock time is an imperfect proxy for biological time, an intervention at the wrong phase can push the clock in the undesired direction. Treatment aims to align sleep, light exposure, and external demands.",
+        "page": 10,
+        "endPage": 11,
+        "example": "A student has no difficulty sleeping from 3 a.m. to 11 a.m. during holidays but lies awake when trying to sleep at 10 p.m. Their preserved sleep at a later phase supports a delayed sleep–wake schedule."
+      }
+    ],
+    "case": {
+      "prompt": "A resident reports overwhelming sleepiness. When laughing, their knees buckle for a few seconds, but they remember the conversation throughout. Which mechanism best explains these attacks?",
+      "choices": [
+        "Upper airway collapse during wakefulness",
+        "Intrusion of REM-related muscle atonia into wakefulness",
+        "Reduced cerebral perfusion causing syncope"
+      ],
+      "answer": 1,
+      "explanation": "Emotion-triggered weakness with preserved awareness is characteristic of cataplexy. In type 1 narcolepsy, loss of orexin signaling destabilizes wakefulness and allows elements of REM sleep to appear during wakefulness.",
+      "page": 6
+    },
+    "comparison": {
+      "title": "Read the complaint by its dominant feature",
+      "columns": [
+        "Pattern",
+        "Clue that changes the differential",
+        "How to investigate the mechanism"
+      ],
+      "rows": [
+        [
+          "Insufficient sleep",
+          "Longer sleep and better alertness when obligations ease",
+          "Track time asleep and sleep opportunity with a diary"
+        ],
+        [
+          "Obstructive sleep apnea",
+          "Witnessed pauses despite persistent breathing effort",
+          "Record airflow, effort, and oxygenation during sleep"
+        ],
+        [
+          "Type 1 narcolepsy",
+          "Emotion-triggered weakness with awareness preserved",
+          "Assess cataplexy and record overnight sleep before daytime sleep-latency testing"
+        ],
+        [
+          "Delayed sleep–wake phase",
+          "Sleep quality improves at a consistently later preferred schedule",
+          "Compare sleep diaries on workdays and free days"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does preserved awareness during emotion-triggered weakness matter?",
+        "answer": "It separates cataplexy, a brief intrusion of REM-related muscle atonia, from loss-of-consciousness events such as syncope. The emotional trigger and abrupt recovery strengthen the link to orexin-related instability of wakefulness."
+      },
+      {
+        "prompt": "Why can an individual with a delayed circadian phase sleep well at some times but not others?",
+        "answer": "Sleep drive depends partly on the circadian clock. The person's biological night may start later than the required bedtime, so the same person can sleep adequately at the preferred time."
+      }
+    ]
+  },
+  "34": {
+    "summary": "Localize visual symptoms from the ocular surface to the visual cortex by pairing bedside examination with the tempo of visual loss, pupillary findings, field patterns, and alignment.",
+    "focus": [
+      "visual fields",
+      "afferent pupillary defect",
+      "red eye",
+      "visual loss",
+      "diplopia",
+      "papilledema"
+    ],
+    "topics": [
+      {
+        "title": "Build a bedside localization exam",
+        "text": "Measure acuity in each eye with usual correction, then use a pinhole to see whether limiting peripheral light rays improves the image, as expected with many refractive errors. Check eye movements, alignment, color vision, the pupils, and visual fields. In the swinging flashlight test, both pupils constrict less when light is moved to the eye with weaker afferent input. This points toward asymmetric optic nerve dysfunction or substantial retinal disease. A defect affecting matching halves of the two fields localizes behind the chiasm, whereas a bitemporal deficit suggests chiasmal involvement.\r\n\r\nAcuity and visual field are complementary, so a person can read the finest line while missing half the visual world. Compare color saturation between eyes when optic nerve dysfunction is suspected and compare the pupil findings with the fundus. An afferent pupillary defect localizes the weak incoming light signal rather than a failure of one pupil to move. By contrast, an efferent defect affects constriction of the affected pupil even when the examiner shines a light in the other eye.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient reads the acuity chart normally in each eye but repeatedly misses targets to the left with either eye tested separately. The matching field loss suggests a right postchiasmal lesion despite preserved acuity."
+      },
+      {
+        "title": "Identify sight-threatening red or painful eyes",
+        "text": "Separate superficial irritation from corneal, intraocular, or orbital disease using vision, discharge, photophobia, pupil appearance, and pain. Conjunctivitis tends to preserve acuity and cause irritation or discharge. Corneal infection or injury can cause pain, photophobia, and reduced vision. Anterior uveitis and scleritis require a different evaluation from conjunctivitis. A painful red eye with halos, nausea, corneal haze, and a poorly reactive mid-dilated pupil suggests acute angle closure. Redness and visual deterioration after intraocular surgery raise concern for endophthalmitis.\r\n\r\nLook at the cornea and pupil before assigning redness to surface irritation. When significant pain, loss of acuity, or light sensitivity accompanies redness, the anatomic differential shifts toward deeper or more destructive disease. A focal corneal defect or infiltrate gives a different explanation from a small or irregular pupil with intraocular inflammation. Subconjunctival hemorrhage can look dramatic while leaving acuity, cornea, and comfort essentially normal. Clinical urgency depends on function and the structure at risk, more than on the amount of visible blood or redness.",
+        "page": 3,
+        "endPage": 6,
+        "example": "A patient with redness, blurred vision, rainbow halos, and vomiting has a poorly reactive mid-sized pupil. The clustering of optical and autonomic symptoms suggests acute angle closure rather than surface conjunctivitis."
+      },
+      {
+        "title": "Localize abrupt and transient visual loss",
+        "text": "Confirm whether the symptom was truly monocular. A sudden shade across one eye suggests retinal or optic nerve ischemia, often from an embolic source. In older patients, consider giant cell arteritis when symptoms or examination support arteritic ischemia. Compare retinal arterial and venous occlusion with ischemic or inflammatory optic neuropathy using fundus appearance, pain, and the pupil response. Flashes, new floaters, and a progressive curtain can indicate a retinal tear or detachment. Brief posture-related obscurations with swollen discs suggest raised intracranial pressure.\r\n\r\nThe sequence of visual symptoms refines localization. Moving flashes and floaters can precede a retinal detachment, whereas an abrupt negative visual symptom in one eye can indicate interrupted retinal perfusion. Positive spreading patterns perceived in both visual fields point in a different direction, often a visual aura rather than monocular ischemia. A swollen optic disc is a physical description. Papilledema specifically means swelling from raised intracranial pressure, and central acuity may be preserved early while field testing shows an enlarged blind spot.",
+        "page": 6,
+        "endPage": 11,
+        "example": "Seconds of gray vision on standing or changing position, with swollen discs and otherwise preserved acuity, are compatible with transient visual obscurations from papilledema. They are distinct from a longer, truly monocular event suggesting retinal ischemia."
+      },
+      {
+        "title": "Distinguish causes of slowly declining vision",
+        "text": "Chronic loss requires examination of the lens, retina, optic disc, and visual field. Cataract degrades the image through lens opacity. Glaucoma progressively injures optic nerve axons, with characteristic cupping and field loss. Macular degeneration disrupts central vision and can cause distorted straight lines. Retinal disease such as diabetic retinopathy may affect vision by macular edema, ischemia, hemorrhage, or retinal detachment. The pattern of reading difficulty, peripheral field loss, night symptoms, or distortion helps choose which structure to examine first.\r\n\r\nAsk whether symptoms are central or peripheral and whether distorted images are more troublesome than blur. Macular dysfunction interferes with reading and face recognition even when peripheral navigation is preserved. Glaucomatous loss may be overlooked until peripheral damage is substantial because the two eyes compensate for one another. Examine the lens and fundus and use formal field testing or optical coherence tomography, which provides cross-sectional images of retinal and optic nerve structures, when the tissue or functional pattern needs clarification.",
+        "page": 11,
+        "endPage": 13,
+        "example": "Straight lines bend in the center of the view with the affected eye, but the patient can still navigate the room. That difference points toward central retinal dysfunction and helps distinguish it from a predominantly peripheral field defect."
+      },
+      {
+        "title": "Link proptosis and ptosis to involved structures",
+        "text": "Proptosis indicates an orbital process and may accompany thyroid eye disease, inflammation, infection, tumor, or vascular disease. Direction of globe displacement and associated movement restriction guide localization. Ptosis can arise from involutional change of the levator apparatus, third nerve dysfunction, sympathetic denervation, or myasthenia. A small pupil on the ptotic side suggests Horner syndrome. Variable or fatigable ptosis with normal pupils points toward myasthenia, whereas ptosis with ocular motor weakness and pupillary involvement raises concern for a compressive third nerve lesion.\r\n\r\nSeparate a genuine change in eye position from eyelid retraction or apparent asymmetry. A globe displaced directly forward suggests a process behind it, while nonaxial displacement can reflect an off-center orbital lesion. Check for optic nerve dysfunction when protrusion is accompanied by reduced vision, altered color perception, or an afferent pupil abnormality. In ptosis, the pupil and eye movements help separate a sympathetic lesion, an oculomotor palsy, and a disorder that fatigues the levator without interrupting its autonomic supply.",
+        "page": 13,
+        "endPage": 15,
+        "example": "Ptosis and a smaller pupil on the same side suggest sympathetic pathway dysfunction. Ptosis with weakness of adduction and elevation plus a larger poorly reactive pupil points instead toward an oculomotor nerve problem."
+      },
+      {
+        "title": "Use gaze dependence to investigate diplopia",
+        "text": "Ask whether double vision resolves when either eye is covered. Persistence with one eye viewing suggests a problem in that eye's optics, while binocular diplopia reflects misalignment. Horizontal or vertical separation, the direction of gaze that makes it worse, and associated ptosis or anisocoria help separate cranial nerve palsies, neuromuscular junction disease, and orbital restriction. An internuclear ophthalmoplegia causes impaired adduction on attempted horizontal gaze and repetitive beating of the outward-moving eye of the fellow eye, pointing to the medial longitudinal fasciculus.\r\n\r\nThe direction of maximal separation provides a practical shortcut. In a weak-muscle pattern, diplopia tends to worsen when the patient looks in the direction that requires the affected muscle most. In orbital restriction, the globe cannot move freely even if the motor stimulus is intact. An inconsistent examination or varying ptosis raises the likelihood of a neuromuscular junction process. Record primary gaze, individual directions, pupil size, and any head posture before concluding where the lesion lies.",
+        "page": 15,
+        "endPage": 17
+      },
+      {
+        "title": "Compare major optic nerve disorders",
+        "page": 7,
+        "endPage": 10,
+        "text": "Optic neuropathy is suggested by reduced color saturation, a relative afferent pupil abnormality when the injury is asymmetric, or a visual field that does not fit a retinal lesion. Pain with eye movements and subacute decline support inflammatory optic neuritis. A sudden painless deficit with a characteristic field loss can instead be ischemic. In patients with a compatible age and systemic picture, consider giant cell arteritis because the consequence of missed arteritic ischemia can be injury to the fellow eye.\n\nThe disc can look swollen, pale, or deceptively normal early on, depending on the disease and the location of injury. Papilledema denotes raised intracranial pressure and can preserve central acuity early. An optic nerve disease can markedly reduce vision with little visible disc change when the injury sits behind the globe. Check tempo, pupils, fields, color, and the disc together. Do not treat disc appearance alone as proof that the optic nerve is healthy.",
+        "example": "An adult has one week of visual dimming and pain on eye movement, with red appearing faded in that eye and no obvious disc swelling. The functional findings can still localize to the optic nerve behind the globe."
+      }
+    ],
+    "case": {
+      "prompt": "A patient describes a dark shade over the right eye that clears within several minutes. They are certain the left eye remained normal. Which localization is most likely?",
+      "choices": [
+        "Bilateral posterior visual cortex",
+        "Right occipital cortex",
+        "Right retinal or optic nerve circulation"
+      ],
+      "answer": 2,
+      "explanation": "A convincingly monocular visual event localizes anterior to the chiasm. This brief, negative visual phenomenon suggests amaurosis fugax, often related to retinal embolism or hypoperfusion.",
+      "page": 6
+    },
+    "comparison": {
+      "title": "Localize a visual complaint",
+      "columns": [
+        "What the patient reports",
+        "Useful bedside finding",
+        "Localization to consider"
+      ],
+      "rows": [
+        [
+          "Loss in the same half of the field with either eye",
+          "Homonymous field defect",
+          "Postchiasmal visual pathway"
+        ],
+        [
+          "One eye sees washed-out color after pain with eye movement",
+          "Afferent pupillary defect",
+          "Optic nerve, if the retina does not explain the deficit"
+        ],
+        [
+          "Bent lines in the center of vision",
+          "Central distortion on monocular testing",
+          "Macula"
+        ],
+        [
+          "Two images that resolve when either eye is covered",
+          "Gaze-dependent separation or movement restriction",
+          "Ocular alignment apparatus"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can severe field loss coexist with normal letter-chart acuity?",
+        "answer": "Acuity measures resolution at central fixation. A postchiasmal lesion can eliminate one visual hemifield in both eyes while leaving the central resolution measured by the chart relatively preserved."
+      },
+      {
+        "prompt": "What does a relative afferent pupillary defect measure?",
+        "answer": "It compares the strength of incoming light signals between eyes. If both pupils respond less when light moves to one eye, that eye's retina or optic nerve is transmitting a weaker signal."
+      }
+    ]
+  },
+  "35": {
+    "summary": "Differentiate olfactory loss from true gustatory dysfunction by clarifying the sensation affected, testing it directly, and mapping the likely cause to the nose, sensory pathways, or oral environment.",
+    "focus": [
+      "anosmia",
+      "hyposmia",
+      "parosmia",
+      "retronasal smell",
+      "dysgeusia",
+      "taste testing"
+    ],
+    "topics": [
+      {
+        "title": "Separate smell, taste, and chemical sensation",
+        "text": "Odorants reach olfactory receptors during sniffing or travel from the mouth toward the nose during eating. Taste receptor cells detect sweet, sour, salty, bitter, and umami, with signals carried by the facial (VII), glossopharyngeal (IX), and vagus (X) nerves. Trigeminal signals add sensations such as cooling, burning, or irritation. Much of food flavor depends on smell, so patients who report losing taste often still recognize basic tastes. Asking whether sugar tastes sweet or salt tastes salty helps distinguish the complaint from loss of food aroma.\r\n\r\nThe route of stimulation explains why bedside questions are more useful than asking simply whether food tastes normal. Orthonasal smell is odor detection through the nostrils when sniffing, while retronasal smell occurs when aroma travels from the mouth to the olfactory region during eating. Nasal congestion can reduce the second route and make a food taste bland despite functioning gustatory receptors. Pungency, temperature, and the cooling effect of menthol can likewise persist when odor perception is reduced, because those experiences also recruit the trigeminal pathway.",
+        "page": 1,
+        "endPage": 3,
+        "example": "With nasal congestion, a patient detects the sweetness of a fruit drink but cannot tell whether it is strawberry or cherry. Sweetness is a basic taste; the distinguishing character depends heavily on retronasal odor."
+      },
+      {
+        "title": "Describe the olfactory deficit before assigning a cause",
+        "text": "Anosmia and hyposmia describe absent or reduced odor perception. Parosmia is distortion when an odor is present, whereas phantosmia is an odor perception without a stimulus. Sinonasal inflammation or polyps can impair odorant access to the sensory epithelium. Postinfectious change, head injury, aging, and neurodegenerative disease may injure other levels of the pathway. Time course, nasal symptoms, medication and exposure history, and trauma guide examination and further testing. Standardized odor identification or threshold testing can objectively characterize impairment.\r\n\r\nAsk whether impairment is partial or complete, one-sided or bilateral, and constant or dependent on congestion. A standardized identification test compares a reproducible task across occasions, while threshold testing asks how faint a stimulus the person can detect. Identification also depends on recognition and familiarity, so a wrong name does not always mean the odor was undetected. A unilateral or persistent change with atypical symptoms or neurologic findings may call for a directed nasal or neurologic evaluation rather than an assumption that all loss is postviral.",
+        "page": 4,
+        "endPage": 5,
+        "example": "Someone who smells soap as an unpleasant burned odor when the soap is present has parosmia. The same perception in a room without a detectable source would be described as phantosmia."
+      },
+      {
+        "title": "Examine true taste change on its own terms",
+        "text": "Clarify whether individual basic tastes are weak, absent, or distorted. Examine the oral cavity and assess salivary function, diet, smoking, medications, oral disease, prior radiation, and possible nerve injury. Taste can be tested with specific tastants applied to the whole mouth or selected tongue regions. Because regional gustatory innervation has overlapping contributions, a localized disturbance can be missed in whole-mouth testing. A complaint confined to food flavor still warrants assessment of olfactory function before concluding that gustation is impaired.\r\n\r\nWhole-mouth perception integrates receptors across several regions, so a remaining region can compensate for a locally impaired nerve. The older idea that the tongue is divided into exclusive zones for sweet, salty, bitter, and sour is misleading. These sensations can be perceived in multiple tongue regions. Use focused testing if symptoms began after an ear procedure, injury, or other event that might affect a specific nerve branch. Also separate a weaker ability to detect a tastant from an unpleasant metallic or distorted sensation that persists between meals.",
+        "page": 5,
+        "endPage": 7,
+        "example": "After an ear procedure, a patient notes altered flavor on one side of the anterior tongue but still identifies sweet and salty solutions in the mouth as a whole. Regional testing may show a disturbance missed by whole-mouth testing."
+      },
+      {
+        "title": "Match management to the sensory mechanism",
+        "text": "Address a reversible contributor when identified, such as sinonasal disease, a medication effect, or a local oral process. Recovery varies with the cause and degree of injury, and a treatment for obstructed odor access cannot be assumed to restore damaged neural pathways. Discuss practical consequences of impaired smell, including diminished ability to recognize smoke, gas leaks, or spoiled food. Altered smell and taste can also reduce appetite or lead to changes in what patients eat.\r\n\r\nHow much function returns depends in part on where the problem lies. Conductive impairment due to impaired odorant access may respond when obstructive or inflammatory nasal disease improves. A longer-standing neural deficit can remain even if the nose is patent. Set a practical baseline and follow change using the same test whenever possible. Safety counseling should address hazards that often depend on smell, while changes in appetite or tolerable foods warrant direct discussion because the sensory deficit can affect both nutrition and quality of life.",
+        "page": 7
+      }
+    ],
+    "case": {
+      "prompt": "After an upper respiratory illness, coffee and herbs lose their usual character, but sugar still tastes sweet and salt stays salty. Which sensory loss best fits?",
+      "choices": [
+        "Impaired retronasal olfaction",
+        "Isolated loss of salty taste",
+        "Loss of oral trigeminal sensation"
+      ],
+      "answer": 0,
+      "explanation": "The ability to recognize sweet and salty points to preserved basic gustation. Reduced perception of food aromas during eating suggests impaired odor transmission through the retronasal olfactory route.",
+      "page": 6
+    },
+    "comparison": {
+      "title": "Identify the altered sensory channel",
+      "columns": [
+        "Complaint",
+        "Trial that clarifies it",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "Food lacks aroma but sugar and salt are recognized",
+          "Compare a familiar aroma with a basic tastant",
+          "Retronasal olfactory loss is more likely than global gustatory loss"
+        ],
+        [
+          "A familiar odor smells distorted while present",
+          "Ask whether the distortion requires a source",
+          "Parosmia"
+        ],
+        [
+          "An odor is reported when no source is present",
+          "Ask about recurrence and evaluate the history in context",
+          "Phantosmia"
+        ],
+        [
+          "One part of the tongue seems insensitive",
+          "Compare regional with whole-mouth tastant testing",
+          "A regional gustatory deficit can be masked by normal global testing"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why might a person with impaired smell still feel the burn from chili?",
+        "answer": "Pungency activates oral trigeminal afferents and does not depend entirely on olfactory receptors. The person can retain irritation and basic tastes while losing odor-dependent flavor."
+      },
+      {
+        "prompt": "How does an odor threshold test differ from an identification test?",
+        "answer": "A threshold test assesses sensitivity to progressively weaker stimuli. Identification additionally requires recognizing or selecting the odor's identity and therefore can be affected by familiarity and cognition."
+      }
+    ]
+  },
+  "36": {
+    "summary": "Use auditory physiology to distinguish conductive, cochlear, and retrocochlear disorders, then select bedside tests, audiometry, imaging, or rehabilitation according to the pattern of hearing loss.",
+    "focus": [
+      "conductive hearing loss",
+      "sensorineural hearing loss",
+      "Weber",
+      "Rinne",
+      "audiometry",
+      "tinnitus"
+    ],
+    "topics": [
+      {
+        "title": "Localize the defect along the auditory pathway",
+        "text": "The external and middle ear deliver mechanical energy to the cochlea, where hair cells transform movement into neural signals. A conductive deficit reflects impaired sound transmission, as with cerumen, middle-ear effusion, or ossicular fixation. Sensorineural loss arises in the cochlea or along auditory neural pathways. Combined injury gives mixed loss. Central processing problems can chiefly impair sound localization or speech understanding in noise. Consider inherited causes in early-onset or familial loss and syndromic features when other organ systems are involved.\r\n\r\nConductive loss reduces the sound that reaches the cochlea through air. Bone-conducted vibration can bypass much of this pathway, so an audiogram may show better bone than air thresholds. In cochlear or neural loss, both thresholds are affected without a comparable gap. This distinction explains why an intervention that restores middle-ear transmission can improve a conductive loss, whereas increasing sound level alone may leave speech unclear when the neural signal is distorted. The two patterns can coexist in the same ear.",
+        "page": 1,
+        "endPage": 4,
+        "example": "When a patient with fluid behind the tympanic membrane has worse air than bone thresholds, the gap supports a transmission problem. If bone thresholds are also abnormal, the effusion may coexist with a sensorineural component rather than accounting for all measured loss."
+      },
+      {
+        "title": "Interpret time course and tuning-fork patterns",
+        "text": "Ask about sudden versus gradual onset, asymmetry, fluctuation, vertigo, tinnitus, noise, and ototoxic exposures. Examine the canal and tympanic membrane and check facial and trigeminal function when a lesion beyond the cochlea is possible. With unilateral conductive loss a tuning fork placed at the midline (Weber test) is heard more loudly in the affected ear, and the Rinne tuning-fork comparison can show bone conduction louder than air conduction on that side. With unilateral sensorineural loss the midline tuning fork is heard more loudly in the better ear, while air conduction usually remains greater than bone conduction.\r\n\r\nBedside tests give a rapid directional clue but must be interpreted together. A Weber tone heard predominantly in the symptomatic ear can occur with conductive impairment there, while perception in the opposite ear can reflect poor sensorineural input on the symptomatic side. A positive Rinne, meaning air conduction exceeds bone conduction, can be found both in normal hearing and in sensorineural loss. A sudden asymmetric deficit with no canal obstruction or evident effusion still warrants formal assessment, even when the examination is unrevealing.",
+        "page": 4,
+        "endPage": 5,
+        "example": "A patient has sudden right-sided hearing difficulty and an unremarkable otoscopic examination. Weber is louder on the left, while air remains louder than bone on both sides. Together these findings favor right sensorineural loss."
+      },
+      {
+        "title": "Read the audiologic test battery",
+        "text": "Pure-tone air and bone thresholds distinguish transmission failure from sensorineural impairment and show frequency-specific loss. Speech reception and word recognition measure different aspects of function. Recognition disproportionately poor for the pure-tone deficit suggests a retrocochlear process. Tympanometry measures middle-ear compliance and pressure. Otoacoustic emissions reflect outer hair cell function, and auditory brainstem responses test transmission through the auditory nerve and brainstem. Temporal bone computed tomography (CT) depicts bony anatomy and the middle-ear ossicles. Magnetic resonance imaging (MRI) evaluates soft-tissue lesions such as vestibular schwannoma, a tumor arising from the vestibular part of the eighth cranial nerve.\r\n\r\nEach test answers a different question. A flat tympanogram can support a middle-ear process in the appropriate examination context. Otoacoustic emissions examine a cochlear amplifier function, while auditory brainstem responses record time-locked neural activity during sound transmission. Disproportionately impaired speech recognition at adequate loudness suggests trouble encoding intelligible information rather than simply detecting sounds. Combining these results helps distinguish situations where more amplification is likely to help from those where targeted investigation of the auditory nerve is needed.",
+        "page": 5,
+        "endPage": 7,
+        "example": "An audiogram shows only modest loss on one side, but recognized words are far poorer than those thresholds predict. That mismatch raises concern for retrocochlear dysfunction and supports checking the auditory nerve pathway."
+      },
+      {
+        "title": "Investigate tinnitus by its pattern",
+        "text": "Tinnitus is the perception of sound without an external acoustic stimulus and commonly accompanies hearing loss. Determine whether it is unilateral, pulsatile, or linked to asymmetric hearing loss. Pulse-synchronous sound may reflect turbulent vascular flow or a vascular lesion and merits directed evaluation. Treat a reversible cause where identified. In persistent nonpulsatile tinnitus, amplification, masking or sound strategies, and counseling can mitigate the symptom's effect on sleep, concentration, or speech comprehension without necessarily removing the perceived sound.\r\n\r\nSeparate a pulse-synchronous sound from a steady ring and distinguish a sound confined to one ear from a diffuse symptom. With pulsatile tinnitus, examination and directed vascular imaging may be appropriate because a vascular source can transmit rhythmic sound to the ear. A nonpulsatile sound accompanying hearing loss may instead be managed by addressing the hearing deficit or reducing how intrusive the sound is through masking and other strategies. The aim can be better function even if the sound itself persists.",
+        "page": 4,
+        "endPage": 8,
+        "example": "A continuous high-pitched ring with symmetric hearing loss and a whooshing noise precisely timed to the heartbeat suggest different mechanisms. The latter warrants consideration of a vascular source."
+      },
+      {
+        "title": "Match rehabilitation and prevention to the physiology",
+        "text": "Treating a conductive lesion can restore transmission if the cochlea remains functional, for example through repair of a perforation or selected surgery for stapes fixation. Hearing aids amplify and can improve speech access but cannot fully restore degraded neural discrimination. A cochlear implant can provide input directly to auditory neurons in selected severe losses when amplification is inadequate. Prevention includes limiting hazardous noise and monitoring ototoxic drug exposure when relevant. Assistive microphones and environmental modifications can improve the signal-to-noise ratio.\r\n\r\nAmplification increases audibility, but speech understanding in noise also requires temporal and frequency detail the damaged system may not preserve. A microphone closer to the speaker can improve signal relative to background noise. A cochlear implant bypasses dysfunctional hair cells and stimulates surviving auditory neurons, so it addresses a different step than an acoustic hearing aid. Prevention targets modifiable exposure before damage accumulates, including hazardous occupational or recreational noise and selected medications.",
+        "page": 7,
+        "endPage": 9
+      }
+    ],
+    "case": {
+      "prompt": "A patient with left middle-ear fluid hears the Weber tone louder on the left. On the left mastoid, the tone is louder than at the canal. What mechanism fits both findings?",
+      "choices": [
+        "Left cochlear hair cell loss",
+        "Right vestibular schwannoma",
+        "Impaired left middle-ear sound conduction"
+      ],
+      "answer": 2,
+      "explanation": "A unilateral conductive deficit produces Weber lateralization toward the affected ear. In the affected ear, sufficiently impaired air conduction reverses the normal air-greater-than-bone relationship on Rinne testing.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Distinguish common hearing-loss patterns",
+      "columns": [
+        "Pattern",
+        "What the testing shows",
+        "Illustrative source"
+      ],
+      "rows": [
+        [
+          "Conductive",
+          "Bone thresholds better than air; Weber may lateralize toward affected side",
+          "Canal obstruction, middle-ear effusion, or stapes fixation"
+        ],
+        [
+          "Sensorineural",
+          "Air and bone thresholds rise together; Weber may favor the better ear",
+          "Cochlear hair cell injury or auditory nerve disease"
+        ],
+        [
+          "Mixed",
+          "Abnormal bone thresholds plus a further air–bone gap",
+          "Disorders involving middle and inner ear"
+        ],
+        [
+          "Retrocochlear concern",
+          "Speech recognition worse than expected from tone thresholds",
+          "Vestibular schwannoma is one possibility"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can louder speech remain hard to understand despite hearing aid amplification?",
+        "answer": "Increasing sound level does not restore neural encoding or frequency selectivity lost with cochlear or neural injury. Reducing background noise or improving the microphone signal can help when clarity remains impaired."
+      },
+      {
+        "prompt": "How do bone thresholds help localize a hearing deficit?",
+        "answer": "Bone conduction bypasses much of the external and middle-ear transmission path. A gap between air and bone thresholds indicates an added conductive component, whereas similar impairment of both points toward sensorineural loss."
+      }
+    ]
+  },
+  "37": {
+    "summary": "Localize ear, sinus, and throat symptoms, identify the minority of acute presentations that benefit from antibiotics, and recognize complications that require a different level of evaluation.",
+    "focus": [
+      "otitis media",
+      "sinusitis",
+      "Centor criteria",
+      "pharyngitis",
+      "epiglottitis",
+      "antibiotic stewardship"
+    ],
+    "topics": [
+      {
+        "title": "Use time course to avoid unnecessary antibiotics",
+        "text": "Most acute upper respiratory infections are viral. Nonspecific syndromes often combine rhinorrhea, congestion, throat irritation, and cough, and symptoms may outlast a patient's expectation. Explain the expected course and why symptomatic care is appropriate. The chapter distinguishes syndromes in which antibiotics can be warranted, such as acute otitis media, bacterial sinusitis, and confirmed group A streptococcal (GAS) pharyngitis. Stewardship can be supported through communication, delayed prescribing in selected cases, and feedback on prescribing rather than by patient education alone.\r\n\r\nThese illnesses overlap because inflammation can affect several contiguous upper airway sites at once. Cough with rhinorrhea and hoarseness therefore often forms a single viral syndrome rather than several concurrent bacterial diagnoses. What changes management is the appearance of a supported bacterial pattern or complication. Explain what progression would matter, such as a second deterioration after improvement, rather than using persistent mild symptoms as proof that an antibiotic is needed. Clear follow-up expectations preserve confidence when treatment is symptomatic.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient has congestion, cough, and sore throat for four days, and is gradually improving. The combination and course favor a nonspecific viral upper respiratory infection. Even discolored mucus on day four would not, by itself, establish bacterial sinusitis."
+      },
+      {
+        "title": "Examine the canal, tympanic membrane, and mastoid",
+        "text": "Pain when manipulating the pinna or tragus and edema of the canal favor otitis externa. Acute otitis media requires a middle-ear effusion with acute inflammatory findings, especially bulging of the tympanic membrane. A middle-ear effusion without acute inflammation is a different entity and may persist after infection. When the ear examination does not explain pain, inspect the pharynx, teeth, and temporomandibular joint for referred symptoms. Postauricular erythema, swelling, tenderness, or projection of the pinna suggests acute mastoiditis.\r\n\r\nMovement of the tragus stresses an inflamed canal, which explains why manipulation favors an external process. Middle-ear fluid affects the mobility and position of the tympanic membrane. Effusion alone can explain fullness or hearing change but does not establish ongoing acute bacterial inflammation. Pneumatic otoscopy can help document reduced mobility if the distinction is uncertain. Separate straightforward canal inflammation, middle-ear disease, and findings suggesting extension into the mastoid, because they differ in management and clinical urgency.",
+        "page": 2,
+        "endPage": 4,
+        "example": "The canal is swollen and the patient recoils when the tragus is pressed. This localizes pain to the external canal. If the canal were quiet but the tympanic membrane bulged over an effusion, the same complaint would localize differently."
+      },
+      {
+        "title": "Recognize a bacterial or chronic sinus pattern",
+        "text": "Nasal obstruction, drainage, and facial pressure can arise from viral inflammation. A bacterial cause becomes more likely when symptoms persist without improvement for at least 10 days, are severe from the outset, or worsen after initial improvement. Colored secretions alone do not establish bacterial infection. Chronic rhinosinusitis combines persistent symptoms with objective evidence of inflammation and may occur with or without nasal polyps. Orbital or neurologic findings suggest a complication and change the threshold for imaging and specialist assessment.\r\n\r\nAn acute viral illness normally changes over several days. Persistence without improvement, a high-severity onset, or renewed deterioration after improvement suggests a different trajectory and increases the likelihood of bacterial infection. In a prolonged illness, objective findings help distinguish chronic inflammatory rhinosinusitis from symptoms alone, since nasal complaints can reflect allergy or another process. Eye movement pain, swelling around the orbit, and neurologic symptoms are different from routine facial pressure and suggest disease beyond the expected sinus boundaries.",
+        "page": 4,
+        "endPage": 6,
+        "example": "Someone with ongoing congestion and a mild cough on day 12 has been improving steadily. Duration is most informative when symptoms fail to improve; gradual recovery does not fit the persistent-without-improvement criterion by itself."
+      },
+      {
+        "title": "Use throat findings to guide microbiologic testing",
+        "text": "Fever, tonsillar exudate or swelling, tender anterior cervical nodes, and absence of cough increase the probability of group A streptococcal pharyngitis. In adults these Centor criteria help decide who warrants testing. Rapid testing or culture can clarify intermediate probabilities. Exudate alone is nonspecific. Consider Epstein–Barr virus with compatible systemic features, and use exposure history to guide investigation for gonococcal pharyngitis, acute human immunodeficiency virus (HIV) infection, or other causes. Recurrence or deterioration after an apparently routine illness can suggest a suppurative or invasive complication.\r\n\r\nThe Centor findings modify the pretest probability rather than directly proving infection. An adult with cough, rhinorrhea, and few compatible findings has a lower probability than one with focal tonsillopharyngeal inflammation and tender anterior nodes. The purpose of testing is to resolve a plausible uncertainty and avoid treating people whose sore throat is unlikely to be group A streptococcal. A positive test then has to be interpreted with the symptoms and local approach to testing, particularly in children where clinical prediction differs.",
+        "page": 6,
+        "endPage": 8,
+        "example": "An adult has fever, tonsillar exudates, and tender anterior nodes but no cough. Those observations raise suspicion for streptococcal pharyngitis. They justify microbiologic assessment rather than assuming that exudate alone reveals the organism."
+      },
+      {
+        "title": "Recognize deep infection and airway compromise",
+        "text": "Trismus, drooling, a muffled voice, and unilateral swelling with uvular displacement favor peritonsillar abscess. Neck swelling or suspected deeper extension changes imaging and drainage considerations. Epiglottitis can present with severe odynophagia, dysphagia, voice change, drooling, or stridor, even when the visible pharynx looks relatively unremarkable. Suspected airway compromise takes priority over routine examination. Typical laryngitis produces hoarseness, frequently with a viral infection, while persistent hoarseness warrants looking for other laryngeal causes.\r\n\r\nThe relationship between visible throat findings and severity helps localize a dangerous process. Supraglottic inflammation can prevent swallowing of secretions or produce stridor, a harsh sound from a narrowed upper airway, even without dramatic tonsillar changes. A deep neck abscess can also limit jaw opening or produce a change in voice by distorting neighboring tissues. These presentations differ from ordinary laryngitis, where hoarseness dominates. Airway stability determines the immediate sequence of examination, imaging, and intervention.",
+        "page": 8,
+        "endPage": 9
+      }
+    ],
+    "case": {
+      "prompt": "After a week of nasal congestion, a patient starts improving, then develops new fever and more intense unilateral facial pain. Which feature most favors bacterial over routine viral sinusitis?",
+      "choices": [
+        "The presence of any nasal discharge",
+        "Deterioration after initial improvement",
+        "The fact that the illness started with congestion"
+      ],
+      "answer": 1,
+      "explanation": "A second deterioration after initial improvement is a characteristic bacterial pattern. The duration and trajectory of the illness are more informative than the mere presence or color of nasal discharge.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Distinguish focal upper respiratory syndromes",
+      "columns": [
+        "Presentation",
+        "Discriminating feature",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "Pain on movement of the pinna or tragus",
+          "Tender swollen canal",
+          "Otitis externa"
+        ],
+        [
+          "Ear pain with acutely bulging membrane",
+          "Middle-ear effusion plus inflammation",
+          "Acute otitis media"
+        ],
+        [
+          "Sinus symptoms deteriorate after initial improvement",
+          "New focal pain or fever",
+          "Raises suspicion for bacterial sinusitis"
+        ],
+        [
+          "Severe throat pain and drooling with little visible inflammation",
+          "Stridor or impaired handling of secretions",
+          "Consider supraglottic disease and assess airway"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is a middle-ear effusion insufficient by itself to diagnose acute otitis media?",
+        "answer": "Effusion can persist after an infection or occur with eustachian tube dysfunction. Acute middle-ear inflammation, especially a bulging tympanic membrane, is needed to distinguish acute otitis media from effusion alone."
+      },
+      {
+        "prompt": "Why is the course of a sinus illness more useful than the color of secretions?",
+        "answer": "Viral inflammation also produces colored drainage. Persistent unimproved symptoms, a severe onset, or new deterioration after improvement shifts the probability of bacterial disease more meaningfully."
+      }
+    ]
+  },
+  "38": {
+    "summary": "Read the oral examination as a source of local and systemic clues by distinguishing dental infection, mucosal morphology, referred pain, and salivary dysfunction.",
+    "focus": [
+      "dental caries",
+      "periodontitis",
+      "oral ulcers",
+      "leukoplakia",
+      "candidiasis",
+      "xerostomia"
+    ],
+    "topics": [
+      {
+        "title": "Localize pain to tooth, pulp, or periodontal tissue",
+        "text": "Dental caries develops when acid generated by plaque bacteria demineralizes hard tooth structure. Pulpal involvement can cause intense pain with temperature or biting, while periapical spread may cause focal percussion tenderness, swelling, or abscess. Gingivitis affects the gingiva, whereas periodontitis involves loss of supporting attachment and bone and can cause tooth mobility. Examination of the teeth, gingival margins, and surrounding soft tissues identifies a source and shows whether swelling or systemic symptoms suggest deeper spread.\r\n\r\nThe location of inflammation predicts what examination is most useful. An exposed or inflamed pulp can respond strongly to temperature, while inflammation around the root makes biting or percussion painful because it stresses the periodontal ligament. The presence of loosening, progressive recession, or deep periodontal pockets shifts attention toward damage to tooth-supporting tissues. Pain alone can be nonspecific, so check whether the pattern is reproducible at a particular tooth and whether nearby swelling signals extension beyond it.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient has poorly localized pain with hot drinks but consistently identifies one painful tooth when biting. Tenderness to percussion raises concern for involvement of tissues around the root rather than simple superficial mucosal irritation."
+      },
+      {
+        "title": "Classify ulcers and plaques before naming them",
+        "text": "Record site, duration, distribution, pain, surface texture, and whether a white lesion wipes away. Recurrent aphthae and herpes have different typical distributions and clinical courses. Pseudomembranous candidiasis often leaves an erythematous base when removable material is wiped away, while lichen planus may produce bilateral reticulated white striae. Persistent nonhealing ulceration or red and white patches, particularly at high-risk sites such as the lateral tongue or floor of the mouth, warrant further assessment for dysplasia or cancer.\r\n\r\nThe same color can arise from different processes, which is why texture and removability matter. A removable coating can be a superficial pseudomembrane, whereas a fixed white area may represent a change in the epithelium. Appearance cannot decide whether a persistent fixed change contains dysplasia. Similarly, a recurrent round ulcer that heals is a different pattern from an enlarging indurated defect that persists. If lesions recur, establish whether they occur at the same site and whether other sites or organs become symptomatic.",
+        "page": 2,
+        "endPage": 6,
+        "example": "Gentle wiping removes a plaque and reveals a red base in a patient with oral irritation. That behavior supports pseudomembranous candidiasis. A persistent adherent plaque would require a broader differential."
+      },
+      {
+        "title": "Look for systemic disease in mucosal findings",
+        "text": "Oral lesions may precede systemic complaints or reflect altered immunity. Recurrent aphthous-like ulcers can accompany Behçet disease or inflammatory bowel disease. Examine other mucosal sites and ask about ocular, skin, and gastrointestinal symptoms. Candidiasis, hairy leukoplakia, and severe periodontal destruction can occur with immunosuppression. Nutritional and hematologic disorders can contribute to mucosal pallor, glossitis, or angular lesions. Assess the morphology within the wider clinical context because the appearance of a single lesion seldom identifies the underlying systemic condition.\r\n\r\nUse accompanying findings to decide which associations merit evaluation. An oral ulcer can be isolated, but recurrence together with genital ulceration, eye inflammation, or gastrointestinal symptoms changes the differential. In immunocompromised patients, persistent or unusually severe versions of otherwise familiar oral conditions may be the clue that prompts further assessment. Oral signs should supplement history and systemic examination. A common benign-appearing lesion can occur in someone who also has systemic disease, so an association does not establish causality in an individual case.",
+        "page": 4,
+        "endPage": 6,
+        "example": "Recurrent mouth ulcers accompanied by painful red eyes and recurrent genital ulcers are not adequately explained by isolated aphthae. The additional sites provide a basis for investigating a systemic inflammatory process."
+      },
+      {
+        "title": "Distinguish referred pain and salivary dysfunction",
+        "text": "A normal tooth and mucosal examination should prompt consideration of temporomandibular, neuropathic, or referred pain. Burning mouth can occur without a visible mucosal lesion. Separate the symptom of dryness from demonstrably reduced salivary output, and review drugs, systemic disease, and prior radiation. Saliva supports lubrication, antimicrobial defense, and tooth protection, so low flow predisposes to dental decay and oral infection. Recurrent meal-related gland pain or swelling raises suspicion for duct obstruction, whereas persistent enlargement requires a broader evaluation.\r\n\r\nDry mouth is subjective, so check whether the oral examination and history support low flow. Sticky mucosa, dental caries, difficulty swallowing dry food, or recurrent candidiasis can accompany sustained salivary deficiency. A medication can reduce flow without causing focal gland enlargement, while obstruction may cause localized swelling when salivary secretion rises at mealtimes. For pain without a visible cause, reproduce symptoms with jaw movement where possible and examine adjacent structures before attributing symptoms to oral mucosal disease.",
+        "page": 6,
+        "endPage": 7,
+        "example": "One submandibular gland swells and aches whenever a patient starts eating, then settles afterward. Increased secretion against a narrowed duct offers a physiologic explanation that generalized medication-induced dryness would not provide."
+      }
+    ],
+    "case": {
+      "prompt": "A shallow ulcer on the lateral tongue has persisted for three weeks and developed an indurated edge. Why does this need further evaluation?",
+      "choices": [
+        "It is diagnostic of aphthous ulceration",
+        "It proves there is impaired salivary flow",
+        "Its persistence and site raise concern for oral malignancy"
+      ],
+      "answer": 2,
+      "explanation": "A persistent ulcer at a high-risk site requires evaluation for dysplasia or squamous cell carcinoma. The time course and induration matter more than whether the lesion is initially painful.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Compare mechanisms of oral symptoms",
+      "columns": [
+        "Finding",
+        "Mechanism suggested",
+        "What clarifies it"
+      ],
+      "rows": [
+        [
+          "Pain with percussion of one tooth",
+          "Inflammation near the root and ligament",
+          "Focal dental examination and appropriate imaging"
+        ],
+        [
+          "White plaque that leaves a red base after wiping",
+          "Superficial pseudomembrane, often candidiasis",
+          "Gentle wiping and assessment for predisposing factors"
+        ],
+        [
+          "Persistent indurated lateral-tongue ulcer",
+          "Possible dysplasia or malignancy",
+          "Directed assessment of the lesion"
+        ],
+        [
+          "Meal-linked swelling of one gland",
+          "Increased secretion against duct obstruction",
+          "Determine timing, gland location, and duct findings"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can reduced salivary flow increase dental decay?",
+        "answer": "Saliva helps protect teeth by buffering acids, supporting remineralization, and limiting microbial effects. Sustained deficiency removes contributors to those defenses."
+      },
+      {
+        "prompt": "Why does wipeability change the differential for a white oral lesion?",
+        "answer": "A coating deposited on the mucosa may detach and reveal a red base. A fixed white plaque suggests a tissue change or adherent process and needs a different assessment, especially when persistent."
+      }
+    ]
+  },
+  "39": {
+    "summary": "Interpret breathlessness as a symptom with sensory, mechanical, and affective components, then use onset, context, examination, and targeted tests to locate the main physiologic limitation.",
+    "focus": [
+      "air hunger",
+      "work of breathing",
+      "orthopnea",
+      "spirometry",
+      "BNP",
+      "cardiopulmonary exercise testing"
+    ],
+    "topics": [
+      {
+        "title": "Interpret the sensation, not just its intensity",
+        "text": "Dyspnea is a subjective experience of breathing discomfort and can take several forms. Air hunger reflects a mismatch between respiratory drive and achieved ventilation. A sense of increased work or effort occurs when breathing requires more motor command because of mechanical load or muscle weakness. Chest tightness is particularly associated with bronchoconstriction. Sensory information from airways, lungs, respiratory muscles, and chemoreceptors interacts with central motor output and emotional context. The patient's description can suggest a mechanism even when oxygen saturation is normal.\r\n\r\nConsider two separate signals. The brain sends a command to breathe and also receives information about how successful that command was. A person may experience an unsatisfied inspiration when drive rises but a stiff chest, restricted lung, or respiratory apparatus prevents a matching increase in ventilation. Alternatively, respiratory effort can feel excessive because the muscles are weak or loaded. Oxygen saturation tells how much hemoglobin is oxygenated. It does not directly measure this mismatch, the work involved, or the distress the patient feels.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient with airflow obstruction feels they cannot take a satisfying breath even though pulse oximetry is normal. The mismatch between the commanded breath and what obstructed lungs can deliver can explain the sensation without desaturation."
+      },
+      {
+        "title": "Build the differential from compartments",
+        "text": "Possible sources include upper airway obstruction, lower airway disease, restrictive chest wall or lung disease, pulmonary vascular disease, cardiac dysfunction, and causes outside the heart and lungs. Abrupt onset favors processes such as pulmonary embolism, pneumothorax, or acute bronchospasm. Positional symptoms, wheeze, chest pain, cough, and swelling help prioritize alternatives. Examine for stridor, airflow limitation, crackles, asymmetry, elevated venous pressure, and signs of poor perfusion. Several mechanisms can coexist, as in patients with both chronic lung and cardiac disease.\r\n\r\nStart by comparing the symptom to the patient's usual baseline. Sudden new breathlessness at rest has different implications from gradual loss of walking distance over months. Inspiratory noise points toward a central or upper airway problem, while orthopnea, meaning breathlessness when lying flat, can suggest congestion. Ask what happens during sleep, exertion, and exposure to triggers, then compare with findings such as wheeze, crackles, or elevated neck veins. A normal finding between episodes may reduce one possibility without excluding intermittent disease.",
+        "page": 2,
+        "endPage": 4,
+        "example": "A patient develops breathlessness abruptly with pleuritic pain and little on auscultation. The speed of onset and pain make a vascular or pleural problem more salient than a slowly progressive restrictive process."
+      },
+      {
+        "title": "Select a test for the suspected mechanism",
+        "text": "Recent-onset symptoms with signs of acute illness call for assessment of oxygenation, vital signs, and directed imaging or cardiac testing. For chronic unexplained dyspnea, use chest imaging, an electrocardiogram (ECG), spirometry, blood count, and relevant tests guided by history and examination. Echocardiography and natriuretic peptides can support a cardiac explanation when appropriate. Pulmonary function tests clarify obstructive, restrictive, or gas transfer abnormalities. Cardiopulmonary exercise testing can show whether ventilation, gas exchange, circulation, or conditioning limits activity when resting tests leave uncertainty.\r\n\r\nAvoid ordering tests without deciding what a result would mean. Spirometry evaluates airflow, imaging can reveal parenchymal abnormality or congestion, and cardiac testing assesses rhythm and function. Brain natriuretic peptide (BNP) can support cardiac involvement when clinical context fits but is one component of the interpretation. Exercise testing is useful when symptoms appear at a workload that resting measurements never reproduce. A blood count contributes because anemia can make a given workload demanding even if lungs and heart are structurally intact.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A breathless patient with elevated neck veins, dependent edema, and difficulty lying flat needs assessment of cardiac filling and congestion. Spirometry can answer an additional question if there is also evidence of airway disease, but it does not explain those venous signs."
+      },
+      {
+        "title": "Treat the source and measure the symptom",
+        "text": "Ask about the activities that reliably provoke symptoms and record the resulting limitation, using the modified Medical Research Council (mMRC) breathlessness scale when useful. Treat the identified disorder and assess contributors such as anemia, deconditioning, or obesity rather than assuming that one diagnosis explains the entire burden. Treat hypoxemia when indicated and consider rehabilitation for persistent functional limitation. The change in breathlessness should be assessed directly because normalizing a physiologic variable does not guarantee relief of the perceived symptom.\r\n\r\nUse a reproducible activity in follow-up, such as a familiar walking route or a flight of stairs, so the patient's report can be compared at similar demand. A person who is avoiding exertion may report little day-to-day dyspnea despite worsening physical capacity. Conversely, improved conditioning can reduce distress at a fixed workload because it reduces the required relative effort. Symptom improvement, oxygenation, and activity tolerance describe different outcomes and can move in different directions.",
+        "page": 2,
+        "endPage": 5
+      }
+    ],
+    "case": {
+      "prompt": "A patient with exertional breathlessness has nondiagnostic resting cardiac and pulmonary tests. Which study can distinguish ventilatory limitation from a circulatory limitation during the activity that provokes symptoms?",
+      "choices": [
+        "Cardiopulmonary exercise testing",
+        "Repeat pulse oximetry at rest",
+        "Chest radiography during a deep inspiration"
+      ],
+      "answer": 0,
+      "explanation": "Cardiopulmonary exercise testing records integrated ventilatory, gas exchange, and cardiovascular responses during graded effort. Testing under load may reveal the limitation that is absent from resting measurements.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Connect the quality of breathlessness to physiology",
+      "columns": [
+        "Patient description",
+        "Mechanism to consider",
+        "Interpretive limit"
+      ],
+      "rows": [
+        [
+          "Cannot get enough air",
+          "Drive exceeds achieved ventilation",
+          "Can occur despite normal oxygen saturation"
+        ],
+        [
+          "Breathing takes unusually hard work",
+          "Mechanical loading or reduced respiratory muscle capacity",
+          "Look for obstruction, restriction, or weakness"
+        ],
+        [
+          "Chest feels tight",
+          "Bronchoconstriction can contribute",
+          "Check timing and airflow rather than using the descriptor alone"
+        ],
+        [
+          "Only breathless on exertion with normal resting studies",
+          "Limitation emerges as oxygen demand rises",
+          "Integrated exercise testing can help localize it"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can a patient have dyspnea with a normal oxygen saturation?",
+        "answer": "Saturation measures oxygenated hemoglobin. It does not measure ventilatory drive, effort, mechanical load, or the mismatch between attempted and achieved breathing."
+      },
+      {
+        "prompt": "How can exercise testing help after unrevealing resting studies?",
+        "answer": "It reproduces the circumstance in which symptoms occur and compares the responses of ventilation, gas exchange, and circulation as demand rises."
+      }
+    ]
+  },
+  "40": {
+    "summary": "Use duration and cough quality to narrow the differential, then distinguish ineffective airway clearance, treatable triggers, and hypersensitivity that persists after identifiable disease is addressed.",
+    "focus": [
+      "cough reflex",
+      "chronic cough",
+      "ACE inhibitors",
+      "eosinophilic bronchitis",
+      "cough hypersensitivity"
+    ],
+    "topics": [
+      {
+        "title": "Understand the protective reflex and its failure",
+        "text": "Chemical and mechanical stimuli activate airway sensory nerve endings. A-delta fibers, which have a thin myelin sheath and commonly respond to mechanical stimuli, and C fibers, which have no myelin sheath and often respond to chemical irritants, carry information toward the brainstem through branches of the vagus nerve. Transient glottic closure and contraction of expiratory muscles generate high pressure, followed by rapid expiratory flow when the glottis opens. Weak expiratory muscles, pain, impaired glottic closure, or impaired consciousness can make coughing ineffective and allow secretion retention. The problem in these patients is inadequate clearance, so management may use assisted techniques directed at improving cough rather than suppressing it.\r\n\r\nAn effective cough requires both enough inhaled volume and the ability to compress gas behind the briefly closed glottis. When the glottis opens, high flow generates shear force that dislodges secretions. Someone with painful abdominal surgery or weak expiratory muscles can feel the urge to cough but fail to build the pressure needed to clear the airway. A harsh or frequent cough should therefore be distinguished from its effectiveness. In one situation symptom reduction is desirable. In the other setting, suppressing a needed reflex can worsen secretion retention.",
+        "page": 1,
+        "example": "A patient with neuromuscular weakness has repeated soft coughs and audible secretions. The sensory trigger is working, but the expiratory muscles do not generate enough airflow to move the secretions."
+      },
+      {
+        "title": "Let duration and warning signs direct evaluation",
+        "text": "An acute cough often accompanies infection, while a subacute cough can persist after the infection resolves. Chronic cough requires consideration of smoking and environmental exposures, medications, and diseases of the lung or upper airway. Sputum, hemoptysis, fever, weight loss, dyspnea, and an abnormal examination can point to a specific disease process. Chest radiography is an important initial test in chronic cough. Further imaging, sputum analysis, spirometry, or bronchoscopy can be appropriate when the history or initial findings suggest a particular diagnosis.\r\n\r\nThe chapter distinguishes acute cough lasting less than three weeks, subacute cough lasting three to eight weeks, and chronic cough persisting beyond eight weeks. Timing is one way to narrow mechanism. It does not erase warning signs. A slowly resolving cough after a viral illness can reflect heightened reflex sensitivity, while persistent daily sputum suggests secretion production or abnormal clearance. Ask whether cough is triggered by lying down, odors, exercise, or meals and how these episodes relate to medications, infection, and preexisting respiratory symptoms.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient has weeks of productive cough with new blood in the sputum and weight loss. Those features warrant a directed investigation for a pulmonary source despite a preceding cold."
+      },
+      {
+        "title": "Work through chronic cough with a normal radiograph",
+        "text": "Review angiotensin-converting enzyme (ACE) inhibitor use even when the timeline does not appear obvious. Upper airway disease, reflux, cough-variant asthma, and eosinophilic bronchitis can all present with an otherwise normal chest radiograph. Cough-variant asthma is supported by variable airflow limitation or bronchial hyperresponsiveness. Eosinophilic bronchitis has airway eosinophilia without those physiologic findings. When evaluation and directed treatment have addressed contributory disease but cough persists, cough hypersensitivity and symptom-directed approaches such as cough suppression therapy become relevant considerations.\r\n\r\nWith eosinophilic inflammation there are two related questions: whether the airway contains excess eosinophils and whether it constricts abnormally to a stimulus. The first finding can occur in asthma and nonasthmatic eosinophilic bronchitis. The second favors asthma. A normal chest image answers neither question. After treating identified contributors, a cough triggered by conversation, cold air, or odors may reflect a sensitized reflex. The diagnosis depends on the overall assessment and response to management rather than one isolated trigger.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient with a persistent dry cough started a blood pressure medicine months earlier. An angiotensin-converting enzyme inhibitor can contribute even when cough begins later than expected, so the absence of an immediate onset does not rule it out."
+      }
+    ],
+    "case": {
+      "prompt": "A chronic cough persists despite a normal chest radiograph and normal spirometry. Sputum is eosinophilic, but bronchial challenge shows no hyperresponsiveness. Which diagnosis best fits?",
+      "choices": [
+        "Cough-variant asthma",
+        "Nonasthmatic eosinophilic bronchitis",
+        "Chronic cough from impaired expiratory muscle strength"
+      ],
+      "answer": 1,
+      "explanation": "Nonasthmatic eosinophilic bronchitis produces eosinophilic airway inflammation without the variable obstruction or bronchial hyperresponsiveness expected in asthma. A normal radiograph alone does not distinguish these conditions.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Compare common chronic cough explanations",
+      "columns": [
+        "Possible contributor",
+        "Clue or test",
+        "Mechanism"
+      ],
+      "rows": [
+        [
+          "ACE inhibitor exposure",
+          "Review medication even without an immediate temporal link",
+          "Medication-associated sensitization of the cough reflex"
+        ],
+        [
+          "Cough-variant asthma",
+          "Variable airflow obstruction or bronchial hyperresponsiveness",
+          "Airway constriction contributes to cough"
+        ],
+        [
+          "Nonasthmatic eosinophilic bronchitis",
+          "Eosinophilic airway inflammation without hyperresponsiveness",
+          "Airway inflammation without typical asthma physiology"
+        ],
+        [
+          "Ineffective airway clearance",
+          "Weak flow and retained secretions",
+          "Failure of the motor phase of coughing"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can normal spirometry fail to settle whether eosinophilic inflammation explains a cough?",
+        "answer": "Spirometry measures airflow, not the inflammatory cell population. Eosinophilic bronchitis may cause cough with normal airflow and without bronchial hyperresponsiveness."
+      },
+      {
+        "prompt": "How does glottic closure make coughing more effective?",
+        "answer": "Expiratory muscles increase intrathoracic pressure while the glottis is briefly closed. Its rapid opening releases high-velocity flow that can dislodge mucus."
+      }
+    ]
+  },
+  "41": {
+    "summary": "Confirm a pulmonary source of bleeding, distinguish common causes by the clinical context, and prioritize airway protection when hemoptysis threatens gas exchange.",
+    "focus": [
+      "hemoptysis",
+      "bronchial circulation",
+      "pseudohemoptysis",
+      "bronchoscopy",
+      "bronchial artery embolization"
+    ],
+    "topics": [
+      {
+        "title": "Verify the source and identify relevant vessels",
+        "text": "Hemoptysis is expectoration of blood from the lower respiratory tract. Nasal, oropharyngeal, and gastrointestinal bleeding can mimic it, so clarify whether the event began with coughing, vomiting, or visible upper airway bleeding. The pulmonary and bronchial circulations differ in pressure. Much major bleeding originates in the systemic-pressure bronchial circulation, especially when inflammation or structural disease has enlarged its vessels. Pulmonary arterial and other vascular sources remain important when the clinical setting or imaging suggests them.\r\n\r\nBlood from the upper airway can drip backward and then be coughed out. The sequence of symptoms and examination of the mouth and nose are therefore useful even when the patient reports coughing blood. A diseased bronchial arterial bed can enlarge and become an important source because it is supplied at systemic pressure. Pulmonary arterial bleeding is an alternative in selected conditions, so the eventual source still depends on the lesion and vascular anatomy rather than the appearance of blood alone.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient with chronic bronchiectasis produces blood mixed with sputum after coughing. Damaged airways and enlarged bronchial vessels provide a plausible pulmonary source, although imaging still helps determine the location and cause."
+      },
+      {
+        "title": "Build a differential from the associated findings",
+        "text": "Infection and airway inflammation are common causes, including bronchitis, pneumonia, bronchiectasis, tuberculosis, and fungal disease in the appropriate setting. Consider malignancy, vascular causes such as pulmonary embolism or malformations, procedure-related injury, and diffuse alveolar hemorrhage. Recurrent purulent sputum can point to bronchiectasis. Hematuria or renal dysfunction alongside pulmonary infiltrates raises concern for a pulmonary–renal syndrome. Anticoagulation can amplify bleeding, but the clinician should still seek an anatomic or inflammatory source rather than assigning the entire presentation to medication.\r\n\r\nConsider the time course and the company the bleeding keeps. Fever and new infiltrates can accompany acute pulmonary infection, but recurrent bleeding with focal disease or cancer risk warrants a broader search. A renal abnormality can make a pulmonary opacity more concerning for capillary inflammation, especially when accompanied by anemia or hypoxemia. The same symptom can also follow a recent intervention or vascular event. Review the clinical background before attributing bleeding to the most obvious common cause.",
+        "page": 1,
+        "endPage": 2,
+        "example": "New pulmonary infiltrates, hemoptysis, and blood in the urine point toward linked injury in lung and kidney. The urine finding is a mechanism clue, not a consequence that would be explained by isolated bronchitis."
+      },
+      {
+        "title": "Prioritize physiologic severity and localization",
+        "text": "Breathing impairment, inability to clear blood, and hemodynamic instability indicate dangerous bleeding even when the reported volume is uncertain. Initial evaluation includes vital signs, oxygenation, chest radiography, and laboratory testing guided by suspected causes. Computed tomography (CT) can locate disease and help map vessels, while bronchoscopy can localize airway bleeding and support treatment. In life-threatening hemoptysis, protect the airway and the nonbleeding lung while locating and controlling the source. Bronchial artery embolization is an important intervention when an appropriate vascular source is identified.\r\n\r\nReported volume is difficult to measure because some blood is swallowed or retained. A patient with limited lung reserve may be endangered by an amount that someone else could clear. Stabilization and localization should proceed without forcing a fixed sequence that ignores whether the patient can safely undergo imaging. Bronchoscopy is useful when the airway needs examination or control. CT can identify region and vascular anatomy when feasible. Definitive treatment depends on the source and whether a bronchial or other vessel is responsible.",
+        "page": 2,
+        "endPage": 3,
+        "example": "Two patients report similar volumes. One is alert and clears blood effectively, while the other becomes hypoxemic with continuing airway flooding. The second presentation is more immediately dangerous regardless of the imprecision of either volume estimate."
+      }
+    ],
+    "case": {
+      "prompt": "A patient develops continuing hemoptysis and can no longer clear blood from the airway. Why does airway protection take priority over measuring the amount lost?",
+      "choices": [
+        "It replaces the need to localize the bleeding",
+        "It always controls the vascular source",
+        "Airway flooding can cause fatal loss of ventilation before exsanguination"
+      ],
+      "answer": 2,
+      "explanation": "The airway can become obstructed or the nonbleeding lung can flood. The severity of hemoptysis reflects its physiologic effect and the patient's ability to maintain ventilation, as well as the quantity of blood.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Differentiate hemoptysis patterns",
+      "columns": [
+        "Pattern",
+        "Reason to suspect it",
+        "Main clinical question"
+      ],
+      "rows": [
+        [
+          "Blood enters mouth after a nasal bleed",
+          "Blood can descend from the upper airway",
+          "Is there an extrapulmonary source?"
+        ],
+        [
+          "Recurrent purulent sputum followed by bleeding",
+          "Chronic airway structural disease",
+          "Is bronchiectasis or infection present?"
+        ],
+        [
+          "Diffuse infiltrates plus hematuria",
+          "Possible shared capillary or immune-mediated injury",
+          "Is this a pulmonary–renal syndrome?"
+        ],
+        [
+          "Ongoing bleeding obstructs ventilation",
+          "Airway flooding can precede blood loss shock",
+          "Can the airway and nonbleeding lung be protected?"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does the bronchial circulation account for much life-threatening pulmonary bleeding?",
+        "answer": "It is supplied at systemic arterial pressure and can enlarge in chronic airway inflammation or structural disease. A lesion in those vessels can bleed substantially into the airway."
+      },
+      {
+        "prompt": "How can hemoptysis become lethal before a patient loses enough blood to develop shock?",
+        "answer": "Blood can obstruct airways or flood the better-ventilated lung, causing loss of gas exchange. Failure to clear ongoing bleeding can be the dominant early threat."
+      }
+    ]
+  },
+  "42": {
+    "summary": "Trace oxygen delivery and utilization separately from arterial oxygen tension, then interpret cyanosis and clubbing using oxygen saturation, hemoglobin concentration, and the distribution of discoloration.",
+    "focus": [
+      "tissue hypoxia",
+      "hypoxemia",
+      "cyanosis",
+      "oxygen content",
+      "methemoglobinemia",
+      "clubbing"
+    ],
+    "topics": [
+      {
+        "title": "Separate tissue hypoxia from low arterial oxygen tension",
+        "text": "Tissue hypoxia occurs when oxygen supply or use is insufficient for cellular needs. Low inspired oxygen, hypoventilation, diffusion impairment, ventilation–perfusion mismatch, and shunting can reduce arterial oxygenation. Arterial oxygen content also depends on functional hemoglobin. Anemia or carbon monoxide exposure can impair delivery despite a preserved arterial oxygen tension. Low cardiac output or localized ischemia can reduce tissue delivery despite adequate content. In histotoxic hypoxia the capacity to use delivered oxygen is impaired.\n\nKeep pressure, content, flow, and use separate. Arterial oxygen tension describes oxygen dissolved in plasma and the gradient for diffusion. Most transported oxygen is bound to hemoglobin, so an adequate tension does not guarantee adequate total content. Even arterial blood with normal oxygen content delivers little oxygen if local blood flow stops. Finally, cells have to extract and use the oxygen that arrives. A normal measurement at one link cannot rule out failure at a later one.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A profoundly anemic patient can have a normal arterial oxygen tension and pulse saturation. The available hemoglobin is well saturated, but there is less of it per unit of blood, so total oxygen content is reduced."
+      },
+      {
+        "title": "Compare immediate responses with adaptation",
+        "text": "Hypoxia triggers compensatory responses such as increased ventilation and changes in regional perfusion. As oxygen availability falls, cells rely more on anaerobic metabolism, and severe or sustained deprivation threatens organ function. Hypoxia-inducible signaling changes the expression of genes involved in oxygen transport and tissue adaptation. Erythropoietin and increased red cell mass can improve oxygen carrying capacity during chronic exposure, while changes in pulmonary vascular tone may have detrimental effects when sustained. Which response dominates depends on the timing and site of the deficit.\n\nEarly responses aim to maintain oxygen delivery across minutes to hours. Over longer periods, hypoxia-inducible transcription changes oxygen transport and metabolism, including stimulating erythropoietin and red cell production. Pulmonary vasoconstriction can redirect blood away from poorly ventilated regions locally, yet widespread or persistent vasoconstriction increases the load on the right ventricle. The same response may therefore be useful in one setting and harmful in another, depending on where the low oxygen signal occurs and how long it persists.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A small poorly ventilated part of the lung can receive less blood after local hypoxic vasoconstriction. At high altitude the stimulus affects much more of the lung, so a similar response can elevate pulmonary arterial pressure overall."
+      },
+      {
+        "title": "Distinguish central from peripheral cyanosis",
+        "text": "Central cyanosis can affect the tongue and mucosa and reflects reduced arterial saturation or an abnormal hemoglobin derivative. Peripheral cyanosis is most evident in cool extremities, where slow flow increases oxygen extraction despite adequate systemic arterial saturation. It can improve with local warming. The absolute amount of deoxygenated hemoglobin matters, so severe anemia may obscure cyanosis despite marked hypoxemia. Compare pulse oximetry, arterial blood gas results, and, when abnormal hemoglobin is suspected, direct hemoglobin-species measurement.\n\nA blue tongue supports central involvement, whereas the tips of fingers and toes are vulnerable to slow flow and high extraction. In anemia the amount of deoxygenated hemoglobin may be too small to produce obvious blue color even when the fraction that is deoxygenated is substantial. In a disorder such as methemoglobinemia, an altered hemoglobin species can impair oxygen transport and produce discoloration despite a mismatch with the oxygen tension. Co-oximetry helps by separating abnormal hemoglobin species directly.",
+        "page": 3,
+        "endPage": 4,
+        "example": "A patient appears blue at the tongue despite an arterial oxygen tension that does not explain the appearance. Comparing measured hemoglobin species with the arterial gas values can reveal a dyshemoglobinemia."
+      },
+      {
+        "title": "Interpret clubbing as a separate finding",
+        "text": "Clubbing involves distal soft tissue enlargement and an altered nail-bed angle. It may accompany pulmonary malignancy, suppurative lung disease, interstitial lung disease, cyanotic congenital heart disease, and some gastrointestinal conditions. Its absence does not exclude acute central cyanosis, and its presence does not prove hypoxemia. Clubbing with painful periostosis suggests hypertrophic osteoarthropathy. Use the pattern, duration, family history, and associated symptoms to decide which disease processes merit investigation.\n\nClubbing reflects structural remodeling at the fingertip rather than transient deoxygenation. Examine the angle where the nail emerges from its fold and whether distal pulp enlargement is present. When it accompanies joint pain or periosteal changes, consider hypertrophic osteoarthropathy. Compare known familial appearance, distribution across limbs, and how recently the changes developed. These details may be more informative than a single oxygen saturation because clubbing can accompany disorders without current hypoxemia.",
+        "page": 4
+      }
+    ],
+    "case": {
+      "prompt": "The fingertips are blue and cold, but the tongue is pink and arterial oxygen saturation is normal. The fingers become pink with warming. What explains the color?",
+      "choices": [
+        "Reduced arterial saturation from a right-to-left shunt",
+        "Low peripheral flow with increased local oxygen extraction",
+        "Dyshemoglobinemia producing central cyanosis"
+      ],
+      "answer": 1,
+      "explanation": "Peripheral vasoconstriction slows blood flow and increases local extraction, raising deoxygenated hemoglobin in the distal tissues. Warming and the absence of tongue discoloration support peripheral rather than central cyanosis.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Locate failure along the oxygen pathway",
+      "columns": [
+        "Form of impaired oxygenation",
+        "What goes wrong",
+        "Example clue"
+      ],
+      "rows": [
+        [
+          "Arterial hypoxemia",
+          "Oxygen transfer into arterial blood is inadequate",
+          "Low arterial oxygen tension"
+        ],
+        [
+          "Anemic hypoxia",
+          "Oxygen carrying capacity falls",
+          "Low hemoglobin with preserved oxygen tension"
+        ],
+        [
+          "Circulatory hypoxia",
+          "Oxygen-bearing blood flow is too low",
+          "A cold, poorly perfused extremity"
+        ],
+        [
+          "Histotoxic hypoxia",
+          "Cells cannot adequately use delivered oxygen",
+          "Tissue dysfunction despite oxygen reaching the circulation"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "How can severe anemia impair tissue oxygen supply even with normal arterial oxygen tension?",
+        "answer": "Arterial tension mainly describes dissolved oxygen. Most blood oxygen is carried by hemoglobin, so lowering hemoglobin lowers the amount carried even if the remaining hemoglobin is saturated."
+      },
+      {
+        "prompt": "Why can warming reverse peripheral cyanosis?",
+        "answer": "Warming can improve peripheral blood flow. Faster flow lowers the fraction extracted locally and reduces accumulation of deoxygenated hemoglobin in the distal circulation."
+      }
+    ]
+  },
+  "43": {
+    "summary": "Connect edema to capillary filtration, lymphatic return, and renal sodium handling, then use the distribution and signs of effective circulatory filling to narrow the cause.",
+    "focus": [
+      "Starling forces",
+      "effective arterial volume",
+      "anasarca",
+      "lymphedema",
+      "nephrotic syndrome",
+      "sodium retention"
+    ],
+    "topics": [
+      {
+        "title": "Explain edema as an imbalance of fluid exchange",
+        "text": "Edema is excess interstitial fluid. It develops when filtration increases or lymphatic removal cannot keep up. Raised capillary hydrostatic pressure favors outward movement of fluid. Reduced plasma oncotic pressure, increased capillary permeability, or impaired lymphatic drainage can produce edema through other mechanisms. More than one force often contributes. For example, increased venous pressure raises capillary pressure in heart failure while renal sodium retention expands extracellular volume and perpetuates the increase in filtration.\n\nThink of lymphatic return as part of the normal circuit rather than a reserve used only in disease. Fluid that leaves small vessels must ultimately return, and the lymph system can compensate for an increase in filtration up to a point. Venous obstruction increases pressure behind the obstruction and tends to cause regional swelling. Low plasma protein changes the balance more widely. A leaky capillary barrier lets protein and fluid enter tissues and can change the local oncotic gradient as well. The resulting pattern provides clues to which force dominates.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient develops swelling only distal to a venous obstruction. Raised local venous pressure increases capillary filtration in that region, without requiring systemic sodium excess or low serum albumin."
+      },
+      {
+        "title": "Separate total volume from effective arterial filling",
+        "text": "Patients can retain sodium and water while the arterial circulation is functionally underfilled. Low cardiac output can reduce effective arterial filling in heart failure, and splanchnic vasodilation can do so in cirrhosis. Activation of sympathetic pathways, the renin–angiotensin–aldosterone system, and vasopressin then promotes retention. Natriuretic peptides oppose these effects, but their compensatory action may be insufficient or blunted. Primary renal sodium retention can also expand volume, so the presence of edema alone does not identify the initial defect.\n\nThe kidney responds to perfusion and hormonal signals, not to the visible amount of fluid in the ankles. When the arterial circulation is underfilled, activation of the renin–angiotensin–aldosterone system favors sodium retention, and vasopressin contributes to water retention. Capillary forces can direct much of the added fluid into tissues or body cavities. In contrast, in some renal disorders primary sodium retention contributes to volume expansion from the outset. The same physical finding can thus arise from a secondary compensatory response or a primary renal abnormality.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient with right-sided heart failure has edema and elevated venous pressures. Venous congestion promotes filtration even though inadequate effective arterial filling also signals the kidney to retain sodium."
+      },
+      {
+        "title": "Identify systemic and regional patterns",
+        "text": "Generalized edema suggests systemic conditions such as heart failure, kidney disease, heavy urinary protein loss, cirrhosis, or severe hypoalbuminemia. Elevated jugular venous pressure, orthopnea, and congestion favor a cardiac cause. Proteinuria and hypoalbuminemia support a nephrotic mechanism. Regional edema suggests local venous obstruction, inflammation, or lymphatic failure, although chronic venous edema can be bilateral. Assess symmetry, pitting, tissue and skin changes, rapidity of onset, and the effect of dependency. New unilateral swelling calls for evaluation of venous obstruction.\n\nDetermine whether swelling depends on posture and which surfaces are dependent. Ambulatory patients often show ankle edema, whereas a bedbound person can accumulate fluid over the sacrum. Pressing the skin helps distinguish freely displaced interstitial fluid from firmer chronic changes, but early lymphedema can pit, so this finding alone does not exclude impaired lymphatic drainage. With unequal legs, compare onset, tenderness, skin appearance, and risk for venous obstruction instead of assuming that a general mechanism affects both limbs equally.",
+        "page": 3,
+        "endPage": 4,
+        "example": "A bedbound patient has little ankle swelling but develops a pitting area over the sacrum. The distribution still fits dependent edema because gravity acts on the lowest tissues in the posture they occupy."
+      },
+      {
+        "title": "Use bedside findings to choose tests",
+        "text": "Compare weight change and edema distribution with the cardiac, renal, and hepatic history. Examine jugular venous pressure, lungs, abdomen, and the legs. Urinalysis, kidney function, serum albumin, and hepatic tests are useful when the pattern suggests a systemic process. Cardiac testing or venous imaging should answer a specific question raised by the presentation. Distinguishing generalized sodium retention from a localized drainage problem matters because increasing diuresis does not correct a primary mechanical obstruction.\n\nChoose tests that distinguish what you are actually comparing. A low serum albumin only supports a mechanism once its source is investigated, such as urinary loss or impaired production. Venous congestion on examination shifts attention to cardiac status, while unilateral edema without other evidence of volume expansion makes directed assessment of the affected limb more relevant. Track weight and distribution over time to distinguish worsening systemic fluid retention from a local change in drainage or inflammation.",
+        "page": 3,
+        "endPage": 4
+      }
+    ],
+    "case": {
+      "prompt": "A patient with advanced cirrhosis has ascites and dependent edema despite renal sodium retention. Which mechanism explains the persistence of sodium retention?",
+      "choices": [
+        "Effective arterial expansion sensed by the kidney",
+        "Primary obstruction of lymphatics in both legs",
+        "Splanchnic vasodilation causing effective arterial underfilling"
+      ],
+      "answer": 2,
+      "explanation": "Total extracellular fluid can be expanded while the effective arterial circulation remains underfilled. In cirrhosis, splanchnic vasodilation promotes compensatory renal sodium and water retention.",
+      "page": 1
+    },
+    "comparison": {
+      "title": "Separate systemic retention from regional edema",
+      "columns": [
+        "Pattern",
+        "Mechanism to consider",
+        "Discriminating clue"
+      ],
+      "rows": [
+        [
+          "Dependent edema with elevated neck veins",
+          "Raised systemic venous pressure and sodium retention",
+          "Cardiac congestion findings"
+        ],
+        [
+          "Edema with heavy proteinuria",
+          "Reduced plasma oncotic pressure and renal sodium handling",
+          "Urinary protein and low serum albumin"
+        ],
+        [
+          "Ascites and dependent edema in cirrhosis",
+          "Splanchnic vasodilation with effective arterial underfilling",
+          "Hepatic and portal hypertension findings"
+        ],
+        [
+          "New unilateral swelling",
+          "Regional venous obstruction or inflammation",
+          "Asymmetry, time course, and directed limb evaluation"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can an edematous patient still retain sodium in response to perceived underfilling?",
+        "answer": "The physical examination reflects excess fluid in tissues, while the kidney responds to effective arterial perfusion. Low output or vasodilation can make arterial filling inadequate despite total volume expansion."
+      },
+      {
+        "prompt": "How does a loss of plasma albumin promote edema?",
+        "answer": "Albumin contributes to the osmotic force that helps retain fluid within capillaries. A fall in plasma oncotic pressure favors redistribution of fluid to the interstitium, where edema develops if removal cannot keep up."
+      }
+    ]
+  },
+  "44": {
+    "summary": "Read a heart murmur by timing, contour, location, radiation, and response to hemodynamic maneuvers, then decide when the clinical context requires echocardiographic confirmation.",
+    "focus": [
+      "heart murmur",
+      "aortic stenosis",
+      "mitral regurgitation",
+      "diastolic murmur",
+      "dynamic auscultation",
+      "echocardiography"
+    ],
+    "topics": [
+      {
+        "title": "Establish timing and contour first",
+        "text": "Link the sound to the first and second heart sounds (S1 and S2) and the carotid upstroke. Describe whether it is early, middle, or late systolic, holosystolic, diastolic, or continuous. Record pitch, intensity, shape, location, radiation, and accompanying sounds or thrills. A crescendo–decrescendo murmur suggests ejection, whereas a holosystolic murmur implies a pressure gradient throughout systole. Loudness alone is not a reliable measure of severity because the amount of flow across a lesion and ventricular function affect the sound.\n\nIf timing is unclear with a rapid rate, feel the carotid pulse while listening. Ejection follows the first sound and coincides with the carotid upstroke, which helps locate systole. Contour relates to how the pressure gradient or flow changes. An ejection murmur builds as flow rises and fades as flow falls. A sustained gradient between two chambers can generate sound throughout systole. The noise heard at the chest wall also depends on where it is transmitted, so interpret location and radiation along with timing.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A sound heard over both the upper right sternal border and neck peaks after S1, near the carotid pulse. The timing and radiation favor a systolic ejection mechanism rather than a diastolic sound."
+      },
+      {
+        "title": "Compare common systolic mechanisms",
+        "text": "Aortic stenosis typically produces an ejection murmur radiating toward the carotids. A delayed carotid upstroke and later peaking murmur can support significant obstruction. Mitral regurgitation often produces a holosystolic apical murmur that radiates toward the axilla, although mechanism and acuity alter the pattern. Tricuspid regurgitation can intensify with inspiration, and a ventricular septal defect may produce a harsh murmur near the lower left sternal edge. A midsystolic click and late systolic murmur point toward mitral valve prolapse.\n\nWhen two murmurs are both systolic, use the rest of the examination to choose between them. In aortic stenosis, a fixed obstruction limits the rise of flow into the aorta and may blunt the carotid upstroke. Mitral regurgitation leaks into the left atrium and can radiate away from the aortic outflow axis. Acute severe regurgitation can have a shorter or softer murmur because the receiving atrium has not adapted and pressures equalize rapidly. A noisy ventricular septal defect also illustrates why loudness cannot directly measure lesion size or severity.",
+        "page": 2,
+        "endPage": 5,
+        "example": "A patient with recent pulmonary edema develops a new apical systolic murmur that is not especially loud. A soft murmur does not exclude severe acute mitral regurgitation when the clinical setting suggests it."
+      },
+      {
+        "title": "Interpret diastolic and continuous sounds",
+        "text": "An early decrescendo diastolic sound suggests semilunar regurgitation, with aortic regurgitation often best heard along the left sternal border in forward posture at end expiration. Mitral stenosis can produce an opening snap followed by a low-pitched apical diastolic rumble. A true continuous murmur crosses S2 because flow persists from systole into diastole, as in a patent ductus arteriosus. Distinguish this from separate systolic and diastolic murmurs and from benign continuous sounds such as a cervical venous hum.\n\nIn semilunar regurgitation the pressure driving flow backward is greatest soon after valve closure, which explains a typical early decrescendo sound. In mitral stenosis, the opening snap is followed by turbulent flow as the ventricle fills through a narrowed valve. A continuous murmur, in contrast, implies a gradient that persists across the timing of the second heart sound. This distinction prevents an early diastolic and separate ejection murmur in one patient from being mistaken for flow through a single continuous connection.",
+        "page": 5,
+        "endPage": 7,
+        "example": "A systolic ejection sound stops before S2 and a separate high-pitched decrescendo sound starts afterward. The distinct sounds suggest two periods of abnormal flow rather than a true continuous murmur."
+      },
+      {
+        "title": "Use maneuvers that change preload or afterload",
+        "text": "Quiet inspiration augments many right-sided murmurs by increasing venous return to the right heart. Sustained handgrip raises systemic vascular resistance and tends to intensify mitral regurgitation and ventricular septal defect murmurs. During strain with Valsalva, reduced ventricular filling can increase the murmur of hypertrophic obstructive cardiomyopathy, while many flow murmurs soften. Reduced filling also brings the click of mitral valve prolapse earlier in systole. Interpret a maneuver alongside baseline pitch, location, radiation, and pulse findings.\n\nThink about the chamber rather than memorizing which way a sound changes. In dynamic obstruction, a smaller left ventricular cavity can bring structures closer and raise the gradient. That explains why reduced filling with standing or Valsalva strain can accentuate the sound. With handgrip, increased resistance to forward systemic ejection can favor flow into a lower-pressure receiving chamber through a regurgitant valve or septal defect. Left- and right-sided responses to respiration provide another independent test, particularly when sounds overlap along the sternal edge.",
+        "page": 7,
+        "endPage": 8,
+        "example": "A holosystolic murmur near the lower left sternal border grows louder with inspiration, supporting a right-sided source. If the murmur instead grew with handgrip near the apex, mitral regurgitation would become more plausible."
+      },
+      {
+        "title": "Place imaging in the clinical context",
+        "text": "Integrate the findings with dyspnea, angina, syncope, fever, evidence of heart failure, and prior heart disease. Echocardiography identifies structural causes, estimates severity, and measures consequences for chamber size and function. It is particularly useful when a murmur is diastolic, otherwise suspicious, or associated with relevant symptoms or abnormal examination findings. Some asymptomatic patients have an innocent flow murmur with no structural abnormality. Clinical assessment sets the probability and urgency, while imaging resolves uncertainty or guides follow-up.\n\nUse the echocardiogram to answer specific questions raised by the examination: which valve or connection is abnormal, how severe is impaired flow or leakage, and has it affected ventricular size or function? An innocent ejection murmur should fit a low-risk pattern across history and examination. A new murmur with symptoms or an irregular pulse, abnormal second sound, or other concerning signs deserves closer assessment even when the sound itself is faint. A maneuver can refine the hypothesis but cannot quantify an important structural lesion.",
+        "page": 8
+      }
+    ],
+    "case": {
+      "prompt": "An ejection murmur at the left sternal border gets louder during the strain phase of Valsalva and softer with squatting. Which mechanism fits?",
+      "choices": [
+        "Dynamic left ventricular outflow obstruction",
+        "Fixed narrowing of the aortic valve",
+        "Increased regurgitant flow through the mitral valve"
+      ],
+      "answer": 0,
+      "explanation": "Reduced ventricular filling during Valsalva can intensify dynamic outflow obstruction. Squatting increases filling and tends to lessen obstruction, producing the opposite response.",
+      "page": 7
+    },
+    "comparison": {
+      "title": "Compare sound timing and dynamic findings",
+      "columns": [
+        "Likely lesion",
+        "Typical acoustic pattern",
+        "Finding that adds confidence"
+      ],
+      "rows": [
+        [
+          "Aortic stenosis",
+          "Systolic ejection at the base radiating to carotids",
+          "Delayed carotid upstroke or later peak"
+        ],
+        [
+          "Mitral regurgitation",
+          "Apical holosystolic sound, often toward axilla",
+          "May increase with handgrip"
+        ],
+        [
+          "Dynamic outflow obstruction",
+          "Systolic ejection near left sternal border",
+          "Often increases with Valsalva strain"
+        ],
+        [
+          "Mitral stenosis",
+          "Apical mid-diastolic rumble",
+          "May follow an opening snap"
+        ],
+        [
+          "Patent ductus arteriosus",
+          "Continuous sound through S2",
+          "Persistent gradient across systole and diastole"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can Valsalva strain increase the murmur of dynamic outflow obstruction while reducing many other murmurs?",
+        "answer": "Strain reduces venous return and left ventricular filling. A smaller cavity can worsen dynamic obstruction, even though reduced forward flow softens many other murmurs."
+      },
+      {
+        "prompt": "Why is the loudest murmur not necessarily the most severe lesion?",
+        "answer": "Intensity also depends on flow, pressure differences, and transmission. Some severe lesions have low flow or rapidly equalizing pressures and generate surprisingly little sound."
+      }
+    ]
+  },
+  "45": {
+    "summary": "Interpret the timing, regularity, and associated symptoms of palpitations, assess risk for consequential arrhythmia, and choose a monitor suited to the frequency of episodes.",
+    "focus": [
+      "palpitations",
+      "premature beats",
+      "tachyarrhythmia",
+      "Holter monitoring",
+      "symptom–rhythm correlation"
+    ],
+    "topics": [
+      {
+        "title": "Translate the sensation into a rhythm hypothesis",
+        "text": "Ask about isolated skipped beats versus sustained fluttering and whether the rhythm feels regular. A premature atrial or ventricular beat may go unnoticed, while the stronger beat after its pause is perceived as a thump. A sustained regular rapid rhythm suggests a regular tachyarrhythmia and an irregular sustained rhythm can reflect atrial fibrillation. A hyperdynamic circulation, medication or substance use, thyrotoxicosis, and anxiety can also cause awareness of the heartbeat. Ask the patient to tap out the rhythm if helpful.\n\nAn irregularity felt as one strong impact can reflect a premature beat followed by a compensatory pause. More filling time and transiently stronger contraction make the post-pause beat easy to perceive. A sustained rhythm is a different question, and onset, offset, and regularity may help when the rhythm cannot be captured at the visit. Ask about posture, exertion, or stimulant exposure. These circumstances can reveal a hyperdynamic state or suggest structural disease. The patient's sensation generates a hypothesis but does not reliably name the electrical rhythm.",
+        "page": 1,
+        "example": "A patient feels a single hard beat at quiet rest and then an otherwise normal pulse. That account is compatible with a premature contraction followed by a larger beat, but rhythm documentation is needed to identify the beat precisely."
+      },
+      {
+        "title": "Assess risk and capture the rhythm during symptoms",
+        "text": "Syncope, lightheadedness, angina, and known coronary disease increase concern for a hemodynamically important arrhythmia. Examine for structural disease and obtain a baseline electrocardiogram (ECG). Correlating symptoms with the rhythm is central because many arrhythmias are asymptomatic and many palpitations occur without an arrhythmia. Match the monitoring window to the recurrence interval. A short Holter study can miss rare events, while longer external monitoring or an implantable monitor can capture selected infrequent episodes. Interpretation depends on what happened at the recorded symptom time.\n\nWhen there is coronary disease or when palpitations precede fainting or near-fainting, think about whether the rhythm compromised circulation. The monitoring strategy should then consider the clinical risk as well as how often the event occurs. A study that records no rhythm disturbance during a characteristic episode can shift attention toward other mechanisms. By contrast, a study that misses the episode only tells you what happened during the monitored period. It does not explain the complaint or exclude an intermittent arrhythmia.",
+        "page": 1,
+        "example": "Palpitations occur every two or three weeks, and a day of monitoring was normal without symptoms. An extended recording may be more informative because the normal day did not test for an arrhythmia at the time of the complaint."
+      }
+    ],
+    "case": {
+      "prompt": "A patient describes a pause followed by one unusually strong thump. What often accounts for the noticeable thump?",
+      "choices": [
+        "The premature beat itself has the greatest volume",
+        "The stronger beat immediately after the pause",
+        "A sustained irregular rhythm lasting minutes"
+      ],
+      "answer": 1,
+      "explanation": "The premature beat is often weak or unnoticed. Longer filling and post-extrasystolic potentiation increase the strength of the following contraction, which the patient perceives as a thump.",
+      "page": 1
+    },
+    "comparison": {
+      "title": "Match symptom patterns to rhythm questions",
+      "columns": [
+        "Description",
+        "Mechanism to consider",
+        "What would clarify it"
+      ],
+      "rows": [
+        [
+          "A single thump after a pause",
+          "Stronger post-extrasystolic contraction",
+          "Record ECG during an episode"
+        ],
+        [
+          "Abrupt sustained regular pounding",
+          "A regular tachyarrhythmia",
+          "Correlate rhythm and symptom timing"
+        ],
+        [
+          "Sustained irregular fluttering",
+          "Atrial fibrillation is one possibility",
+          "Record the irregular episode"
+        ],
+        [
+          "Palpitations with syncope or angina",
+          "Possible hemodynamically significant rhythm",
+          "Assess clinical risk and obtain rhythm evidence"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is the beat after a pause often felt more strongly than the premature beat itself?",
+        "answer": "The premature contraction may eject little blood. The following beat has more time for filling and can contract more forcefully because of post-extrasystolic potentiation."
+      },
+      {
+        "prompt": "How should symptom frequency influence ambulatory monitoring?",
+        "answer": "The recording period must have a reasonable chance of capturing a representative event. An unrevealing short recording without symptoms is far less informative when the episodes occur only every few weeks."
+      }
+    ]
+  },
+  "46": {
+    "summary": "Follow the oxygen pathway from atmosphere to mitochondria to explain impaired exercise capacity, including why a patient with preserved resting ejection fraction may still have substantial exertional limitation.",
+    "focus": [
+      "exercise intolerance",
+      "peak oxygen uptake",
+      "cardiopulmonary exercise testing",
+      "HFpEF",
+      "oxygen utilization"
+    ],
+    "topics": [
+      {
+        "title": "Trace the oxygen pathway under exercise load",
+        "text": "Exercise intolerance is reduced capacity for an activity level expected for an individual's characteristics. Peak oxygen uptake integrates inspired oxygen, alveolar ventilation, lung diffusion, blood oxygen transport, cardiac output, microvascular delivery, muscle diffusion, and mitochondrial use. A deficit at any link may limit exertion, and a patient can be comfortable at rest while the reserve at one link is inadequate. Symptoms such as breathlessness, weakness, fatigue, or myalgia help describe the limitation but do not establish which step has failed.\n\nStart with what changes when workload rises. The muscles need more oxygen, so the lungs must exchange more gas, the heart must deliver more blood, and muscle has to extract and use the delivered oxygen. Arterial saturation covers only part of that chain. A person can keep saturation normal but deliver too little oxygen because of anemia or low flow, or be unable to use the oxygen effectively in muscle. The distinction helps explain why normal resting measurements do not settle an exertional complaint.",
+        "page": 1,
+        "endPage": 2,
+        "example": "Two people have a low peak oxygen uptake. One desaturates as demand rises, while the other maintains saturation but cannot increase cardiac output adequately. The same final measurement can reflect different impaired links."
+      },
+      {
+        "title": "Test during the activity that provokes symptoms",
+        "text": "Cardiopulmonary exercise testing (CPET) measures oxygen consumption, carbon dioxide production, and other physiologic responses during graded exercise. It can distinguish a ventilatory or circulatory limit and help identify a mixed pattern when resting studies are inconclusive. In selected cases, exercise hemodynamics and blood gas measurements add information about filling pressures, gas exchange, and systemic oxygen delivery. Interpret measured peak capacity with the attained effort and the entire response rather than considering a low peak oxygen uptake to be a diagnosis.\n\nExercise testing is most informative when the measurement reproduces the complaint and shows which response reaches a limit first. Breath-by-breath gas measurements can be combined with effort, heart rhythm, and ventilation data. A low peak uptake by itself does not prove one cause. When filling pressure or pulmonary vascular physiology is central to the question, selected protocols add direct hemodynamic measurements. Comparing responses at similar workloads can distinguish an inability to raise delivery from a problem that appears only when ventilatory demand increases.",
+        "page": 2,
+        "example": "A patient reports severe exertional breathlessness despite an unremarkable resting assessment. During exercise, rising filling pressure reproduces the symptoms, identifying a mechanism that a normal resting measurement would have missed."
+      },
+      {
+        "title": "Recognize overlapping defects in specific syndromes",
+        "text": "Heart failure with preserved ejection fraction (HFpEF) can limit exercise through an early rise in cardiac filling pressures, inadequate cardiac output or heart rate response, impaired oxygen transfer to skeletal muscle, anemia, or reduced pulmonary reserve. Preserved resting ejection fraction does not rule out these problems. Postinfectious syndromes can cause exertional dyspnea and fatigue, sometimes with orthostatic intolerance or positional tachycardia suggesting autonomic involvement. Identifying the contributing defects helps avoid attributing every case to a single mechanism.\n\nThe term preserved ejection fraction refers to the proportion of ventricular volume ejected with each beat at rest. It says little about how much additional blood can be delivered during activity, how steeply filling pressures rise, or how effectively muscle extracts oxygen. Postinfectious exercise intolerance presents another reminder that symptoms can have overlapping mechanisms. Positional heart rate changes and orthostatic symptoms provide information about autonomic regulation, while persistent fatigue and effort intolerance still need to be understood in the patient's wider clinical context.",
+        "page": 2,
+        "example": "A patient who can breathe comfortably seated reports nearly immediate breathlessness on climbing stairs. Preserved resting ejection fraction cannot exclude a filling pressure that climbs rapidly once the patient starts exercising."
+      }
+    ],
+    "case": {
+      "prompt": "A patient has HFpEF, preserved resting ejection fraction, and marked limitation on exertion. Which observation best explains how this can happen?",
+      "choices": [
+        "Resting ejection fraction directly measures skeletal muscle oxygen uptake",
+        "A normal resting ejection fraction excludes elevated pressures during exercise",
+        "Filling pressures can rise abnormally while cardiac output or tissue oxygen transfer remains limited during exertion"
+      ],
+      "answer": 2,
+      "explanation": "A preserved resting ejection fraction does not measure exercise reserve. HFpEF can combine exercise-induced increases in filling pressure with impaired cardiac output response and peripheral oxygen transfer.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Trace causes of reduced peak oxygen uptake",
+      "columns": [
+        "Link in the pathway",
+        "Potential impairment",
+        "Finding that may help"
+      ],
+      "rows": [
+        [
+          "Ventilation and pulmonary gas exchange",
+          "Obstruction, restriction, or impaired diffusion",
+          "Abnormal ventilatory response or desaturation on exercise"
+        ],
+        [
+          "Blood oxygen content and flow",
+          "Anemia or inadequate increase in cardiac output",
+          "Low hemoglobin or abnormal circulatory response"
+        ],
+        [
+          "Skeletal muscle delivery and use",
+          "Impaired tissue diffusion or mitochondrial use",
+          "Reduced uptake despite apparently adequate upstream oxygenation"
+        ],
+        [
+          "Cardiac filling reserve",
+          "Filling pressures rise disproportionately on exertion",
+          "Exercise hemodynamics identify elevated pressure"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can a normal resting ejection fraction coexist with low exercise capacity?",
+        "answer": "Ejection fraction describes a proportion at one measurement. It does not test filling pressures, heart rate response, oxygen delivery to muscle, or extraction during exertion."
+      },
+      {
+        "prompt": "How can low hemoglobin contribute when pulse oximetry is normal?",
+        "answer": "Saturation describes the proportion of hemoglobin occupied by oxygen. There is less total oxygen-carrying hemoglobin in anemia, so tissue delivery can become limiting as demand rises."
+      }
+    ]
+  },
+  "47": {
+    "summary": "Localize swallowing difficulty to impaired transfer or esophageal transit, use food consistency and tempo to distinguish obstruction from dysmotility, and select a test that can establish the mechanism.",
+    "focus": [
+      "dysphagia",
+      "aspiration",
+      "achalasia",
+      "eosinophilic esophagitis",
+      "esophageal manometry",
+      "food impaction"
+    ],
+    "topics": [
+      {
+        "title": "Localize the failure in the swallowing sequence",
+        "text": "The pharyngeal phase coordinates bolus propulsion with airway closure and upper esophageal sphincter opening. Trouble initiating a swallow, immediate coughing, nasal regurgitation, or recurrent aspiration suggests oropharyngeal dysfunction. Esophageal symptoms occur after swallow initiation and can reflect inadequate peristalsis, impaired sphincter relaxation, or obstruction. Patients may feel distal esophageal obstruction in the neck, so the perceived level of sticking should not override the timing of symptoms and the consistency of the food involved.\n\nDuring the transition from breathing to swallowing, airway protection and forward bolus movement must occur in the proper sequence. If laryngeal protection is late or pharyngeal propulsion is weak, material can enter the airway before, during, or after the swallow. Once material reaches the esophagus, success depends on coordinated muscular contraction and opening of the lower sphincter. Ask the patient to describe where in the act the problem begins. Symptoms immediately coupled to initiation more strongly suggest an oropharyngeal problem than vaguely pointing at the neck.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient coughs immediately after taking a sip and has a wet voice afterward. The timing places airway protection and pharyngeal transfer higher in the differential than isolated distal esophageal obstruction."
+      },
+      {
+        "title": "Use solids, liquids, and progression to narrow the cause",
+        "text": "Difficulty with solids that subsequently extends to liquids suggests progressive narrowing. Consider a peptic stricture or malignancy and ask about weight loss and rapid change. Recurrent intermittent solid-food sticking can occur with a Schatzki ring or eosinophilic esophagitis, particularly when there has been food impaction. Difficulty with both solids and liquids from the start suggests a motility disorder such as achalasia. These patterns guide investigation but overlap, and rapid progression or marked weight loss can point to pseudoachalasia from malignancy.\n\nSolids challenge the diameter of the lumen more than liquids, while both consistencies depend on effective propulsion. Early liquid difficulty therefore makes motor failure more plausible. A patient with longstanding achalasia may report regurgitation of retained material, but rapid symptoms and prominent weight loss also make a malignant process near the gastroesophageal junction important to consider. Over time even a fixed narrowing can impair liquids, so the history of the first symptom usually offers more information than what the patient can swallow today.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient reports that meat and bread began sticking three months ago, and now even liquids pass poorly. The progression from solids to liquids suggests advancing obstruction rather than motor dysfunction from the outset."
+      },
+      {
+        "title": "Match the study to the localization",
+        "text": "For suspected oropharyngeal dysfunction, a dynamic swallow assessment can identify impaired transfer or aspiration and inform compensation. Esophageal endoscopy identifies luminal and mucosal disease, allows biopsy for eosinophilic esophagitis, and may permit dilation of selected lesions. Contrast studies add information about anatomy and bolus passage. High-resolution manometry characterizes peristalsis and esophagogastric junction relaxation when structural evaluation does not explain symptoms. Impedance planimetry can provide complementary information about the distensibility of the junction.\n\nA videofluoroscopic swallowing study follows a contrast bolus in motion with different consistencies and can show the timing of aspiration. It answers a different question from endoscopy, which inspects the esophageal mucosa and may permit tissue sampling or therapy. Biopsy can establish eosinophilic inflammation, including when gross appearance is subtle. Manometry measures pressure along the esophagus and across the junction during swallows, so it becomes especially useful if an anatomic examination does not explain suspected dysfunction of transit.",
+        "page": 3,
+        "endPage": 4,
+        "example": "Endoscopy does not reveal a stricture in a patient who has had trouble with both solids and liquids from the start. A pressure study during swallowing can test whether peristalsis and junction relaxation are abnormal."
+      },
+      {
+        "title": "Treat the mechanism and address consequences",
+        "text": "Protecting nutrition and reducing aspiration risk are part of management while the cause is clarified. Oropharyngeal disorders can benefit from swallowing therapy and compensatory strategies. Esophageal treatment depends on the lesion. A benign stricture or ring can be approached with dilation when appropriate, while inflammation from eosinophilic esophagitis needs treatment in its own right. Achalasia treatment aims to lower resistance at the esophagogastric junction. None of these interventions substitutes for identifying the underlying mechanism in rapidly progressive dysphagia.\n\nTrack clinical consequences as well as whether a procedure widens the lumen. An intervention can improve passage through a ring but fail to treat the eosinophilic process that predisposes to repeated narrowing. Likewise, lowering lower esophageal sphincter resistance in achalasia improves outflow without restoring normal esophageal peristalsis. Older patients with pharyngeal dysfunction may require a different combination of positioning, bolus texture, and rehabilitation. Match the measure of benefit to the original problem—safer transfer, fewer impactions, or improved passage.",
+        "page": 4
+      }
+    ],
+    "case": {
+      "prompt": "A patient has months of intermittent meat impaction but swallows water easily. What category is most likely before testing?",
+      "choices": [
+        "A structural or inflammatory narrowing of the esophagus",
+        "Failure of pharyngeal transfer with aspiration",
+        "A motility disorder equally affecting solids and liquids"
+      ],
+      "answer": 0,
+      "explanation": "Intermittent solid-food impaction favors esophageal narrowing, including a Schatzki ring or eosinophilic esophagitis. Difficulty with both consistencies from onset would raise suspicion for disordered motility.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Localize swallowing difficulty from the history",
+      "columns": [
+        "Pattern",
+        "Likely level or mechanism",
+        "Investigation to consider"
+      ],
+      "rows": [
+        [
+          "Coughing or choking immediately on trying to swallow",
+          "Oropharyngeal transfer or airway protection",
+          "Dynamic swallowing assessment"
+        ],
+        [
+          "Solids stick before liquids do",
+          "Structural or inflammatory esophageal narrowing",
+          "Endoscopy, with biopsy when indicated"
+        ],
+        [
+          "Both solids and liquids difficult from the outset",
+          "Esophageal dysmotility",
+          "Manometry after appropriate structural assessment"
+        ],
+        [
+          "Intermittent solid impactions",
+          "Ring or eosinophilic esophagitis among possibilities",
+          "Endoscopy and relevant biopsies"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why is the timing of symptoms more reliable than the place a patient points to?",
+        "answer": "Symptoms of distal esophageal obstruction may be perceived higher in the neck. Difficulty initiating the swallow, immediate coughing, and subsequent sticking help distinguish the level more reliably."
+      },
+      {
+        "prompt": "How do endoscopy and manometry answer different questions?",
+        "answer": "Endoscopy visualizes mucosa and the lumen and allows biopsy or treatment. Manometry measures the pressures of coordinated contractions and sphincter relaxation that produce transit."
+      }
+    ]
+  },
+  "48": {
+    "summary": "Distinguish vomiting from passive regurgitation, recognize gastrointestinal and extraintestinal triggers, and separate postprandial distress or epigastric pain from conditions requiring structural or motility testing.",
+    "focus": [
+      "nausea and vomiting",
+      "rumination",
+      "gastroparesis",
+      "functional dyspepsia",
+      "Helicobacter pylori",
+      "gastric accommodation"
+    ],
+    "topics": [
+      {
+        "title": "Separate the symptom patterns",
+        "text": "Nausea is the unpleasant expectation of vomiting. Vomiting involves coordinated expulsion with abdominal and thoracic muscle activity, while regurgitation is more passive. Rumination involves repeated return of recently ingested food soon after eating and may be mistaken for refractory vomiting. The timing relative to meals, presence of retching, and character of the material help separate these patterns. Dyspepsia centers on epigastric pain or burning, postprandial fullness, or early satiation. Recurrent vomiting warrants looking for a separate or accompanying disorder.\n\nAsk the patient to describe an event from the beginning rather than accepting the word vomiting without clarification. An urge to vomit, retching, and forceful expulsion point toward the coordinated emetic reflex. Effortless return of freshly eaten food soon after meals suggests a different process and may carry little warning nausea. Meal-related fullness or premature termination of meals can be dyspepsia even in the absence of vomiting. These distinctions determine whether the workup should focus on the reflex, reflux or rumination, gastric emptying, or epigastric symptoms.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient who repeatedly rechews food returned within minutes of eating describes the event as vomiting. Clarifying that there is no nausea or retching changes the working diagnosis toward rumination."
+      },
+      {
+        "title": "Consider gastrointestinal and extraintestinal triggers",
+        "text": "Vomiting circuitry integrates signals from visceral afferents, the area postrema, vestibular pathways, and higher centers. Mechanical obstruction, mucosal inflammation, gastroparesis, and hepatobiliary disease can trigger gastrointestinal symptoms. Intracranial and vestibular disease, pregnancy, metabolic disorders, medications, and toxins can also do so. Stereotyped attacks with periods of wellness may suggest cyclic vomiting syndrome. A history of substantial cannabis exposure changes the differential. Distention, focal pain, neurologic symptoms, weight loss, or dehydration direct the urgency and choice of testing.\n\nThe wide range of inputs into the vomiting network explains why similar symptoms can arise from distant organs. Vestibular input can account for nausea during motion, while drugs or circulating toxins can act through the area postrema, a brainstem region that detects chemical signals. Abdominal findings, headache or focal neurologic signs, timing with medications, and metabolic abnormalities shift the differential. Include fluid loss, inability to keep down food, and electrolyte changes in the first assessment, because those consequences require attention before the exact cause is known.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient with vomiting during a spinning sensation and no abdominal findings has a symptom sequence more consistent with vestibular input than with delayed gastric emptying."
+      },
+      {
+        "title": "Confirm delayed emptying before labeling gastroparesis",
+        "text": "Upper endoscopy or imaging may be needed to exclude mechanical obstruction, depending on the history and examination. Gastroparesis requires documented delayed gastric emptying in a compatible presentation without obstruction. Gastric emptying scintigraphy is an established test, with a validated breath test as an alternative. Fluids and electrolyte correction address the immediate consequences of ongoing vomiting. Antiemetics target symptom pathways, whereas prokinetic drugs aim to improve transit and have different adverse effects. Mechanism and treatment context determine their role.\n\nSymptom timing can suggest gastric retention, but the sensation of fullness is also influenced by gastric accommodation and visceral sensitivity. Establish that gastric outflow is unobstructed and use a standardized emptying test when gastroparesis is suspected. Retained food at endoscopy and a complaint of early satiation are clues rather than equivalent proof of slow emptying. Conversely, an antiemetic can reduce vomiting without correcting a motor disorder. Define whether treatment is expected to relieve nausea, improve emptying, or address both.",
+        "page": 3,
+        "endPage": 4,
+        "example": "A patient with early satiation has normal measured gastric emptying and no obstruction. The symptoms can still reflect impaired accommodation or visceral sensitivity, but the findings do not establish gastroparesis."
+      },
+      {
+        "title": "Work up dyspepsia by risk and symptom pattern",
+        "text": "Functional dyspepsia can involve impaired fundic accommodation, altered gastric emptying, visceral hypersensitivity, or changes in duodenal signaling. Postprandial distress emphasizes fullness or early satiation, while epigastric pain syndrome emphasizes pain or burning. Structural causes include peptic ulcer and malignancy. Review medication exposures, consider alarm features and overall risk, and select noninvasive Helicobacter pylori testing or endoscopy accordingly. In an appropriate lower-risk setting, a noninvasive test-and-treat approach can avoid immediate endoscopy.\n\nDistinguish what is felt from why it is felt. The stomach normally relaxes to accept a meal without a large rise in pressure. Impaired accommodation can make small meals feel uncomfortably large. Heightened sensitivity can magnify ordinary distention or acid exposure, and some patients have overlapping symptoms. New concerning features, such as weight loss, anemia, or evidence of bleeding, change the need to investigate structural disease. A diagnosis of functional dyspepsia accounts for a real pattern of symptoms after an appropriate evaluation.",
+        "page": 5,
+        "endPage": 6,
+        "example": "A patient is unable to finish an ordinary meal because fullness begins after several bites. The symptom is early satiation, which can reflect impaired gastric accommodation without necessarily implying an obstructed outlet."
+      },
+      {
+        "title": "Tailor treatment to the identified disorder",
+        "text": "Medication review, dietary adjustments, and a targeted treatment trial can be useful. Eradicate documented H. pylori infection when indicated and assess eradication as appropriate. Acid suppression can help ulcers and some functional dyspepsia symptoms, while prokinetics address selected motor disorders and neuromodulators may be considered for selected persistent functional symptoms. The degree of symptom response varies, and a response to acid suppression does not by itself establish an ulcer or prove a particular cause of dyspepsia.\n\nAn acid-directed trial, treatment for infection, and a motor or sensory intervention address different hypotheses. Clarify which outcome should change and reassess after the trial rather than assuming that several simultaneous interventions have confirmed a cause. Symptom relief after acid suppression is compatible with several disorders. Some patients with persistent symptoms may benefit from a centrally acting neuromodulator, which targets processing of discomfort and differs from a drug intended to speed transit. The risks and expected benefits depend on the clinical context.",
+        "page": 6,
+        "endPage": 7
+      },
+      {
+        "title": "Differentiate episodic vomiting from persistent symptoms",
+        "page": 2,
+        "endPage": 4,
+        "text": "Ask whether severe attacks resemble each other and whether the person is well between them. Cyclic vomiting involves episodes of intense nausea and vomiting separated by symptom-free or less symptomatic periods. Repeated vomiting may also occur with prolonged cannabis exposure. The history should include frequency and duration of exposure and whether sustained cessation changes the pattern, because symptom overlap makes a single feature inadequate for diagnosis.\n\nPersistent postprandial vomiting raises a different set of questions about obstruction, delayed emptying, medications, or rumination. In all patterns, assess consequences such as volume depletion and electrolyte abnormalities while looking for new neurologic or abdominal findings that require a separate explanation. A known episodic disorder does not rule out a new cause when the character of an attack changes or the interval between episodes disappears.",
+        "example": "A patient has almost identical severe attacks every few weeks but returns to usual health between attacks. The regular symptom-free intervals support considering an episodic syndrome, while persistent vomiting after every meal would shift the differential."
+      }
+    ],
+    "case": {
+      "prompt": "After meals a patient repeatedly brings small amounts of recognizable food back into the mouth within minutes, with no nausea or retching. Which pattern is most likely?",
+      "choices": [
+        "Delayed gastric emptying causing late postprandial emesis",
+        "Rumination",
+        "Vestibular vomiting"
+      ],
+      "answer": 1,
+      "explanation": "Rumination produces repeated postprandial return of recently ingested material with little or no nausea or retching. Vomiting from gastric retention often occurs later and has different associated features.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Separate upper gastrointestinal symptom patterns",
+      "columns": [
+        "Pattern",
+        "Distinguishing clue",
+        "Mechanism or next question"
+      ],
+      "rows": [
+        [
+          "Vomiting",
+          "Nausea or retching precedes forceful expulsion",
+          "Identify gastrointestinal and extraintestinal emetic triggers"
+        ],
+        [
+          "Rumination",
+          "Soon after meals, recently eaten food returns without typical retching",
+          "Clarify the event before labeling treatment-resistant vomiting"
+        ],
+        [
+          "Gastroparesis",
+          "Compatible symptoms plus delayed emptying with no obstruction",
+          "Use a validated emptying study"
+        ],
+        [
+          "Functional dyspepsia",
+          "Early satiation, postprandial fullness, or epigastric pain after appropriate evaluation",
+          "Consider accommodation, sensitivity, and overlapping mechanisms"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can early satiation coexist with normal gastric emptying?",
+        "answer": "Early satiation can result from poor accommodation or increased sensitivity to meal distention. A normal emptying rate does not test those processes directly."
+      },
+      {
+        "prompt": "How does the history distinguish rumination from vomiting?",
+        "answer": "Rumination usually returns recognizable food soon after a meal with little nausea or retching. Vomiting involves an emetic motor pattern often preceded by nausea and retching."
+      }
+    ]
+  },
+  "49": {
+    "summary": "Use intestinal transport, transit, and evacuation physiology to classify diarrhea and constipation, then choose testing and therapy based on duration, warning signs, and the suspected mechanism.",
+    "focus": [
+      "osmotic diarrhea",
+      "secretory diarrhea",
+      "steatorrhea",
+      "acute diarrhea",
+      "dyssynergic defecation",
+      "anorectal manometry"
+    ],
+    "topics": [
+      {
+        "title": "Connect absorption and transit to stool form",
+        "text": "The small bowel absorbs most ingested and secreted fluid. The colon salvages water and electrolytes, stores stool, and propels its contents. Enteric and autonomic circuits coordinate secretion and motility, and meal ingestion increases colonic motor activity. Defecation requires rectal propulsion and coordinated relaxation of the pelvic floor and anal outlet. Impaired fluid absorption, faster transit, and abnormal evacuation therefore cause different symptoms despite similar stool frequency. Incontinence and overflow around an impaction may be mistaken for primary diarrhea.\n\nMeal-related motor activity helps explain why a bowel movement may follow eating. It does not mean that the meal itself has already traversed the intestine. Water absorption continues during colonic storage, so longer transit can harden stool. Conversely, inflammation or excessive solute in the lumen can increase water delivered to the colon beyond its capacity to compensate. An outlet that fails to relax can impede passage even when stool reaches the rectum on time. Symptoms should be interpreted along that whole pathway.",
+        "page": 2,
+        "endPage": 4,
+        "example": "Loose liquid stool leaks around an impaction in an older patient. Rectal loading can produce overflow soiling despite an underlying evacuation problem, illustrating why stool frequency alone can mislead."
+      },
+      {
+        "title": "Triage acute diarrhea before requesting tests",
+        "text": "Most acute episodes are infectious and self-limited, but fever, blood, severe symptoms, dehydration, or host vulnerability change evaluation. Ask about food, travel, ill contacts, medications, recent antimicrobials, and healthcare exposure. Assess volume status and replace losses. Stool testing is targeted to severity, duration, epidemiology, and concern for an agent for which identification changes treatment. Inflammatory or bloody diarrhea calls for caution with antimotility drugs. Antibiotic choice depends on the specific situation rather than on stool frequency alone.\n\nVolume depletion and host vulnerability may matter before the pathogen is known. A history of abrupt onset after a shared meal narrows the exposure window, while recent antibiotic use or health care contact adds different possibilities. Bloody stool and fever raise concern for an inflammatory syndrome and change both testing and symptom management. Brief mild watery diarrhea can often be approached with fluid replacement and observation. Severe pain, persistent symptoms, dehydration, or a vulnerable host can justify a more specific etiologic investigation.",
+        "page": 4,
+        "endPage": 6,
+        "example": "Several people develop brief vomiting and diarrhea after a shared meal. A brief, clustered syndrome calls for an exposure history and hydration assessment; recurrent bloody stools in just one participant would warrant considering another mechanism."
+      },
+      {
+        "title": "Classify chronic diarrhea by mechanism",
+        "text": "Secretory diarrhea tends to persist with fasting and has little stool osmotic gap. Osmotic diarrhea results from poorly absorbed solutes and often diminishes with fasting. Fatty stools and weight loss suggest maldigestion or malabsorption, while blood or inflammatory findings suggest mucosal disease. Bile acid diarrhea, medications, pancreatic insufficiency, celiac disease, and microscopic colitis are examples that require different investigations. More than one mechanism may coexist, especially after resection or bypass, and the simple stool categories are a starting point rather than a final diagnosis.\n\nFasting removes recently consumed osmoles. If poorly absorbed solutes were drawing water into the lumen, stool output may drop, whereas ongoing electrolyte secretion can sustain output without food. The stool osmotic gap estimates how much of expected stool osmolality is unexplained by measured sodium and potassium. Use it alongside symptoms and medication history because chronic diarrhea can be mixed. Fat malabsorption points toward impaired digestion or absorption of nutrients, a question that sodium and potassium measurements alone do not answer.",
+        "page": 6,
+        "endPage": 9,
+        "example": "A patient with watery diarrhea improves during fasting, and calculated stool electrolyte content leaves a large osmotic gap. The combination supports poorly absorbed solutes rather than continuous electrolyte secretion as the predominant mechanism."
+      },
+      {
+        "title": "Direct testing and therapy from the phenotype",
+        "text": "Review diet, medications, time of onset, nocturnal symptoms, prior surgery, exposure risks, and family history. Blood tests, stool studies, and endoscopy with biopsies are selected by the suspected mechanism and alarm features. Colonic mucosa can look normal in microscopic colitis, so biopsies matter when it is suspected. Treatment corrects dehydration or deficiencies and addresses the cause, such as withdrawing a culprit drug, treating a proven infection, replacing pancreatic enzymes for insufficiency, or treating bile acid diarrhea.\n\nTranslate broad labels into testable causes. For instance, a mucosal disorder requires a different evaluation than limited pancreatic digestive capacity or excess bile acids reaching the colon. Consider whether prior surgery could have altered the absorptive surface or ileal recycling of bile salts. Directed biopsy matters when apparently normal mucosa can contain the abnormality. Secondary nutritional and volume consequences should be corrected in parallel with the workup. If a cause-directed intervention fails, revisit which mechanism the findings actually establish.",
+        "page": 9,
+        "endPage": 10,
+        "example": "A patient has watery diarrhea and a macroscopically normal colonoscopy. If microscopic colitis remains plausible, colonic biopsies are informative because the diagnosis can be missed by visual inspection alone."
+      },
+      {
+        "title": "Distinguish slow transit from an evacuation disorder",
+        "text": "Constipation includes hard stools, straining, incomplete evacuation, outlet blockage, and infrequent stool. Review medications and metabolic or neurologic causes, and assess rectal function on examination. Evaluate alarm features and appropriateness of colorectal screening. Suspected pelvic floor dysfunction can be assessed by balloon expulsion and anorectal manometry, with transit testing used when needed to identify slow transit. Fiber or laxatives may help many patients, while dyssynergic defecation is addressed with pelvic floor biofeedback rather than simply escalating laxatives.\n\nDifferent symptoms can arise at the same endpoint. A patient with slow transit may report infrequent hard stools because water continues to be absorbed during storage. A person with pelvic floor dyssynergia, meaning poorly coordinated propulsion and outlet relaxation, may strain for a long time and still feel incompletely emptied even when stool is soft. A digital rectal examination during simulated evacuation can suggest the second mechanism. Objective testing links the symptom to treatment—biofeedback retrains coordination, whereas adding laxative alone does not correct it.",
+        "page": 11,
+        "endPage": 13,
+        "example": "A patient strains despite soft stool and cannot readily expel a rectal balloon. The next question is whether outlet relaxation or rectal propulsion is poorly coordinated, rather than simply whether colonic transit is slow."
+      },
+      {
+        "title": "Distinguish fatty, inflammatory, and motility-related diarrhea",
+        "page": 7,
+        "endPage": 9,
+        "text": "Fatty diarrhea suggests that nutrients are not being digested or absorbed normally. Pancreatic enzyme deficiency is a digestive defect, whereas celiac disease reduces mucosal absorption. A broad descriptor such as loose stool does not distinguish them. Greasy, difficult-to-flush stool and unexplained weight loss make a nutritional mechanism more plausible than watery stool alone.\n\nInflammatory diarrhea can occur with blood, pain, fever, or evidence of mucosal inflammation. Faster movement through the bowel can accompany several mechanisms by shortening the time available for absorption. When abdominal pain and stool change suggest a disorder of gut–brain interaction, test the fit against warning signs and the broader course. Ask whether the pain changes with a bowel movement or worsens despite the usual pattern of symptoms. Unexplained weight loss, bleeding, and nocturnal or progressive symptoms can change the threshold for investigating an organic cause.",
+        "example": "Loose stools and weight loss months after pancreatic disease suggest a different workup than recurrent watery stools that began after a new drug. The first pattern raises the question of fat maldigestion, whereas the second calls for a medication review."
+      }
+    ],
+    "case": {
+      "prompt": "Watery stools largely stop with fasting, and measured stool sodium and potassium explain only part of the expected stool osmolality. Which mechanism best explains this?",
+      "choices": [
+        "An inflammatory exudate dominated by blood and leukocytes",
+        "Persistent electrolyte secretion despite fasting",
+        "Retention of poorly absorbed osmotic solutes in the lumen"
+      ],
+      "answer": 2,
+      "explanation": "A large stool osmotic gap suggests unmeasured solutes are retaining water in the lumen. Improvement with fasting supports an osmotic mechanism and contrasts with diarrhea that continues because of ongoing secretion.",
+      "page": 7
+    },
+    "comparison": {
+      "title": "Identify the bowel mechanism before choosing a test",
+      "columns": [
+        "Pattern",
+        "Mechanistic clue",
+        "Example or test"
+      ],
+      "rows": [
+        [
+          "Osmotic watery diarrhea",
+          "Improves with fasting and has a larger osmotic gap",
+          "Review poorly absorbed solutes or carbohydrates"
+        ],
+        [
+          "Secretory watery diarrhea",
+          "Persists despite fasting; little osmotic gap",
+          "Evaluate medication effects and bile acid diarrhea where relevant"
+        ],
+        [
+          "Fatty diarrhea",
+          "Fat maldigestion or mucosal malabsorption",
+          "Assess pancreas or small bowel depending on clues"
+        ],
+        [
+          "Inflammatory diarrhea",
+          "Blood, inflammatory features, or mucosal disease",
+          "Use directed stool tests or endoscopy with biopsy"
+        ],
+        [
+          "Defecatory disorder",
+          "Straining or incomplete evacuation despite stool at outlet",
+          "Balloon expulsion and anorectal manometry"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does secretory diarrhea tend to persist during fasting?",
+        "answer": "The responsible process continues to promote electrolyte and water secretion or limit their absorption in the absence of an ingested solute load."
+      },
+      {
+        "prompt": "Why does biofeedback help some patients whose constipation persists despite soft stool?",
+        "answer": "Their limiting step is often rectal propulsion or coordinated relaxation of the outlet. Biofeedback addresses that motor sequence rather than changing stool water content."
+      }
+    ]
+  },
+  "50": {
+    "summary": "Verify the pace of unintended weight loss, connect it to changes in intake, absorption, or metabolism, and use physical, psychological, and social clues to guide evaluation.",
+    "focus": [
+      "unintentional weight loss",
+      "cachexia",
+      "weight trajectory",
+      "malnutrition",
+      "frailty",
+      "caloric intake"
+    ],
+    "topics": [
+      {
+        "title": "Confirm and quantify the trajectory",
+        "text": "Unintentional weight loss is often defined as loss of more than 5% of body weight over 6–12 months. Verify the change with recorded weights when available and account for dehydration, diuresis, or resolution of edema. Establish whether appetite, food access, or dietary intake changed first. Aging can alter appetite, taste, chewing, gastric function, and muscle mass, increasing vulnerability. A sustained or clinically important fall still warrants assessment rather than being attributed solely to age.\n\nCompare like with like: a weight recorded during edema or after aggressive diuresis can distort the apparent nutritional trend. Look for repeated measurements, changes in clothing fit or muscle bulk, and independent information from caregivers when appropriate. Use percentage loss alongside baseline reserves. A similar number of kilograms may carry different implications in a frail older adult and in someone with a much higher initial body weight. Loss that continues over weeks after a transient illness has resolved deserves particular attention.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient weighing 70 kilograms falls to 65 kilograms over six months without a planned diet. The roughly seven-percent change exceeds the usual threshold and merits evaluation even if the current body mass index appears unremarkable."
+      },
+      {
+        "title": "Consider reduced intake, impaired absorption, and catabolism",
+        "text": "A careful history may reveal oral pain, dysphagia, early satiation, vomiting, medications, depression, cognitive impairment, isolation, or difficulty obtaining and preparing food. Malabsorption and chronic gastrointestinal disease can produce weight loss even when intake seems adequate. Malignancy, endocrine disease, chronic infection, and advanced organ disease can increase expenditure or contribute to inflammatory catabolism. Cachexia includes loss of muscle and metabolic disturbance, which may persist despite increasing caloric intake. Several mechanisms often act together in older adults.\n\nBegin with the simplest quantitative question: does the person obtain and consume enough food? Financial barriers, difficulty cooking, swallowing or dental problems, isolation, and medication effects can interact. When intake seems preserved, ask whether there is evidence of gastrointestinal loss, malabsorption, excess metabolic demand, or chronic inflammation. Cachexia differs from simple caloric deprivation because illness-related metabolic changes can drive muscle loss even after intake improves. A growing differential does not remove the need to address immediate nutritional barriers.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient with chronic inflammatory disease loses measurable muscle despite trying to eat more. The discrepancy raises the possibility of disease-associated catabolism rather than assuming that inadequate calories alone account for the loss."
+      },
+      {
+        "title": "Build a directed assessment and follow the trend",
+        "text": "Review medications, functional status, mood, daily diet, social support, and gastrointestinal and systemic symptoms. Examine the mouth, abdomen, and sites suggested by the history, and look for muscle loss and evidence of chronic disease. Initial laboratory tests, imaging, and age-appropriate screening are guided by clinical findings. Treatment includes addressing the cause and supporting intake with practical measures such as help obtaining meals or dietary advice. Continued loss after an unrevealing assessment warrants reassessment rather than treating the initial results as definitive.\n\nChoose investigations to answer questions raised by history and examination, and reassess if the trajectory changes. Identifying a contributor such as reduced food access can guide practical support without prematurely ending the medical evaluation. Conversely, a broad testing panel is not a substitute for knowing whether the patient is still losing weight. Follow-up should compare weights under similar conditions and track intake and function. New focal symptoms or persistent decline can justify revisiting an initially unrevealing assessment.",
+        "page": 3,
+        "example": "An older adult's initial evaluation is unrevealing. Monthly measurements show continuing loss despite help with meals. The persistent trajectory provides evidence to reopen the assessment and look for a process not apparent at the first visit."
+      }
+    ],
+    "case": {
+      "prompt": "An older adult has verified weight loss and reports little food at home plus difficulty chewing. Which working explanation deserves direct assessment even while systemic causes are considered?",
+      "choices": [
+        "Reduced intake due to barriers to eating",
+        "Isolated malabsorption established by the weight change",
+        "Hypermetabolism established by age alone"
+      ],
+      "answer": 0,
+      "explanation": "Food access and chewing directly affect intake and are potentially remediable. Confirming their contribution is part of the evaluation, alongside assessment for coexisting medical and functional causes.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Connect weight loss to the balance of intake and use",
+      "columns": [
+        "Mechanism",
+        "History clue",
+        "What to assess"
+      ],
+      "rows": [
+        [
+          "Insufficient intake",
+          "Chewing trouble, dysphagia, meal access, or early satiation",
+          "Actual food intake and practical barriers"
+        ],
+        [
+          "Impaired absorption",
+          "Diarrhea, fatty stool, or prior intestinal surgery",
+          "Evidence of nutrient loss and digestive or mucosal disease"
+        ],
+        [
+          "Increased demand or catabolism",
+          "Systemic symptoms or chronic inflammatory disease",
+          "Disease activity and muscle loss"
+        ],
+        [
+          "Apparent loss due to changing fluid",
+          "Diuresis or change in edema",
+          "Serial weights interpreted with volume status"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why should suspected weight loss be verified against prior weights and fluid status?",
+        "answer": "A documented trajectory separates sustained loss from differences in measurement or water balance. Edema and diuresis can change the scale without parallel loss of fat or muscle."
+      },
+      {
+        "prompt": "Why might calories alone fail to restore weight in cachexia?",
+        "answer": "Illness-driven metabolic and inflammatory changes can sustain muscle breakdown or impair tissue rebuilding. Nutritional support remains important, but addressing the driver of catabolism also matters."
+      }
+    ]
+  },
+  "51": {
+    "summary": "Assess the severity of gastrointestinal bleeding before localizing the source, then connect bleeding patterns and clinical risk to endoscopy, angiographic evaluation, or small-bowel investigation.",
+    "focus": [
+      "hematemesis",
+      "melena",
+      "hematochezia",
+      "Glasgow-Blatchford score",
+      "endoscopic hemostasis",
+      "capsule endoscopy"
+    ],
+    "topics": [
+      {
+        "title": "Use bleeding appearance as a localization clue",
+        "text": "Hematemesis localizes bleeding to the upper tract. Melena usually reflects upper gastrointestinal bleeding, although a small-bowel or right-colonic lesion can produce it. Hematochezia usually suggests a lower source, but brisk upper bleeding can deliver red or maroon blood to the rectum. Occult bleeding may instead present through iron deficiency or a positive screening test. Appearance must be interpreted with the rate of blood loss, hemodynamic findings, and clinical context, especially when the patient is unstable.\n\nThe color depends on time for blood to travel and be altered, not solely on the point where it entered the gut. Slower transit lets blood from an upper lesion become dark and tarry. Very rapid transit during large-volume hemorrhage can produce maroon or red blood even from the upper tract. A right-sided colonic or small-bowel source can sometimes produce melena. The most useful localization integrates the appearance with symptoms, hemodynamics, prior disease, and opportunities for directed investigation.",
+        "page": 1,
+        "endPage": 4,
+        "example": "A patient passes red blood and has hypotension with a history of ulcer disease. The color suggests rapid passage but does not establish a distal source; brisk upper bleeding remains possible."
+      },
+      {
+        "title": "Stabilize and assess risk before localization",
+        "text": "Assess airway protection, circulation, mental status, vital signs, and evidence of ongoing hemorrhage. Hemoglobin may initially underestimate the seriousness of acute loss because plasma and red cells are lost together. Access, laboratory testing, fluid or blood replacement, and medication review are guided by severity and clinical context. For suspected upper bleeding, the Glasgow-Blatchford score helps identify selected patients at very low risk. Risk scoring does not replace resuscitation or assessment of significant active blood loss.\n\nBlood loss initially removes plasma and red cells together, so the measured concentration of hemoglobin may not fall immediately in proportion to the amount lost. Perfusion, vital signs, ongoing hemorrhage, and serial measurements are more informative about early severity. A risk score estimates the chance of needing intervention among patients with suspected upper bleeding. It is most useful in selecting very-low-risk patients after initial assessment, rather than in overruling instability or a clear need for resuscitation.",
+        "page": 3,
+        "endPage": 4,
+        "example": "A patient with brisk hematemesis looks pale and has a rapid pulse, but the first hemoglobin is near baseline. The concentration alone cannot reassure because equilibration may lag behind acute loss."
+      },
+      {
+        "title": "Identify and treat important upper tract lesions",
+        "text": "Peptic ulcers, erosive disease, varices, and mucosal tears are among the upper tract causes. A history of exposure to nonsteroidal anti-inflammatory drugs (NSAIDs), liver disease, or preceding retching can raise the probability of particular lesions. Upper endoscopy permits diagnosis and can provide hemostasis. After ulcer bleeding, address causes such as H. pylori or NSAIDs and use acid suppression according to the lesion and treatment course. Suspected variceal hemorrhage changes the initial medical and endoscopic approach.\n\nCharacterize the likely lesion because treatments differ. Ulcer bleeding can be controlled endoscopically, and postprocedure acid suppression and treatment of the ulcer's cause help reduce recurrence. Variceal bleeding reflects portal hypertension, so initial medical treatment and endoscopic therapy address a different mechanism. A history of retching suggests a mucosal tear, but similar symptoms can accompany other upper lesions. The absence of pain does not establish benignity, and lesion-specific management depends on what the evaluation shows.",
+        "page": 2,
+        "endPage": 4,
+        "example": "Two patients have melena: one takes a nonsteroidal anti-inflammatory drug and the other has cirrhosis with portal hypertension. Their histories shift the likelihood of ulcer and variceal bleeding respectively, although endoscopy resolves the source."
+      },
+      {
+        "title": "Choose between colonoscopy and vascular imaging",
+        "text": "Diverticular hemorrhage, vascular ectasia, ischemic colitis, and anorectal disease differ in bleeding pattern and associated symptoms. Colonoscopy can identify and treat some lower tract lesions when preparation and stability permit. Severe ongoing hematochezia can preclude effective preparation. Computed tomography (CT) angiography can then localize active bleeding and guide catheter angiography with possible embolization. Do not assume an anorectal source simply because hemorrhoids are present, and consider a brisk upper source when hematochezia is accompanied by instability.\n\nThe choice of investigation depends on ongoing bleeding and whether the patient can safely complete preparation. Colonoscopy visualizes the mucosa and may permit therapy when the lumen can be cleared. CT angiography can show contrast extravasation during active significant bleeding and direct intervention toward the responsible vessel. A negative study during a quiet interval may miss intermittent hemorrhage. Source identification therefore depends partly on matching the diagnostic tool to the moment when the lesion can be seen or the bleeding detected.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A patient continues passing large amounts of blood and is unable to complete bowel preparation. If localization of an active lower source is needed, CT angiography can be more practical than an inadequately prepared colonoscopy."
+      },
+      {
+        "title": "Investigate small-bowel and occult bleeding thoughtfully",
+        "text": "If adequate upper and lower examinations do not explain recurrent bleeding, consider a missed lesion and then investigate the small bowel. Capsule endoscopy can survey much of the small intestinal mucosa in stable patients, and device-assisted enteroscopy can obtain tissue or treat selected findings. Active significant bleeding may instead favor angiographic localization. A positive fecal occult blood screening test usually calls for colonic evaluation, whereas iron deficiency or other clues may justify a broader investigation.\n\nReview the quality and reach of the original examinations before labeling a case as small-bowel bleeding. Capsule endoscopy is useful in selected stable patients because it surveys areas beyond conventional scopes, although it cannot treat what it finds and may incompletely visualize them. Device-assisted enteroscopy can then target a lesion for tissue sampling or hemostasis. Early testing for active bleeding uses a different strategy because a vascular study can locate ongoing extravasation. Follow the pattern of overt bleeding or iron deficiency rather than using the same sequence for everyone.",
+        "page": 5
+      }
+    ],
+    "case": {
+      "prompt": "A patient passes maroon stool, becomes hypotensive, and reports a history of peptic ulcer disease. Which source remains important despite the stool color?",
+      "choices": [
+        "An anorectal source is established by the color",
+        "A brisk upper gastrointestinal hemorrhage",
+        "Only a colonic source can produce maroon stool"
+      ],
+      "answer": 1,
+      "explanation": "Rapid transit during heavy upper gastrointestinal hemorrhage can produce hematochezia rather than melena. Hemodynamic instability makes that possibility especially important while resuscitation and source evaluation proceed.",
+      "page": 4
+    },
+    "comparison": {
+      "title": "Match presentation and stability to localization",
+      "columns": [
+        "Finding",
+        "Likely implication",
+        "What can clarify it"
+      ],
+      "rows": [
+        [
+          "Hematemesis",
+          "Upper tract source",
+          "Upper endoscopy after appropriate initial assessment"
+        ],
+        [
+          "Melena",
+          "Usually upper; sometimes small bowel or right colon",
+          "Use context and directed endoscopic evaluation"
+        ],
+        [
+          "Hematochezia with instability",
+          "Brisk lower or upper hemorrhage",
+          "Resuscitate and evaluate both possibilities as indicated"
+        ],
+        [
+          "Ongoing severe bleeding without preparation",
+          "May need active vascular localization",
+          "CT angiography and possible catheter intervention"
+        ],
+        [
+          "Stable recurrent bleeding after adequate initial examinations",
+          "Possible small-bowel lesion or missed source",
+          "Review prior exams and consider capsule evaluation"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can serious acute gastrointestinal hemorrhage have a near-normal initial hemoglobin?",
+        "answer": "Hemoglobin is a concentration. Immediately after acute whole-blood loss, there may not have been enough redistribution or replacement of plasma to reveal the full decline in concentration."
+      },
+      {
+        "prompt": "Why might capsule endoscopy and angiography be used in different versions of suspected small-bowel bleeding?",
+        "answer": "Capsule endoscopy surveys mucosal lesions for selected stable patients but cannot treat directly. Angiographic testing can localize active bleeding and may guide urgent intervention when bleeding is ongoing and significant."
+      }
+    ]
+  }
+}

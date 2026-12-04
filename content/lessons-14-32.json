@@ -1,0 +1,1831 @@
+{
+  "14": {
+    "summary": "Follow pain from peripheral transduction through spinal transmission and descending modulation, then use those mechanisms to distinguish acute nociception, neuropathic pain, and the persistence of chronic pain.",
+    "focus": [
+      "nociception",
+      "sensitization",
+      "referred pain",
+      "neuropathic pain",
+      "descending modulation",
+      "analgesia"
+    ],
+    "topics": [
+      {
+        "title": "Why a sharp first pain can be followed by a slow ache",
+        "page": 1,
+        "endPage": 2,
+        "text": "Imagine touching the tip of a hot pan. You feel a sharp, well-localized sting and withdraw your finger. A slower, less sharply bounded burning sensation follows. These two phases reflect signals carried at different speeds. A-delta fibers are small sensory nerve fibers with a thin insulating coat of myelin, which speeds conduction. They tend to carry the first, sharp component. C fibers are even smaller, lack myelin, and tend to carry the delayed burning or aching component. Both are primary afferents: they carry information from peripheral endings toward the spinal cord.\n\nThe endings of these fibers are nociceptors, detectors of potentially damaging heat, pressure, or chemicals. Injured tissue can generate bradykinin and prostaglandins, among other substances. Bradykinin can activate the nerve ending. Prostaglandins make it more responsive, so a smaller stimulus can now generate more firing. This peripheral sensitization explains why previously unremarkable pressure can hurt around an inflamed injury and why blocking prostaglandin synthesis can reduce some kinds of acute pain.",
+        "example": "A shallow cut initially feels sharp. Later, moving the irritated fingertip produces a more diffuse soreness. The delay in the second component reflects slower conduction, while the renewed tenderness with movement reflects changing sensitivity at the injured site."
+      },
+      {
+        "title": "How the spinal cord transmits and localizes pain",
+        "page": 2,
+        "endPage": 3,
+        "text": "At the spinal cord, nociceptors communicate with neurons in the dorsal horn, the region that receives sensory input. Many of the neurons that relay this information cross to the opposite side and travel upward in the anterolateral system, including the spinothalamic tract. Thalamic and cortical targets help identify where the stimulus occurred and how intense it feels. Other targets contribute to the unpleasant feeling that motivates a person to withdraw and protect the injured area.\n\nSome dorsal horn neurons receive signals both from a viscus and from muscles or skin. Their ascending message does not encode which incoming fiber fired. When visceral input activates this shared pathway, the brain may interpret it as coming from its more familiar somatic territory. That is the convergence explanation for referred pain. A careful history therefore separates the location where the pain is felt from the organ likely producing it. Triggers, time course, and associated symptoms help choose between those possibilities.",
+        "example": "A patient describes deep discomfort in an arm during exertion but has no focal arm tenderness. The perceived site is still important. Because visceral and somatic input can converge, the history must also evaluate a cardiac source for the arm discomfort."
+      },
+      {
+        "title": "How the brain and spinal cord change the gain of pain",
+        "page": 3,
+        "endPage": 4,
+        "text": "The nervous system shapes nociceptive information on its way to awareness. Signals from cortical and hypothalamic areas can reach the periaqueductal gray in the midbrain and relay through the medulla. Descending fibers from these networks then influence how dorsal horn neurons transmit incoming signals. Endogenous opioids, the body’s own opioid signaling molecules, participate in this regulation. Attention and expectation can therefore alter the experience of an otherwise similar physical stimulus through a physiologic pathway.\n\nChanges in excitability can also amplify signals. Heightened pain in response to a stimulus that ordinarily hurts is hyperalgesia. Pain caused by something ordinarily harmless, such as a light brush, is allodynia. A clinician can use these distinctions to describe what has changed in sensory processing rather than relying on intensity ratings alone. Amplification may follow ongoing peripheral input or a lesion affecting the sensory system. The patient’s experience is real in either setting.",
+        "example": "A cotton swab produces pain when stroked over a previously injured nerve territory. A pinprick on the same side hurts much more than on the other side. The first finding is allodynia. The second is hyperalgesia."
+      },
+      {
+        "title": "How an injured sensory nerve can keep generating pain",
+        "page": 4,
+        "text": "Nociceptive pain usually begins when potentially damaging conditions activate sensory endings in tissue. Neuropathic pain develops when disease or injury affects the sensory pathway itself. Damaged axons and cell bodies can alter the expression of ion channels and begin to fire spontaneously. Stimulation near the injury can trigger ectopic activity, electrical signals arising away from the usual sensory ending. The patient may therefore feel burning or intermittent electric shocks even after the original tissue injury has healed.\n\nSustained abnormal input can change downstream processing, and nerve injury can alter how spinal circuits respond to touch. Examine the distribution of pain, detect changes in sensation, and compare findings with the territory of an affected nerve or tract. Burning alone does not identify the cause. A mixture of sensory loss and evoked or spontaneous pain in an anatomically plausible distribution gives stronger evidence for neuropathic involvement and may guide the choice of analgesic strategy.",
+        "example": "A patient develops persistent electric shocks in the same sensory field after an operative nerve injury. Pin sensation in that field is reduced, though a light brush can hurt. Positive and negative findings in the same territory support dysfunction of the injured sensory nerve."
+      },
+      {
+        "title": "Choose acute analgesia by matching mechanism and risk",
+        "page": 4,
+        "endPage": 7,
+        "text": "Acute pain control begins with examining the cause and estimating what is driving the pain. In inflammatory tissue injury, prostaglandins sensitize peripheral endings. Nonsteroidal anti-inflammatory drugs reduce prostaglandin synthesis by inhibiting cyclooxygenase enzymes. Acetaminophen can relieve some acute pain without the same degree of peripheral anti-inflammatory action. The benefit of either depends on the type of pain and the patient's risks. Renal and gastrointestinal toxicity, for example, matter when considering an anti-inflammatory drug, and acetaminophen can be duplicated unintentionally in combination products.\n\nSevere acute pain may require an opioid, with the plan tailored to expected duration, route, and how promptly the patient needs relief. Opioids can depress ventilation and cause sedation or gastrointestinal effects. Reassess comfort and function along with these effects. Combining interventions that work through different mechanisms can improve relief in selected settings. The relevant outcome is how the patient recovers and functions, together with how much pain and treatment burden remain.",
+        "example": "A patient recovering after surgery needs enough analgesia to cough and walk. An analgesic plan can address inflammatory pain and reserve additional agents for severe breakthrough pain. Reassessment checks walking, pain, and alertness together."
+      },
+      {
+        "title": "Build a plan for persistent and neuropathic pain",
+        "page": 7,
+        "endPage": 9,
+        "text": "Persistent pain is often sustained by several contributors. Ongoing tissue disease, nerve injury, poor sleep, depression, reduced activity, and distress can compound one another. Start by checking for a cause that can still be corrected and by documenting activities the person has stopped doing. A functional goal such as walking to a nearby shop gives a concrete measure for reassessment as treatment changes.\n\nCertain antidepressants enhance monoamine signaling involved in descending pain control and can reduce selected neuropathic pains even in people without depression. Some anticonvulsants can lessen abnormal neural activity through other mechanisms. Choice depends on the syndrome, competing illness, adverse effects, and the response to a trial. If chronic opioid therapy is considered, review risk, expected functional gain, and how benefits and harms will be followed. An increase in numerical pain relief with worsened alertness or function may represent a poor tradeoff.",
+        "example": "A patient with chronic burning pain struggles to sleep and has stopped taking regular walks. Record walking and sleep before testing a treatment, then assess changes in those goals together with pain relief and medication adverse effects."
+      }
+    ],
+    "case": {
+      "prompt": "After a peripheral nerve injury heals, a patient feels burning pain when clothing brushes the affected skin. What term best describes the brush-evoked pain?",
+      "choices": [
+        "Hyperalgesia",
+        "Allodynia",
+        "Referred pain"
+      ],
+      "answer": 1,
+      "explanation": "A light brush is normally innocuous, so pain in response to it is allodynia. Hyperalgesia instead denotes an exaggerated response to a stimulus that is already painful. Ectopic neural activity and altered central processing can contribute to neuropathic pain.",
+      "page": 4
+    },
+    "comparison": {
+      "title": "How the pain mechanism changes the clinical interpretation",
+      "columns": [
+        "Mechanism",
+        "Typical observation",
+        "What the observation means"
+      ],
+      "rows": [
+        [
+          "Peripheral sensitization",
+          "Pressure over inflamed tissue hurts more than expected",
+          "Inflammatory mediators lower nociceptor thresholds. Tissue near an injury can become tender to ordinarily tolerable pressure."
+        ],
+        [
+          "Neuropathic pain",
+          "Burning or electrical pain, sometimes triggered by light touch in a nerve distribution",
+          "Injury to the sensory system can generate spontaneous activity or amplify the response to harmless input."
+        ],
+        [
+          "Referred pain",
+          "Pain is felt over a somatic site even though the source is visceral",
+          "Visceral and somatic inputs converge on shared spinal neurons. The perceived location can differ from the origin."
+        ],
+        [
+          "Descending modulation",
+          "The intensity of a stimulus varies with expectation, attention, or context",
+          "Brainstem pathways adjust spinal transmission, changing the experience produced by a similar peripheral signal."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can a needle prick feel sharp immediately and begin aching a moment later?",
+        "answer": "A-delta fibers have a thin myelin coat and carry the faster, relatively precise signal. Unmyelinated C fibers transmit more slowly, giving rise to the later, more diffuse component. Both signals can begin at the same injured site."
+      },
+      {
+        "prompt": "Why can an anti-inflammatory drug reduce soreness after tissue injury but have limited effect on pain from a damaged nerve?",
+        "answer": "Inflamed tissue releases prostaglandins that lower nociceptor thresholds. Reducing their synthesis can lessen that sensitization. Neuropathic pain can involve spontaneous firing from injured axons and amplified central processing, mechanisms poorly explained by local prostaglandin release alone."
+      },
+      {
+        "prompt": "How can pain be perceived in the wrong part of the body without sensory fibers switching their peripheral territories?",
+        "answer": "Sensory afferents from a viscus and a somatic territory may terminate on some of the same dorsal horn neurons. The brain receives a signal along an ascending pathway that it usually associates with the somatic territory and may infer that as the source."
+      }
+    ]
+  },
+  "15": {
+    "summary": "Distinguish myocardial ischemia and other time-sensitive causes of chest discomfort through symptom patterns, bedside assessment, ECG, and biomarkers, then match further testing to the clinical risk.",
+    "focus": [
+      "angina",
+      "acute coronary syndrome",
+      "aortic dissection",
+      "pulmonary embolism",
+      "troponin",
+      "ECG"
+    ],
+    "topics": [
+      {
+        "title": "Ischemia, injury, and infarction",
+        "text": "Most myocardial ischemia reflects an imbalance between oxygen delivery and demand. Fixed coronary obstruction often produces exertional discomfort that resolves with rest, while acute atherothrombosis can produce new, worsening, or rest symptoms. Pressure or heaviness may involve the substernum, arm, neck, jaw, or epigastrium. Dyspnea, nausea, and diaphoresis can accompany the episode. A change in cardiac troponin establishes acute myocardial injury when interpreted against the assay threshold. Infarction requires evidence that the injury is ischemic.\n\nThe distinction matters because troponin is a protein released from injured heart muscle. It shows that myocardial cells have been injured, even if the event is due to heart failure, rapid tachycardia, or another noncoronary stress. In an acute event, a rise or fall supports a change from baseline. Symptoms compatible with ischemia, evolving electrocardiographic changes, or other evidence of ischemia make infarction a more appropriate interpretation. The patient's course and the trend make the result interpretable.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient with pressure while walking uphill for several months begins having longer episodes at rest. The shift in pattern raises concern for an acute coronary syndrome even if the character of the discomfort remains familiar."
+      },
+      {
+        "title": "Urgent alternatives to acute coronary syndrome",
+        "text": "Aortic dissection may produce abrupt severe pain, sometimes with migration, pulse differences, or features of end-organ ischemia. Pulmonary embolism ranges from pleuritic pain and dyspnea to syncope and hypotension when hemodynamically significant. Pleuritic positional pain points toward pericarditis in the right context, while unilateral breath sound reduction can support pneumothorax. The initial priority in an unstable patient is to recognize a dangerous cardiopulmonary process and use examination and targeted imaging to clarify its cause.\n\nThink through the organ at risk when symptoms overlap. Dissection may interrupt blood flow into arteries branching from the aorta or involve the aortic valve, accounting for focal ischemia, a pulse deficit, or a new murmur. Pulmonary embolism can sharply increase the load on the right ventricle, which may reduce forward flow and cause hypotension. These mechanisms explain how competing emergencies can mimic coronary ischemia while demanding different imaging and treatment.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A patient has pleuritic pain and abrupt dyspnea after prolonged immobility, with unexplained tachycardia and low oxygen saturation. The timing, risk context, and respiratory features make pulmonary embolism a priority even if a cardiac biomarker is also elevated."
+      },
+      {
+        "title": "Learning from the symptom and examination",
+        "text": "Ask about onset, duration, quality, provocation, radiation, relief, and associated symptoms, then use baseline risk and the trajectory to interpret the answers. Exertional pressure relieved by rest increases concern for angina. Pain reproducible with touch or movement makes a chest wall cause more likely, while reflux and esophageal spasm can mimic ischemia. Vital signs and examination look for hypoperfusion, heart failure, asymmetric pulses, rubs, and focal respiratory findings. Individual symptoms or physical findings rarely settle the diagnosis.\n\nAn exertional trigger makes physiologic sense for myocardial ischemia when cardiac oxygen demand rises above flow capacity. Pain that varies with inspiration instead draws attention to moving pleural, pericardial, or chest wall structures. Reproduction with pressure supports musculoskeletal pain, but an incidental tender area can coexist with serious disease. A sufficiently concerning time course should therefore still guide the urgency of testing. Incorporate age and risk factors without letting any single feature substitute for the overall presentation.",
+        "page": 4,
+        "endPage": 5,
+        "example": "A familiar brief stab can reliably be reproduced by pressing a costochondral junction. New, sustained pressure with sweating occurs later at rest. The second symptom must be assessed on its own features, even if the earlier symptom had a plausible chest wall explanation."
+      },
+      {
+        "title": "ECG and cardiac biomarkers",
+        "text": "An early ECG may identify an acute coronary occlusion pattern, conduction changes, or findings suggesting pericarditis or another cause. A normal first tracing can occur with ischemia, so repeat testing has value if symptoms or suspicion persist. High-sensitivity troponin interpreted with symptom timing, serial change, and assay-specific thresholds supports decision pathways for myocardial infarction. Pulmonary embolism, heart failure, and other processes can also injure myocardium. Chest radiography can reveal pulmonary and mediastinal alternatives.\n\nDifferentiate the electrical question from the injury question. An electrocardiogram, or ECG, can show regional ischemia before enough injury has occurred to release a measurable amount of troponin. Early troponin may be low if sampling precedes detectable release. Serial values and timing help address that window. Likewise, an abnormal troponin should prompt a search for what injured the myocardium. Treat combinations of concordant findings as stronger evidence than either a tracing or a single laboratory result alone.",
+        "page": 6,
+        "endPage": 7
+      },
+      {
+        "title": "Risk-guided additional testing",
+        "text": "Integrative decision aids combine history, ECG, and biomarker information to estimate short-term risk. The questions raised by stable or outpatient symptoms differ from those raised by possible acute coronary syndrome. Exercise testing depends on ability to exercise and the interpretability of the resting ECG. Stress imaging can detect inducible abnormalities, whereas coronary CT angiography describes anatomy. When an alternative such as aortic dissection or pulmonary embolism is suspected, imaging should be directed at that diagnosis.\n\nThe information needed changes across patients. In a patient who can exercise with an interpretable baseline ECG, an exercise tracing can test for an inducible ischemic response. If the tracing would be hard to interpret, stress imaging can add information about regional perfusion or wall motion. Coronary computed tomography angiography answers an anatomic question about coronary plaque and narrowing. Stress imaging answers a functional question about the effect of exertion or pharmacologic stress. The known coronary history affects how each is used.",
+        "page": 7,
+        "endPage": 8,
+        "example": "A patient has symptoms on exertion but physical limitations prevent an adequate walking test. A pharmacologic stress imaging strategy can still test the heart's response to increased demand or altered flow."
+      }
+    ],
+    "case": {
+      "prompt": "A patient has abrupt, maximal-at-onset substernal pain, arm blood pressure asymmetry, and a new diastolic murmur. Which diagnosis best ties together the timing and bedside findings?",
+      "choices": [
+        "Acid reflux",
+        "Stable exertional angina",
+        "Acute aortic dissection"
+      ],
+      "answer": 2,
+      "explanation": "Abrupt severe pain, pulse or pressure asymmetry, and a murmur compatible with aortic regurgitation favor aortic dissection. Branch-vessel compromise and involvement of the aortic root can account for the additional signs.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Competing explanations for acute chest discomfort",
+      "columns": [
+        "Syndrome",
+        "Clues that shift the differential",
+        "Underlying explanation"
+      ],
+      "rows": [
+        [
+          "Acute coronary syndrome",
+          "New or worsening pressure, possible exertional component, nausea or sweating",
+          "A sudden reduction in coronary supply or other ischemic imbalance threatens the myocardium."
+        ],
+        [
+          "Aortic dissection",
+          "Abrupt severe onset, migrating pain, pulse asymmetry or regurgitation",
+          "Separation within the aortic wall can compromise branches or the aortic root."
+        ],
+        [
+          "Pulmonary embolism",
+          "Sudden dyspnea, pleuritic pain, hypoxemia or hemodynamic compromise",
+          "Pulmonary vascular obstruction can irritate the pleura and increase right ventricular afterload."
+        ],
+        [
+          "Pericarditis",
+          "Pleuritic or positional discomfort, sometimes a rub",
+          "Inflamed pericardial surfaces become painful with movement and contact."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can a single early normal cardiac troponin fail to settle a suspected coronary event?",
+        "answer": "Early sampling may occur before enough troponin is detectable. Interpretation depends on elapsed symptom time, assay thresholds, and change on repeat measurements, alongside the ECG and clinical findings."
+      },
+      {
+        "prompt": "How do stress imaging and coronary CT angiography answer different questions?",
+        "answer": "Stress imaging looks for consequences of impaired blood supply under stress, such as a regional perfusion or wall-motion abnormality. Coronary CT angiography depicts the coronary anatomy, including plaque and narrowing."
+      }
+    ]
+  },
+  "16": {
+    "summary": "Use the tempo, behavior, and distribution of abdominal pain to distinguish peritoneal irritation, hollow-organ obstruction, vascular disease, and extra-abdominal mimics before choosing focused investigations.",
+    "focus": [
+      "visceral pain",
+      "peritonitis",
+      "mesenteric ischemia",
+      "referred pain",
+      "abdominal wall",
+      "acute abdomen"
+    ],
+    "topics": [
+      {
+        "title": "Start with urgency and tempo",
+        "text": "The task in acute abdominal pain is to identify conditions requiring timely specific treatment. Ask how the pain began and changed, how the patient behaves during the episode, and which symptoms accompanied it. Severe pain may occur with a deceptively mild early examination in vascular disease, while frailty, immunosuppression, or altered awareness can blunt typical findings. Recurrent or chronic presentations also warrant a structured history because temporal patterns and relation to meals, stool, movement, or medications change the differential.\n\nIn a diffuse pain syndrome, localize beyond where the patient points. Early visceral signals may be vague, while focal irritation of the abdominal wall or peritoneum can develop as a process extends. Ask whether onset was sudden or progressive, whether it migrated, and which movements or processes influence it. A patient who appeared stable initially may develop more useful signs on reassessment. In an older or immunocompromised patient, subtle changes deserve attention because the inflammatory response may be muted.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient with abrupt severe pain has only mild tenderness early in the encounter. The mismatch prompts consideration of mesenteric ischemia, with examination and risk factors assessed together, rather than reassurance from the paucity of early peritoneal signs."
+      },
+      {
+        "title": "Peritoneal versus hollow-organ pain",
+        "text": "Pain from irritation of the parietal peritoneum tends to be localized and aggravated by movement, coughing, or palpation as the inflamed surface moves. Patients often keep still. Distention or obstruction of a hollow viscus tends to produce less precisely localized visceral pain, often in waves. Patients with colic may be restless and have difficulty finding a comfortable position. Evolution toward more continuous pain, focal tenderness, or systemic illness can reflect a new process, such as inflammation or ischemia, superimposed on obstruction.\n\nThe distinction comes from the structure transmitting the signal. Segmental visceral inputs do not give the brain the same precise map as the parietal lining. Distention makes hollow-organ pain more noticeable, especially when the organ contracts against an obstruction. Inflammation reaching the parietal peritoneum adds more localized somatic pain and makes movement uncomfortable. A transition in behavior over time can be revealing because it marks a change in the dominant mechanism during the same illness.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A person initially paces during waves of cramping. Several hours later pain is steady and the person lies still, guarding against movement. That evolution warrants reassessment for a complication such as local inflammation or ischemia."
+      },
+      {
+        "title": "Separate vascular, referred, and systemic mechanisms",
+        "text": "Mesenteric vascular disease belongs in the acute differential when pain severity exceeds initial abdominal signs. Referred pain reflects shared segmental pathways. Thoracic processes can present with upper abdominal pain, and diaphragmatic irritation can refer to the shoulder. Metabolic conditions such as diabetic ketoacidosis and acute porphyria can simulate intra-abdominal disease. Neurogenic processes and pain from the abdominal wall deserve consideration when the sensory distribution, local tenderness, or movement dependence are more convincing than visceral findings.\n\nThe clue to referral is a mismatch between constitutional, chest, or neurologic findings and what the abdomen shows. Pain from diaphragmatic irritation can reach the shoulder because segmental inputs overlap. A chest infection near the diaphragm can produce upper abdominal symptoms. A metabolic crisis can produce very real abdominal pain without a focal lesion for surgery. Also consider a segmental cutaneous process when the pain follows a band rather than a viscus or quadrant.",
+        "page": 2,
+        "endPage": 3,
+        "example": "An adolescent with abdominal pain, vomiting, excessive thirst, and deep rapid breathing has a pattern that warrants checking for ketoacidosis even if abdominal pathology is also under consideration."
+      },
+      {
+        "title": "History, examination, and targeted tests",
+        "text": "Document onset, duration, migration, provoking factors, vomiting, stool and urine changes, prior procedures, and relevant medications. Examine the whole patient, including the chest and abdominal wall when indicated. Choose blood and urine studies, pregnancy testing where relevant, and imaging according to the suspected mechanism. Ultrasonography can address a focused biliary question, while CT can help define many other acute intra-abdominal causes. Serial examinations can reveal evolving focal findings when the initial assessment is nondiagnostic.\n\nEach study should follow a question raised by the timeline and examination. Asking whether gallbladder stones and inflammation are present uses a different test than asking whether there is bowel obstruction, appendiceal inflammation, or an abdominal vascular lesion. Pregnancy and prior abdominal operations can change both the possible cause and the test sequence. Repeat examination remains valuable when initial testing leaves the trajectory unexplained. New localization, involuntary guarding, fever, or hemodynamic change can reorder priorities.",
+        "page": 4,
+        "endPage": 5
+      }
+    ],
+    "case": {
+      "prompt": "A patient with acute abdominal pain lies motionless, and coughing markedly worsens localized tenderness. Which mechanism best accounts for this behavior?",
+      "choices": [
+        "Irritation of the parietal peritoneum",
+        "Intermittent stretching of a hollow viscus",
+        "A metabolic trigger without peritoneal involvement"
+      ],
+      "answer": 0,
+      "explanation": "Movement transmits traction to the irritated peritoneum and worsens localized pain. In uncomplicated colic from hollow-organ obstruction, pain is commonly intermittent and the patient may be restless.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "What behavior and distribution reveal about abdominal pain",
+      "columns": [
+        "Pattern",
+        "Typical observation",
+        "Reason it matters"
+      ],
+      "rows": [
+        [
+          "Parietal irritation",
+          "Localized tenderness, avoidance of movement",
+          "Movement disturbs a pain-sensitive peritoneal surface."
+        ],
+        [
+          "Hollow-organ distention",
+          "Vague or intermittent cramping, sometimes restlessness",
+          "Stretch and contractions activate visceral afferents."
+        ],
+        [
+          "Vascular ischemia",
+          "Marked pain with initially limited tenderness",
+          "Deep tissue ischemia may precede parietal inflammation."
+        ],
+        [
+          "Referred or systemic",
+          "A chest, metabolic, or regional neurologic clue",
+          "The pain may be perceived in the abdomen while its generator lies elsewhere."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can colic and peritoneal inflammation produce opposite patterns of movement?",
+        "answer": "Colic comes in waves as a hollow organ distends or contracts, so the patient may shift in search of relief. Movement physically disturbs an inflamed peritoneal surface, making stillness more comfortable."
+      },
+      {
+        "prompt": "How can serial abdominal examinations prevent an early mistaken conclusion?",
+        "answer": "Early visceral pain or ischemia can precede focal tenderness. Tracking the exam and physiologic state can show a transition to localization, guarding, systemic signs, or instability."
+      }
+    ]
+  },
+  "17": {
+    "summary": "Classify recurrent and new-onset headaches by tempo and associated signs, recognize high-risk secondary causes, and use headache frequency and medication exposure to plan longer-term assessment.",
+    "focus": [
+      "thunderclap headache",
+      "migraine",
+      "giant cell arteritis",
+      "medication overuse",
+      "CSF pressure",
+      "papilledema"
+    ],
+    "topics": [
+      {
+        "title": "Build the first diagnostic distinction",
+        "text": "Primary headache is the disorder itself, whereas secondary headache results from another condition. The history includes time to peak, duration, recurrence, associated neurologic or systemic features, and whether a familiar pattern has changed. Pain-sensitive structures include meninges and vessels, with much cranial nociceptive input conveyed by the trigeminal system. Shared pathways help explain overlap in symptoms. For example, cranial autonomic symptoms or facial pressure can accompany migraine and require assessment of the full attack pattern before assigning a sinonasal cause.\n\nAsk for the tempo in the patient's own words. Repeated similar episodes over a long period with normal function between attacks favor a primary syndrome. A first attack reaching full intensity almost immediately, a new progressive daily pattern, or a substantial departure from prior episodes changes the diagnostic question. Migraine may produce lacrimation, nasal symptoms, and facial pressure through shared trigeminal pathways. Asking about activity sensitivity, nausea, and associated sensory changes prevents the location of discomfort from deciding the diagnosis.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient reports repeated disabling forehead pain, nausea, and light sensitivity with some nasal stuffiness. The recurrence and associated symptoms prompt consideration of migraine even though the pain is described as a sinus headache."
+      },
+      {
+        "title": "New headache and high-risk secondary causes",
+        "text": "Thunderclap onset raises concern for subarachnoid hemorrhage and other vascular disorders. A new headache with fever and meningism raises concern for meningitis. Progressive headache with focal deficits, papilledema, or other signs of raised intracranial pressure warrants investigation for structural disease. In an older adult with new headache, jaw claudication or visual symptoms suggest giant cell arteritis and give the assessment particular urgency. A painful red eye and visual disturbance can signal acute angle-closure glaucoma. Let the suspected cause guide the testing sequence.\n\nUse accompanying features to decide what is urgent. A sudden vascular presentation and fever with neck stiffness raise different questions and require different investigation. Temporal pain or scalp tenderness with jaw claudication in an older adult matters because an inflamed cranial artery can threaten vision. The eye itself may cause severe head pain when acute pressure rise produces blurred vision and a red painful eye. A normal initial neurological examination cannot rule out all of these disorders.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A 72-year-old has new head pain, jaw fatigue during chewing, and brief loss of vision in one eye. These symptoms together raise concern for giant cell arteritis and threatened ocular ischemia."
+      },
+      {
+        "title": "Recognize recurring primary headache",
+        "text": "Migraine, tension-type headache, and trigeminal autonomic cephalalgias generate recurring clinical patterns. Migraine can include sensory sensitivity and nausea, sometimes with aura. The trigeminal autonomic cephalalgias produce unilateral pain associated with ipsilateral autonomic features and differ in attack duration and frequency. Cluster headache, paroxysmal hemicrania, and SUNCT or SUNA belong in this family. Characterizing a typical attack, including its duration, cadence, behavior, and accompanying symptoms, gives more diagnostic information than pain intensity alone.\n\nCount the unmedicated attack duration when possible. A prolonged migraine may lead someone to seek a dark, quiet room. In cluster headache, severe unilateral attacks with tearing or congestion may lead to restlessness and occur in bouts. Paroxysmal hemicrania causes shorter, frequent episodes and has a characteristic response to indomethacin. Short-lasting unilateral neuralgiform headache attacks are even briefer. SUNCT and SUNA are two subtypes distinguished by the pattern of associated cranial autonomic features.",
+        "page": 3,
+        "endPage": 4,
+        "example": "Brief, frequent unilateral orbital attacks with ipsilateral tearing suggest a different primary syndrome from hours-long headache with nausea and light sensitivity. Ask how long individual attacks last from start to finish before categorizing them."
+      },
+      {
+        "title": "When headache becomes daily",
+        "text": "Determine whether the patient remembers a distinct day of onset followed by persistent headache or instead describes a gradual increase in attack frequency. New daily persistent headache calls for investigation of secondary causes. Repeated use of symptomatic medication can contribute to chronic headache in susceptible people, making a detailed inventory of agents and frequency useful. Headache diaries can document exposures, disability, and response. Long-term care often combines reduction of overused medication with an individualized preventive and acute treatment strategy.\n\nWhen someone reports headache every day, identify the day the pattern began. Clearly remembered onset followed by unremitting pain differs from the gradual chronification of a previously episodic headache. Frequent use of rescue medication can both reflect high headache frequency and contribute to sustaining it. Identify every acute drug, even combination products, and estimate days of use per month. Also look for features such as posture dependence or previous lumbar puncture that can point to a secondary headache.",
+        "page": 3,
+        "endPage": 4
+      },
+      {
+        "title": "Pressure-dependent headache and ongoing care",
+        "text": "Headache that worsens upright and improves when lying down suggests low cerebrospinal fluid pressure, often from a leak. Brain MRI with contrast may show diffuse pachymeningeal enhancement or brain sagging, though normal imaging does not exclude every case. Morning symptoms, visual changes, or papilledema can instead suggest raised intracranial pressure. A typical stable primary headache can often be treated in primary care, with referral for diagnostic uncertainty, abnormal examinations, or persistent disability despite appropriate care.\n\nIn a low-pressure syndrome, cerebrospinal fluid volume can fall after a spontaneous or procedural leak. Being upright may increase traction on pain-sensitive structures and change the timing of pain. Another patient describes head pain and transient visual dimming with optic disc swelling. That combination instead raises concern for elevated intracranial pressure and possible visual harm. Both presentations illustrate how accompanying visual or positional features can matter more than the location or severity of the head pain.",
+        "page": 4,
+        "endPage": 5,
+        "example": "New daily pain begins after a lumbar puncture, gradually intensifies while the patient remains upright, and improves on lying flat. The positional change supports a cerebrospinal fluid leak mechanism."
+      }
+    ],
+    "case": {
+      "prompt": "A patient recalls that a new headache peaked within seconds. The neurologic examination is currently normal. Which feature drives the urgent secondary-headache assessment?",
+      "choices": [
+        "The absence of a focal deficit",
+        "Pain reaching maximal intensity almost immediately",
+        "The reported severity on its own"
+      ],
+      "answer": 1,
+      "explanation": "The near-instantaneous peak defines the thunderclap pattern. Subarachnoid hemorrhage and other secondary vascular causes can present this way even with a normal initial neurologic examination.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Timing clues that orient the headache workup",
+      "columns": [
+        "Pattern",
+        "Characteristic timeline",
+        "How to use it"
+      ],
+      "rows": [
+        [
+          "Thunderclap",
+          "Reaches maximum almost immediately",
+          "Evaluate time-sensitive secondary causes, especially vascular disorders."
+        ],
+        [
+          "Migraine",
+          "Repeated attacks with a sustained phase and recognizable associated symptoms",
+          "The combination of attack duration, nausea, and sensory sensitivity helps distinguish it from other recurrent disorders."
+        ],
+        [
+          "Cluster and related syndromes",
+          "Repeated highly stereotyped unilateral attacks with cranial autonomic features",
+          "Individual attack duration and frequency help distinguish closely related conditions."
+        ],
+        [
+          "Low cerebrospinal fluid pressure",
+          "Often worse upright and less severe recumbent",
+          "Ask about spinal procedures and consider the possibility of a spontaneous leak."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does time to maximal intensity carry more urgency than numerical pain severity?",
+        "answer": "A vascular event such as subarachnoid hemorrhage can cause a sudden, near-instantaneous peak. Severe primary migraine can also produce a high pain score, so the timing supplies a clue the score cannot."
+      },
+      {
+        "prompt": "How can frequent acute medication use complicate someone’s migraine history?",
+        "answer": "Many patients increase rescue medication as attacks become more frequent. Repeated exposure to some agents can also help perpetuate chronic headache, so medication timing and number of days used belong beside the attack diary."
+      }
+    ]
+  },
+  "18": {
+    "summary": "Classify low back pain by pain mechanism and neurologic pattern, recognize features that change urgency, and connect imaging and treatment decisions to findings rather than incidental degeneration.",
+    "focus": [
+      "mechanical low back pain",
+      "radicular pain",
+      "radiculopathy",
+      "neurogenic claudication",
+      "cauda equina",
+      "nociplastic pain"
+    ],
+    "topics": [
+      {
+        "title": "Identify the dominant pain mechanism",
+        "text": "Nociceptive pain arises when pain-sensitive tissues such as muscles, facet joints, discs, or vertebral structures are activated. Neuropathic pain requires a lesion or disease of the somatosensory system. Nociplastic pain reflects altered nociceptive processing. These mechanisms can coexist. Radicular pain can occur without objective deficit, whereas radiculopathy implies demonstrable root dysfunction such as altered strength, sensation, or reflexes. The distinction affects what the history, examination, and electrodiagnostic studies can establish.\n\nThis distinction protects against equating every radiating leg symptom with a damaged root. Nociceptive pain can spread through referred pathways and may accompany movement that loads a symptomatic joint or disc. A root-level process becomes more convincing if pain is coupled with weakness, sensory change, or a reflex abnormality in a compatible pattern. Nociplastic pain can coexist with structural abnormalities, especially when chronic symptoms are widespread or disproportionate, which is one reason a single image cannot classify the pain mechanism.",
+        "page": 1,
+        "endPage": 3,
+        "example": "Pain travels from the back to the buttock and thigh without root-level weakness or reflex change. The distribution may represent referred nociceptive pain. New weakness of ankle dorsiflexion would change the suspicion for root dysfunction."
+      },
+      {
+        "title": "Distinguish mechanical pain and root syndromes",
+        "text": "Mechanical pain commonly changes with posture, activity, or specific lumbar movements, and can refer to the leg without nerve-root injury. Disc herniation and stenosis are common causes of radicular presentations. Leg symptoms precipitated by standing or walking and relieved by sitting or flexion support neurogenic claudication. Assess motor power, reflexes, and sensation by root level. A straight-leg raise can support lower lumbar or sacral root involvement, while a femoral stretch can help assess upper lumbar roots.\n\nA lumbar disc lesion may bring nerve-root tissue under inflammation and compression, especially with certain movements. In contrast, narrowing of the canal can make symptoms depend on the position and duration of walking. Flexion tends to widen the lumbar canal, explaining why leaning forward or sitting can ease neurogenic claudication. Vascular claudication remains a consideration because blood-flow limitations can also produce activity-related symptoms. Evaluate the relationship to posture and recovery, alongside pulses and neurologic signs.",
+        "page": 2,
+        "endPage": 4,
+        "example": "Two people report leg discomfort after walking. One feels better almost immediately upon sitting forward while the other improves after simply stopping and standing. The first pattern provides stronger support for a positional canal mechanism."
+      },
+      {
+        "title": "Recognize diagnoses that change the clock",
+        "text": "Review risk factors for malignancy, infection, fracture, and severe neurologic compromise. New bladder dysfunction, saddle sensory loss, or progressive weakness can signal cauda equina compression and warrants rapid assessment. Cancer history, immunosuppression, major trauma, and systemic signs are contextual clues. Many individual warning symptoms have limited specificity. Combinations of risk, evolution, and examination findings are more useful than reflexively ordering imaging for every report of severe pain. MRI can evaluate suspected compression and serious soft-tissue pathology.\n\nCauda equina means the bundle of lumbar and sacral roots below the spinal cord. A large lesion compressing several roots may disturb perineal sensation and bladder function, with or without severe weakness. Evaluate those symptoms actively in a concerning presentation because they may appear as difficulty initiating urination or altered awareness of bladder filling. Clinical context also shifts the significance of persistent focal pain, such as new constant pain with a history of malignancy or systemic infection.",
+        "page": 4,
+        "endPage": 5,
+        "example": "New focal back pain and difficulty urinating are accompanied by altered perineal sensation. The combined findings directly involve multiple sacral functions and raise concern for cauda equina compression."
+      },
+      {
+        "title": "Use tests with a clinical question",
+        "text": "Degenerative findings are common in people without symptoms. Imaging is most helpful when it addresses suspected serious disease, progressive neurologic findings, or management planning for a concordant lesion. Radiographs, CT, and MRI answer different questions about alignment, bone, and neural or soft-tissue structures. Electrodiagnostic testing may help distinguish root dysfunction from peripheral neuropathy when the pattern is uncertain. The usefulness of any abnormal result depends on agreement between the symptomatic level, examination, and the test.\n\nCommon age-associated changes such as disc bulging and facet degeneration often coexist with unrelated pain. The practical check is concordance. Ask whether the imaged structure accounts for the symptomatic side, level, exam findings, and tempo. Imaging is particularly valuable when a serious lesion is plausible or when choice of a targeted procedure depends on anatomy. Electrodiagnostic testing can provide complementary physiologic evidence if two lesions could explain similar symptoms, such as a root problem and a peripheral mononeuropathy.",
+        "page": 5,
+        "endPage": 9
+      },
+      {
+        "title": "Plan treatment around function and phenotype",
+        "text": "For persistent mechanical pain, active rehabilitation, exercise, and multimodal care address disability and its physical, psychological, and social drivers. Pharmacologic choices balance modest benefits against harms and depend on mechanism and comorbidities. Interventions such as medial branch procedures or epidural injections address selected phenotypes and have limited scopes of benefit. Surgery is considered when clinical findings and imaging identify a plausible target, especially with significant neurologic deterioration or persistent disabling radicular symptoms.\n\nPatients with similar pain scores can have different limitations. One aims to return to ordinary activity, while another cannot walk far because standing provokes leg symptoms. Activity, rehabilitation, and psychological strategies address function and fear of movement in many persistent presentations. An injection or a decompression may have a more specific place when findings indicate a particular pain generator or compression syndrome. Revisit the working mechanism when an otherwise appropriate intervention changes sensory intensity but leaves the patient's important limitation untouched.",
+        "page": 9,
+        "endPage": 11,
+        "example": "A patient with persistent axial pain wants to resume routine household tasks. Track task tolerance during a structured activity plan. A visible abnormality on a scan is less informative for that goal if the exam and disability do not match the scanned level."
+      },
+      {
+        "title": "Use provocation and relief to interpret common mechanical sources",
+        "page": 2,
+        "endPage": 5,
+        "text": "A structured examination asks which activities load symptomatic structures and whether symptoms centralize or spread during repeated movement. Facet, sacroiliac, disc, and myofascial structures can each contribute to axial pain, and routine symptoms often overlap. A maneuver usually tests a hypothesis rather than proving a single tissue source. For example, combined sacroiliac provocation tests can be more informative than isolated tenderness, while a positive straight-leg raise requires reproduction of the familiar leg symptoms rather than ordinary stretch discomfort.\n\nUse the examination to determine whether mechanical movement reproduces the usual pain, then compare it with neurologic testing. This approach preserves the distinction between functional limitation, referred pain, and nerve-root impairment. It also identifies situations where a targeted treatment might be plausible, particularly if the provoked pattern reproduces a consistent symptom and other findings support the same localization.",
+        "example": "A straight-leg raise produces symmetric posterior thigh stretching. Raising the symptomatic leg farther then reproduces the person's familiar distal radiating pain. The second response is more informative for a root hypothesis."
+      }
+    ],
+    "case": {
+      "prompt": "An older adult develops bilateral leg heaviness after standing or walking, relieved by sitting or leaning over a shopping cart. Which pattern best fits?",
+      "choices": [
+        "Facet pain without neurologic symptoms",
+        "Vascular claudication",
+        "Neurogenic claudication from lumbar spinal stenosis"
+      ],
+      "answer": 2,
+      "explanation": "Lumbar extension narrows the canal and can provoke leg symptoms. Relief with sitting or lumbar flexion supports neurogenic claudication. Distinguishing it from vascular disease still requires assessment of pulses and the broader history.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Mechanical symptoms, leg pain, and root dysfunction",
+      "columns": [
+        "Syndrome",
+        "Clinical features",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "Axial or referred mechanical pain",
+          "Pain changes with position or loading, sometimes spreads to leg without focal deficit",
+          "Movement-sensitive lumbar structures can generate local and referred nociception."
+        ],
+        [
+          "Radicular pain",
+          "Radiation into a compatible leg territory, sometimes shooting or electric",
+          "A root is irritated and can produce pain even with preserved strength and reflexes."
+        ],
+        [
+          "Radiculopathy",
+          "Objective weakness, reflex change, or sensory loss at a root level",
+          "Tests demonstrate impaired root function and help define the level."
+        ],
+        [
+          "Neurogenic claudication",
+          "Leg symptoms with standing or walking, relieved by sitting or flexion",
+          "Posture changes canal dimensions and can modify nerve compression."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "How can someone have radicular pain without radiculopathy?",
+        "answer": "An irritated root can generate pain without measurable loss of motor, sensory, or reflex function. Radiculopathy specifically describes such functional impairment."
+      },
+      {
+        "prompt": "Why should a lumbar MRI abnormality match the symptomatic level before it guides targeted treatment?",
+        "answer": "Degenerative changes frequently occur in asymptomatic people. Agreement between the abnormality, side, level, and objective examination makes it more plausible that the imaged lesion causes the problem."
+      }
+    ]
+  },
+  "19": {
+    "summary": "Localize neck pain to axial structures, a nerve root, the cord, or a nearby mimic, and recognize when trauma, infection, vascular disease, or malignancy changes evaluation.",
+    "focus": [
+      "cervical radiculopathy",
+      "cervical myelopathy",
+      "Spurling",
+      "neck pain",
+      "thoracic outlet",
+      "brachial plexus"
+    ],
+    "topics": [
+      {
+        "title": "Read the distribution and neurologic examination",
+        "text": "Axial neck pain can spread toward the occiput or shoulder, whereas cervical radiculopathy may follow a root distribution and produce weakness or reflex loss. Cervical roots have overlapping territories, so look for a cluster of findings rather than one dermatome alone. For example, altered sensation over the lateral forearm and thumb can support a C6 root hypothesis, especially with matching strength and reflex findings.\n\nExamine range of motion, focal tenderness, strength, sensation, reflexes, and gait. Cervical myelopathy can first appear as difficulty with hand dexterity or impaired tandem walking. Hyperreflexia and long-tract signs make cord involvement more concerning. Shoulder disease can cause upper arm pain while leaving tendon reflexes and root-pattern strength intact. Test the shoulder and peripheral nerves when pain or weakness does not fit a single root. Assess for cord disease if arm symptoms coexist with new problems in the legs.",
+        "page": 1,
+        "endPage": 2,
+        "example": "Shoulder-region pain is the initial complaint. Hand clumsiness and a new unsteady tandem gait raise a second and more important question about the cord, even if shoulder motion also produces local discomfort."
+      },
+      {
+        "title": "Understand degenerative compression",
+        "text": "Disc degeneration, osteophytes, and narrowing of the neural foramina can impede a nerve root. Changes that narrow the central canal can affect the spinal cord instead. Radiculopathy and myelopathy may coexist, producing a combination of segmental and long-tract signs. MRI can show disc, cord, and other soft-tissue abnormalities, but degenerative findings also occur in asymptomatic people. Interpret the imaged level against the patient's symptoms and examination, and consider electrodiagnostic testing when localization remains uncertain.\n\nThe effect of compression depends on location. An osteophyte projecting toward an intervertebral foramen affects the exiting nerve more directly. Central canal compromise places the cord at risk, even if arm pain is modest. Magnetic resonance imaging shows these compartments and soft tissue better than a simple radiograph. When a patient has a consistent deficit but the scan shows several degenerative levels, the distribution of power, reflexes, and sensation can help identify the relevant level.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient has asymmetric arm weakness in one muscle group and brisk leg reflexes. A root lesion could explain the arm finding, but cord involvement or combined root and cord disease would better account for both."
+      },
+      {
+        "title": "Consider infection, cancer, and vascular disease",
+        "text": "A new or progressive syndrome with systemic symptoms, cancer history, neurologic impairment, or relevant exposures deserves evaluation beyond common muscle and joint causes. Metastatic disease can involve vertebrae and epidural structures, and infections can involve discs, bone, or adjacent space. Severe sudden neck pain with cranial or focal neurologic symptoms raises concern for a vascular cause. Meningitis, inflammatory disease, and congenital or metabolic disorders enter the differential when systemic features or the examination provide clues.\n\nSome neck disorders matter because the anatomical region is crowded. Infection in an epidural or disc space can compress the cord, and a vertebral metastasis can weaken supporting bone before extending into the canal. Arterial dissection may first present as neck or head pain before signs of ischemia appear. Seek history elements that restore the connection: fever and recent infection, known malignancy, or suddenly severe pain with a neurologic change. Their absence early in an illness does not guarantee an uncomplicated muscle strain.",
+        "page": 2,
+        "endPage": 4
+      },
+      {
+        "title": "Bring mechanism and management together",
+        "text": "After excluding serious pathology, uncomplicated mechanical neck pain can often begin with conservative treatment and review of recovery. Persistent or progressive neurologic deficits require reassessment for root or cord compromise. Acute trauma raises a separate question of cervical stability and may need imaging. Pain perceived in the shoulder or arm can arise from the shoulder girdle, brachial plexus, peripheral nerves, or thoracic outlet. The distribution of weakness, sensory loss, and provoking movements helps separate those syndromes from a cervical spine lesion.\n\nThe management question follows the localization. In uncomplicated pain a measured return to activity and symptom control may be suitable, with reassessment if new neurologic issues develop. Significant trauma requires consideration of fracture and stability before moving the neck for provocative testing. For arm symptoms that span several roots or fall outside a single distribution, assess the brachial plexus and peripheral nerves. Thoracic outlet syndromes are considered when the compatible nerve or vascular symptoms vary with arm position.",
+        "page": 4,
+        "endPage": 5,
+        "example": "Arm discomfort appears primarily with overhead activity and does not match a single root pattern. Test shoulder function and look for positional plexus or vascular findings before attributing the symptoms to an incidental cervical disc abnormality."
+      }
+    ],
+    "case": {
+      "prompt": "A patient with chronic neck pain has new buttoning difficulty, a wide-based gait, and brisk knee reflexes. Which localization best explains the combined findings?",
+      "choices": [
+        "Cervical spinal cord",
+        "Isolated cervical nerve root",
+        "Shoulder rotator cuff"
+      ],
+      "answer": 0,
+      "explanation": "Hand clumsiness and gait impairment together with brisk leg reflexes suggest cervical myelopathy. An isolated root lesion can explain segmental arm findings but leaves the leg long-tract signs unexplained.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Localizing neck and arm symptoms",
+      "columns": [
+        "Likely source",
+        "Features",
+        "What the findings imply"
+      ],
+      "rows": [
+        [
+          "Axial cervical structures",
+          "Pain centers on the neck or shoulder girdle and may be movement related",
+          "Muscle, disc, or joint input can refer without root or cord dysfunction."
+        ],
+        [
+          "Cervical root",
+          "Arm pain with concordant weakness, sensory change, or reflex loss",
+          "The affected root distribution helps choose relevant imaging findings."
+        ],
+        [
+          "Cervical cord",
+          "Hand clumsiness, gait change, hyperreflexia, or other long-tract signs",
+          "Cord compression can affect distant limbs even when pain is mainly cervical."
+        ],
+        [
+          "Shoulder or plexus",
+          "Provoked by shoulder motion or distribution spanning roots and peripheral nerves",
+          "Examination outside the cervical spine helps identify the generator."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can hand dexterity loss and brisk lower-limb reflexes come from the same cervical lesion?",
+        "answer": "The cervical spinal cord contains pathways that regulate hand use and descending motor fibers to the legs. A lesion at that level can affect both, while an isolated cervical root has no direct effect on leg reflexes."
+      },
+      {
+        "prompt": "How can anatomy distinguish cervical foraminal stenosis from central canal stenosis at the same level?",
+        "answer": "A foramen is the exit path for a spinal nerve root. The central canal contains the cord. Narrowing in those locations therefore threatens different neural structures and produces different exam patterns."
+      }
+    ]
+  },
+  "20": {
+    "summary": "Trace fever from thermoregulatory set point to cytokine signaling, distinguish it from heat accumulation, and use clinical context to interpret temperature measurements, fever patterns, and treatment choices.",
+    "focus": [
+      "fever",
+      "hyperthermia",
+      "pyrogen",
+      "PGE2",
+      "hypothalamus",
+      "antipyretics"
+    ],
+    "topics": [
+      {
+        "title": "Interpreting a body temperature",
+        "text": "The hypothalamus integrates information from peripheral temperature sensors and the blood perfusing it. The body balances metabolic heat production against heat loss. Normal temperature varies with the time of day, measurement site, and individual physiology, so a recorded value needs context. During the rise to a higher set point, the patient may feel cold and shiver despite an increasing core temperature. When the set point falls again, vasodilation and sweating help dissipate heat.\n\nCore temperature normally falls toward early morning and rises later in the day. A measurement from one body site may differ from another, so comparison requires a consistent method. These variations are especially relevant when the complaint is a borderline elevation or intermittent fever. Ask what device and site were used and record timing and associated symptoms. Chills before a documented temperature rise fit the response to an actively rising hypothalamic target.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A person records slightly different readings in the morning and evening without feeling unwell. Before interpreting them as a cyclic illness, compare the measurement sites and recognize that body temperature has a daily rhythm."
+      },
+      {
+        "title": "Pyrogens and the febrile set point",
+        "text": "Exogenous and endogenous stimuli can initiate fever through cytokines including interleukin-1, interleukin-6, and tumor necrosis factor. These mediators stimulate the synthesis of prostaglandin E2 in or near the hypothalamic vasculature. Its action on central thermoregulatory pathways can raise the set point and recruit behaviors and autonomic responses that conserve or generate heat. Cytokines can also be produced within the central nervous system. Fever can accompany infection, sterile inflammation, or neoplasia.\n\nProstaglandin E2 turns a systemic inflammatory signal into a change in central thermoregulation. As the target rises above the current core temperature, vasoconstriction and shivering become appropriate to the regulator even while temperature is rising. As cytokine signaling abates or an antipyretic interrupts prostaglandin production, the target falls. Skin blood flow and sweating then increase. The same patient can therefore feel chilled before later becoming flushed and sweaty.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient shivers as temperature rises early in an illness, then sweats after the fever resolves. In the first phase heat is conserved and produced to reach a new set point. In the second it is released."
+      },
+      {
+        "title": "Fever, hyperpyrexia, and hyperthermia",
+        "text": "Hyperpyrexia describes unusually high fever. In hyperthermia, by contrast, the hypothalamic set point remains unchanged and heat accumulates faster than it can be lost. Recent strenuous exertion in a hot environment, anesthetic exposure, or drugs that disrupt thermoregulation can direct attention to particular hyperthermic syndromes. Severe infection can also produce a rapid and dramatic rise in temperature. Interpret the exposure history and associated findings, since the temperature value alone may not separate the mechanisms.\n\nProstaglandin blockade can lower a raised febrile target, while it leaves an unchanged target unchanged in hyperthermia. A person who collapses during heat exposure may also be confused or hemodynamically unstable. Evaluate the circumstances and act on the danger of heat accumulation. Severe infection can overlap in temperature and hemodynamic findings, so evaluate competing causes from the clinical context rather than treating a very high temperature as diagnostic on its own.",
+        "page": 2,
+        "endPage": 3,
+        "example": "After strenuous outdoor activity, a runner becomes confused and severely overheated. The exposure and activity explain excessive heat load. Waiting for an antipyretic response would fail to address the likely mechanism."
+      },
+      {
+        "title": "Use context to investigate and manage fever",
+        "text": "Review exposure, travel, medication and immune status, then look for focal signs to guide tests and cultures. Fever patterns can provide clues but have limited specificity. Anticytokine treatment can blunt fever and related markers despite significant infection. Decisions about treating fever take account of discomfort and the physiologic cost of increasing temperature. Conventional antipyretics act by reducing prostaglandin production and have characteristic adverse effects. Hyperthermia requires measures that address heat accumulation and its cause.\n\nLocalizing symptoms carry more diagnostic information than a temperature curve in many patients. Examine for evidence of a source, consider new drugs or procedures, and use the immune status to judge how reassuring absence of fever is. Anticytokine drugs can interrupt a pathway used to generate fever, so a person receiving one may need evaluation despite little temperature elevation. Antipyretic treatment decisions also depend on physiologic stress because fever increases metabolic demands.",
+        "page": 3,
+        "endPage": 5
+      }
+    ],
+    "case": {
+      "prompt": "A runner collapses confused after strenuous exercise in hot weather with a markedly elevated core temperature. Which mechanism best explains the suspected thermal syndrome?",
+      "choices": [
+        "Hypothalamic set-point elevation driven by PGE2",
+        "Heat production exceeding heat loss at an unchanged set point",
+        "Shivering as the set point returns to normal"
+      ],
+      "answer": 1,
+      "explanation": "Exertional heat stroke results when heat production and environmental load exceed dissipation. Antipyretics target set-point mechanisms and do not correct this mismatch in heat balance.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Set point and heat exchange",
+      "columns": [
+        "State",
+        "Thermoregulatory change",
+        "Bedside implication"
+      ],
+      "rows": [
+        [
+          "Early fever",
+          "The hypothalamic target rises above current core temperature",
+          "Chills and vasoconstriction conserve or generate heat."
+        ],
+        [
+          "Defervescence",
+          "The target falls back toward baseline",
+          "Sweating and skin vasodilation help shed excess heat."
+        ],
+        [
+          "Hyperthermia",
+          "The target stays stable while heat production or exposure exceeds heat loss",
+          "Antipyretics do not correct the heat mismatch."
+        ],
+        [
+          "Hyperpyrexia",
+          "Fever reaches an unusually high temperature",
+          "Extreme temperature alone does not establish a heat-exposure mechanism."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "How can a patient be cold and shivering while measured temperature rises?",
+        "answer": "Fever raises the hypothalamic target. Until temperature reaches that target, the person responds as if too cold, with vasoconstriction and shivering even while core temperature rises."
+      },
+      {
+        "prompt": "Why can suppression of fever after cytokine blockade make an infection harder to detect?",
+        "answer": "Cytokines drive part of the inflammatory signaling that raises the temperature set point. Blocking the pathway can reduce the fever signal despite infection, so assessment must account for other symptoms and signs."
+      }
+    ]
+  },
+  "21": {
+    "summary": "Read febrile eruptions by primary lesion, distribution, timing, and exposure, then use the pattern to prioritize urgent purpuric and desquamative syndromes alongside common exanthems and drug reactions.",
+    "focus": [
+      "febrile exanthem",
+      "petechiae",
+      "purpura",
+      "eschar",
+      "toxic shock",
+      "maculopapular eruption"
+    ],
+    "topics": [
+      {
+        "title": "Describe the eruption before naming it",
+        "text": "Identify the primary lesion: macule, papule, plaque, wheal, vesicle, bulla, pustule, nodule, petechia, or purpura. Document the distribution, direction of spread, time relationship to fever, and involvement of mucosa, palms, or soles. A patient's vaccine history, medications, travel, exposures, and immune status help interpret otherwise similar eruptions. Whether lesions blanch, migrate, are tender, or occur in different stages of development can narrow the possibilities. Look for immediately concerning systemic findings at the same time.\n\nDescribe a few representative lesions before looking for diagnostic labels. Pressing a red patch can help distinguish superficial vasodilation, which often blanches, from blood that has already leaked into skin, which produces a nonblanching lesion. A lesion can change character over time, so document what appeared first and how it spread. Mucosal involvement, toxicity, hypotension, or rapid progression can put a syndrome in a more urgent category than its initial morphology suggested.",
+        "page": 1,
+        "endPage": 2,
+        "example": "Several red lesions appear similar at first glance. One fades with pressure while others remain visible as nonblanching dots. The nonblanching lesions support petechiae and warrant a different assessment from simple erythema."
+      },
+      {
+        "title": "Centrally distributed and peripheral patterns",
+        "text": "Centrally distributed maculopapular eruptions commonly include viral exanthems and drug eruptions, but the category also encompasses other infectious and inflammatory conditions. Rash evolution and associated features carry more information than the word maculopapular. Consider timing of new medication and look for enanthem or a characteristic direction of spread. Peripheral eruptions prioritize different diagnoses. For example, the relationship between fever, distal lesions, and centripetal spread may be important when assessing spotted fever illness, while tender oral and acral lesions suggest hand-foot-and-mouth disease.\n\nA febrile maculopapular rash with well-defined progression carries different information from scattered lesions after a medication change. For instance, cough, coryza, conjunctival symptoms, and a spreading rash support consideration of measles in a susceptible host. A patient with relevant tick exposure and fever can have early illness before a full distal eruption appears. Use chronology and exposure to decide which absent features are genuinely reassuring.",
+        "page": 1,
+        "endPage": 10,
+        "example": "Fever and respiratory symptoms come before a rash that begins on the face and extends downward. Check immunization and exposure before assigning a drug eruption solely because an antipyretic was started during the illness."
+      },
+      {
+        "title": "Confluent erythema and desquamation",
+        "text": "A diffuse erythematous eruption can accompany toxin-mediated disease. In toxic shock syndromes, systemic instability and organ involvement can be more consequential than the early skin findings, and desquamation may occur later. Scarlet fever may have a fine, rough-textured eruption with associated pharyngeal findings. Tender erythema with superficial skin cleavage suggests staphylococcal scalded skin syndrome in a fitting host. Compare mucosal changes, hemodynamic findings, likely infection source, and whether the epidermis detaches before settling on a syndrome.\n\nIn a toxin-mediated pattern the cutaneous response may be widespread because the toxin acts beyond the immediate source. Skin peeling can become prominent during recovery, after circulatory problems and other organ signs already demanded attention. Distinguish diffuse erythema with shock from pharyngeal infection with a classic rough rash. Marked skin tenderness, mucosal changes, or epidermal separation require careful comparison because inflammatory drug reactions and toxin-mediated conditions can overlap in appearance.",
+        "page": 10,
+        "endPage": 11,
+        "example": "A febrile patient has diffuse erythema, low blood pressure, and signs of involvement in multiple organs. The systemic findings make a toxic shock syndrome concerning even before desquamation has developed."
+      },
+      {
+        "title": "Vesicles, pustules, wheals, and nodules",
+        "text": "Grouped vesicles favor herpes simplex, whereas varicella classically produces crops of lesions at multiple stages. Other vesiculopustular patterns require attention to distribution, exposures, stage, and associated lymphadenopathy or arthralgia. Wheals are typically transient at any single location. A lesion that persists, is painful, or leaves discoloration shifts consideration toward alternative processes such as urticarial vasculitis. Tender subcutaneous nodules may represent erythema nodosum, a reaction pattern whose causes include infection, inflammatory disease, and medications.\n\nFor vesicles, determine whether lesions arrived in one crop or keep appearing, whether they are grouped or widely scattered, and whether pain or pruritus predominates. For wheals, ask how long the same lesion persists rather than how long the entire illness has lasted. Repeated fleeting wheals can continue for days while individual lesions still resolve quickly. Deep tender nodules indicate a different compartment of inflammation and shift evaluation toward an underlying trigger.",
+        "page": 11,
+        "endPage": 12
+      },
+      {
+        "title": "Recognize dangerous purpura and eschars",
+        "text": "Nonblanching petechiae or purpura with fever and toxicity can accompany invasive infection and coagulation abnormalities. A rapidly evolving purpuric eruption deserves urgent evaluation, particularly when shock or altered mental status is present. Purpura also occurs in vasculitic and other noninfectious disorders, so assess the overall clinical state and lesion morphology. An ulcer or eschar can point to an inoculation site or a localized cutaneous process. Pair its appearance and location with exposure history and systemic findings.\n\nPurpura results from blood leaking into tissue. In rapidly progressive infection it may reflect vascular injury and disturbed coagulation, and can enlarge as circulation deteriorates. Eschars instead denote areas of necrosis, often in a distinct lesion worth inspecting for a possible entry site. Distribution and associated lymph nodes or systemic symptoms guide the exposure history. Unrelated organisms and noninfectious processes can produce similar morphology, so interpret it in context.",
+        "page": 12,
+        "endPage": 13,
+        "example": "A patient with fever after travel has a solitary dark crust with an inflamed rim. Check for regional nodes and ask about arthropods, animals, and specific activities. The lesion can suggest an inoculation site."
+      }
+    ],
+    "case": {
+      "prompt": "A febrile patient becomes hypotensive while a petechial eruption rapidly becomes confluent and purpuric. What is the most important interpretation of the evolution?",
+      "choices": [
+        "A typical uncomplicated viral exanthem",
+        "Erythema nodosum from a recent infection",
+        "Possible invasive infection with a purpuric emergency"
+      ],
+      "answer": 2,
+      "explanation": "A rapidly progressive nonblanching eruption with shock is a high-risk pattern that can occur in fulminant meningococcemia or another invasive infection. The combination is more important for urgency than identifying a single pathogen from morphology alone.",
+      "page": 12
+    },
+    "comparison": {
+      "title": "Morphology changes which clues matter most",
+      "columns": [
+        "Primary pattern",
+        "Check next",
+        "Why"
+      ],
+      "rows": [
+        [
+          "Macules and papules",
+          "Spread, medication timeline, enanthem, and prodrome",
+          "Viral and drug exanthems may differ more in chronology and associated signs than in morphology."
+        ],
+        [
+          "Diffuse erythema",
+          "Stability, source, mucosal changes, and later peeling",
+          "Toxin-mediated illnesses can cause systemic compromise before desquamation."
+        ],
+        [
+          "Vesicles or pustules",
+          "Grouping, crops, site, and stage",
+          "Evolution and distribution help separate similar fluid-filled lesions."
+        ],
+        [
+          "Purpura or eschars",
+          "Blanching, progression, localized necrosis, and exposure",
+          "Progressive purpura with shock raises urgent concern. An eschar may help locate inoculation."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why ask how long one wheal lasts instead of how many days the rash has been present?",
+        "answer": "Ordinary wheals can appear in repeated crops over several days, but a given wheal is transient. A fixed lesion that hurts, persists, or leaves discoloration suggests a different process."
+      },
+      {
+        "prompt": "How can blanching and systemic status together change the urgency of a red rash?",
+        "answer": "Nonblanching lesions can indicate extravasated blood. Rapidly increasing purpura in someone with hypotension or toxicity can signify invasive infection or disordered coagulation and requires urgent evaluation."
+      }
+    ]
+  },
+  "22": {
+    "summary": "Apply the chapter's definition of fever of unknown origin, use repeated assessment to find potentially diagnostic clues, and sequence imaging, targeted tests, and observation around those findings.",
+    "focus": [
+      "FUO",
+      "IUO",
+      "potentially diagnostic clues",
+      "FDG PET CT",
+      "occult infection",
+      "recurrent fever"
+    ],
+    "topics": [
+      {
+        "title": "Define the population before comparing causes",
+        "text": "The chapter defines classic adult fever of unknown origin by temperature at least 38.3°C on at least two occasions, illness lasting at least three weeks, no known immunocompromise, and uncertainty after a defined baseline workup. The protocol includes clinical assessment, inflammatory markers, hematology and chemistry testing, cultures, chest radiography, abdominal ultrasound, and tuberculosis screening. Inflammation of unknown origin applies a similar framework to persistent inflammatory marker elevation in an afebrile patient. Geography, referral pattern, and case definition influence reported cause distributions.\n\nThe minimum evaluation distinguishes a persistent unexplained syndrome from a short self-limited illness or a fever whose cause might be found by routine workup. It also makes research cohorts more comparable. A patient with compromised immunity can require a faster and different investigation because the causes and consequences of infection differ. Record actual temperatures and antipyretic exposure. Review which baseline investigations have been completed rather than equating several visits with a completed evaluation.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient reports episodes for a month but has had no documented qualifying temperature, cultures, or chest imaging. The history deserves evaluation, but a month of symptoms alone does not meet the chapter’s FUO criteria."
+      },
+      {
+        "title": "Keep a structured differential",
+        "text": "Major groups include infection, noninfectious inflammatory disease, neoplasia, miscellaneous disorders, and undiagnosed illness. Consider common conditions with unusual presentations before reaching for rare explanations. The relevant infections depend on exposures and host factors, and may be localized or systemic. Inflammatory conditions include vasculitides and autoinflammatory disorders. Malignancies such as lymphoma can produce constitutional symptoms without an early localizing finding. Recurrent episodes and associated signs also raise possibilities such as drug fever, periodic fever syndromes, and disorders of thermoregulation.\n\nThe differential evolves as exposure, examination, and laboratory information accumulate. Fever without a clear source may stem from infection in a deep focus, inflammatory disease that initially lacks a classic feature, or a malignancy first visible through constitutional changes. Cluster possibilities by mechanism, then ask what could distinguish them. Describe recurrent symptom-free intervals precisely. Also review medication use and whether measured elevations are consistent with the reported course.",
+        "page": 1,
+        "endPage": 3
+      },
+      {
+        "title": "Search for potentially diagnostic clues",
+        "text": "A potentially diagnostic clue is a localizing symptom, sign, or abnormality that directs the investigation. Reconfirm reported temperatures, reconstruct their chronology, and repeatedly review medication, travel, exposures, and symptoms. Reexamine for evolving lymph nodes, skin lesions, joint findings, and organ enlargement. Even compelling clues can prove misleading, so look for converging evidence before selecting a specific test or biopsy. If a medication is a plausible cause, reassess its need and consider supervised withdrawal when feasible.\n\nAn isolated clue generates hypotheses. An enlarging node may reflect infection, tumor, or an inflammatory process. Confirm that it persists, characterize its distribution, and look for other findings before choosing an investigation. Repeat the examination because an earlier visit may precede the appearance of a localizing sign. This approach is often more useful than adding many nonspecific blood tests when the initial evaluation is already extensive.",
+        "page": 4,
+        "endPage": 5,
+        "example": "A persistent focal bone symptom appears after several examinations without findings. It can support regional imaging or targeted sampling, whereas a minimally abnormal nonspecific marker may add little direction by itself."
+      },
+      {
+        "title": "Use imaging and tissue selectively",
+        "text": "When baseline evaluation and clue-directed testing do not establish a diagnosis, fluorodeoxyglucose PET/CT can localize foci of increased glucose uptake from infection, inflammation, or malignancy. Its result can guide a directed examination or help choose a biopsy site, though uptake itself is nonspecific. Alternative imaging depends on availability and the suspected disease. Later investigations may include tissue sampling when age, examination, laboratory abnormalities, or imaging identify a plausible target. A specialist review can uncover missed patterns.\n\nCells with high metabolic activity can accumulate labeled fluorodeoxyglucose. Positron emission tomography coupled with computed tomography, or PET/CT, relates its uptake to anatomy. Inflammation, infection, and cancer can signal brightly, so the pattern needs interpretation and may identify a place for sampling. A scan also cannot answer every tissue-specific or temporal question. Choose tests based on how they might change the working diagnosis.",
+        "page": 5,
+        "endPage": 6,
+        "example": "A scan shows uptake in a deep lymph-node group that was not palpable. The uptake supports directed assessment and potentially a biopsy. It cannot by itself separate lymphoma from infection or inflammation."
+      },
+      {
+        "title": "When observation is part of the workup",
+        "text": "In clinically stable patients without a compelling treatable diagnosis, repeated assessment and observation can preserve diagnostic yield and avoid treatment toxicity. Empiric antibiotics or glucocorticoids may suppress signs or alter testing, so their use depends on illness severity and specific suspected diagnoses. The chapter discusses exceptions where delay can be hazardous. Prognosis follows the underlying disease. Patients whose cause remains unidentified after extensive workup often have a favorable course, though they still require follow-up for emerging clues.\n\nEmpiric treatment has a diagnostic cost when it changes culture yield, obscures histology, or temporarily eliminates a clue. Observation in an appropriately stable patient is an active plan. Document symptoms, agree on what will prompt reassessment, and repeat the examination. A different threshold applies when a patient is unstable or a treatable condition is strongly suspected and delay could cause irreversible harm. The absence of a diagnosis does not justify the same decision for every patient.",
+        "page": 6,
+        "endPage": 7
+      }
+    ],
+    "case": {
+      "prompt": "A stable immunocompetent adult meets FUO criteria. Initial studies are unrevealing, but a previously unnoticed lymph node is now enlarging. What is the most useful implication?",
+      "choices": [
+        "The node is a potentially diagnostic clue that can direct further testing",
+        "The finding ends the evaluation because FUO excludes lymphadenopathy",
+        "The finding makes empiric glucocorticoids necessary before tissue assessment"
+      ],
+      "answer": 0,
+      "explanation": "An enlarging node supplies a localizing clue with several possible causes. Focused examination and, when appropriate, tissue assessment can test those possibilities. Empiric anti-inflammatory therapy can alter the diagnostic picture.",
+      "page": 4
+    },
+    "comparison": {
+      "title": "Choose the next move in unexplained fever",
+      "columns": [
+        "Situation",
+        "Best question",
+        "Role of evaluation"
+      ],
+      "rows": [
+        [
+          "Baseline assessment incomplete",
+          "Do duration, temperatures, immune status, and minimum studies fit the syndrome?",
+          "Finish the initial workup and select the right diagnostic pathway."
+        ],
+        [
+          "New localized clue",
+          "Which diagnoses could produce this finding?",
+          "Target examination, imaging, or a specimen to the relevant site."
+        ],
+        [
+          "No localizing sign after baseline studies",
+          "Can further imaging reveal a hidden focus?",
+          "A metabolic signal can guide assessment and sampling."
+        ],
+        [
+          "Stable and still unexplained",
+          "What has changed, and what could treatment obscure?",
+          "Reassess periodically and judge observation or empiric treatment in light of risk."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why treat increased uptake on FDG PET/CT as a clue rather than a diagnosis?",
+        "answer": "Infection, sterile inflammation, and neoplasia can all increase glucose uptake. The scan identifies a site or distribution for assessment, but etiology depends on other findings or tissue."
+      },
+      {
+        "prompt": "How can empiric therapy make a stable patient’s fever harder to diagnose?",
+        "answer": "Antimicrobials can reduce culture yield, and glucocorticoids may suppress localizing signs or alter tissue findings. In a stable patient the value of preserving clues can favor continued assessment, while urgent likely causes can justify earlier treatment."
+      }
+    ]
+  },
+  "23": {
+    "summary": "Confirm whether transient loss of consciousness was cerebral hypoperfusion, distinguish reflex, orthostatic, and cardiac mechanisms, and use the initial evaluation to determine who needs urgent cardiac workup.",
+    "focus": [
+      "syncope",
+      "vasovagal",
+      "orthostatic hypotension",
+      "arrhythmia",
+      "ECG",
+      "transient loss of consciousness"
+    ],
+    "topics": [
+      {
+        "title": "Recognize the event and its mechanism",
+        "text": "Syncope is a transient loss of consciousness and postural tone due to global cerebral hypoperfusion, with rapid onset, short duration, and spontaneous recovery. It reflects a transient fall in arterial pressure from reduced cardiac output, vascular resistance, or both. Presyncope may share some symptoms without loss of consciousness. Obtain an eyewitness account of posture, pallor, movements, and recovery. Brief jerks can accompany hypoperfusion. Prolonged postevent disorientation or a stereotyped epileptic aura increases concern for seizure.\n\nReconstruct what happened before, during, and after the apparent loss of consciousness. Ask what triggered the event, whether the patient was upright, whether they became pale, and how long it took to return to baseline. Brief involuntary movements can occur when cerebral perfusion falls rapidly. Prolonged confusion, a stereotyped aura, or other clues can shift attention to seizure. A fall without loss of awareness is a different starting problem.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A witness reports pallor during prolonged standing, a brief collapse with a few jerks, and rapid coherent speech on waking. The complete sequence supports syncope more than brief movements alone support epilepsy."
+      },
+      {
+        "title": "Reflex syncope and the prodrome",
+        "text": "Reflex syncope follows a transient autonomic response that can reduce vascular tone, slow the heart, or both. Prolonged standing, emotional distress, pain, and situational triggers such as coughing or micturition give diagnostic context. Warmth, nausea, pallor, and sweating can precede vasovagal fainting. Education about triggers and early symptoms can guide behavioral measures. Physical counterpressure maneuvers can help people who have adequate warning, while recurrent or injurious episodes merit review for alternative causes and selected therapies.\n\nVasovagal syncope reflects a reflex reduction in blood pressure and sometimes heart rate despite the need to maintain circulation during the trigger. The person may have enough warning to sit or lie down. With reliable warning, tensing large muscle groups can help maintain arterial pressure long enough to reduce symptoms. Hypoperfusion can be abrupt with some cardiac or reflex events. Individualize counseling to the event history and injury risk.",
+        "page": 2,
+        "endPage": 4,
+        "example": "A patient becomes warm, sweaty, and nauseated while standing in a hot queue. The prodrome provides an opportunity to sit or lie down and is more characteristic of a vasovagal event than a sudden arrhythmia without warning."
+      },
+      {
+        "title": "Orthostatic hypotension and autonomic failure",
+        "text": "Standing shifts blood toward the legs and abdomen, calling for reflex vascular constriction and a heart rate response. Orthostatic hypotension can result from volume depletion, medications, or impaired autonomic vasoconstriction. Measure blood pressure and pulse supine and after standing. The conventional threshold is a sustained systolic fall of at least 20 mm Hg or diastolic fall of at least 10 mm Hg within three minutes. Relate the measured change and pulse response to symptoms and the clinical context.\n\nOn standing, venous blood redistributes below the heart. Reflex tachycardia and vasoconstriction normally sustain perfusion despite reduced filling. Volume loss and vasodilating medicines can overwhelm compensation. In neurogenic orthostatic hypotension, autonomic impairment can blunt vasoconstriction and the rise in heart rate. Interpret the pulse alongside medicines and rhythm disorders, which can also slow it. Measurements made during the symptomatic posture are more informative than a seated pressure alone.",
+        "page": 5,
+        "endPage": 6,
+        "example": "A patient’s pressure falls on standing after starting a diuretic and the pulse rises. Review volume status and the medication. In a similar patient with little pulse response, consider autonomic dysfunction and drugs that affect heart rate."
+      },
+      {
+        "title": "Cardiac causes and high-risk clues",
+        "text": "An arrhythmia can abruptly compromise cardiac output, while structural disease limits forward output or produces hemodynamic obstruction. Syncope during exertion or while supine, preceding palpitations, abnormal ECG, structural heart disease, and relevant family history increase concern for cardiac syncope. A short or absent prodrome may support this mechanism. Echocardiography or rhythm monitoring can follow from those clues. Treatment focuses on the identified cardiac disorder and its risk, including conduction disease, tachyarrhythmia, or structural obstruction.\n\nVery slow and very fast heart rates can both reduce output, through fewer effective contractions or shortened filling time. Structural obstruction can produce symptoms during exertion when forward flow fails to increase as demand rises. Exertional collapse with a concerning personal or family history deserves focused assessment. A baseline electrocardiogram may reveal a substrate for rhythm disturbance even between spells, although an intermittent event can occur with a normal recording.",
+        "page": 6,
+        "endPage": 7
+      },
+      {
+        "title": "Order tests according to the initial findings",
+        "text": "Begin with detailed history, examination including orthostatic measurements, and ECG. Look for serious accompanying features that influence monitoring and disposition. The selection and duration of rhythm monitoring depend on event frequency and suspicion. Tilt-table testing or autonomic studies can be useful when reflex syncope or autonomic dysfunction remains uncertain after the initial workup. Evaluate neurologic alternatives when specific findings suggest them. A single nondiagnostic test does not settle recurrent loss of consciousness.\n\nMonitoring should cover a plausible window of recurrence. Short-term recording can be reasonable when symptoms are frequent and may capture symptom-rhythm correlation. Infrequent episodes may need longer recording. Tilt-table testing with hemodynamic recording can help characterize some reflex or orthostatic events. Investigations should follow the history and examination. Broad neurological imaging or electroencephalography, which records electrical activity in the brain, adds little without a clinical reason to pursue those causes.",
+        "page": 7,
+        "endPage": 8
+      }
+    ],
+    "case": {
+      "prompt": "A patient loses consciousness mid-exertion without nausea or warmth and has known structural heart disease. Which mechanism needs particular priority?",
+      "choices": [
+        "Situational reflex syncope during micturition",
+        "Cardiac syncope",
+        "Orthostatic hypotension after rising from bed"
+      ],
+      "answer": 1,
+      "explanation": "Mid-exertional collapse and known structural disease raise suspicion for a cardiac cause. Structural outflow limitation and arrhythmias can both abruptly reduce perfusion. The history and ECG help direct further cardiac investigation.",
+      "page": 7
+    },
+    "comparison": {
+      "title": "Three pathways to syncope",
+      "columns": [
+        "Mechanism",
+        "What tends to precede it",
+        "What to look for"
+      ],
+      "rows": [
+        [
+          "Reflex",
+          "Prolonged standing, pain, emotion, or a situational trigger",
+          "Pallor, warmth, nausea, and sweating strengthen a vasovagal pattern."
+        ],
+        [
+          "Orthostatic",
+          "Rising to stand, volume loss, or a medication change",
+          "Measure blood pressure and pulse during postural change."
+        ],
+        [
+          "Cardiac",
+          "Exertion, abrupt onset, palpitations, or known cardiac disease",
+          "An ECG and targeted cardiac evaluation address rhythm and structural risk."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why does the heart-rate response add information to the standing blood pressure?",
+        "answer": "Normal baroreflex compensation increases heart rate and vascular tone. A blunted heart-rate increase with a substantial pressure fall can suggest autonomic dysfunction, though medications and rhythm also influence the response."
+      },
+      {
+        "prompt": "How can a witnessed event with a few limb jerks still be syncope?",
+        "answer": "Sudden reduction in brain perfusion can briefly produce myoclonic movements. Prodrome, posture, episode duration, and rapid recovery help distinguish it from an epileptic seizure."
+      }
+    ]
+  },
+  "24": {
+    "summary": "Use timing, triggers, and bedside vestibular signs to separate positional vertigo, acute vestibular syndromes, recurrent spontaneous attacks, and chronic disequilibrium, while keeping central causes visible.",
+    "focus": [
+      "vertigo",
+      "nystagmus",
+      "BPPV",
+      "vestibular neuritis",
+      "Ménière disease",
+      "head impulse"
+    ],
+    "topics": [
+      {
+        "title": "Timing and examination outweigh the label",
+        "text": "Patients may use dizziness to describe vertigo, imbalance, presyncope, or spatial disorientation. Ask first whether symptoms are prolonged, episodic, or persistent, then identify positional and other triggers, auditory changes, headaches, and focal neurologic symptoms. Examination can include eye alignment, spontaneous and gaze-evoked nystagmus, head impulse, positioning maneuvers, stance, and gait. Audiometry measures accompanying hearing loss, and vestibular studies or imaging can help when localization or the cause remains uncertain.\n\nTiming distinguishes symptoms occurring only when triggered from symptoms present all the time and made worse by movement. Patients with ongoing vestibular asymmetry often avoid head turns even when the turns did not start the illness. Check standing blood pressure when the syndrome is more consistent with presyncope. Double vision, slurred speech, hearing changes, tinnitus, and migraine features can implicate structures and systems beyond the vestibular apparatus itself.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient says turning the head triggers dizziness. Clarification shows spinning continues while motionless afterward. This is continuous vertigo aggravated by motion, a different syndrome from brief position-triggered attacks."
+      },
+      {
+        "title": "Central versus peripheral acute vestibular syndromes",
+        "text": "Acute asymmetry of vestibular activity can cause continuous vertigo, nausea, oscillopsia, and imbalance. Vestibular neuritis and cerebellar or brainstem lesions can produce overlapping symptoms. Direction-changing nystagmus, a normal head impulse in a patient with a continuous acute vestibular syndrome, or focal neurologic findings can increase concern for a central process. A patient with vascular risk can still have stroke without those accompanying findings. Vestibular rehabilitation can aid compensation after peripheral injury, and prolonged suppressant use can impede it.\n\nThe head impulse test examines the vestibulo-ocular reflex, which normally keeps the eyes on a target during abrupt head rotation. With weakened peripheral input, the eyes may briefly travel with the head and then make a corrective movement back to the target. A preserved reflex in an appropriate continuous acute syndrome makes a peripheral loss less likely. Correlate with the other eye movement findings and risk. No isolated test safely explains every case.",
+        "page": 2,
+        "example": "A patient at vascular risk has continuous new vertigo, inability to walk unaided, and direction-changing nystagmus. The overall picture makes a central cause a priority despite absence of limb weakness."
+      },
+      {
+        "title": "Understand positional vertigo and the bedside test",
+        "text": "Benign paroxysmal positional vertigo produces brief attacks with changes of head position relative to gravity, such as rolling in bed. Dislodged otoconia move within a semicircular canal and provoke a transient signal when the head changes position. Posterior canal involvement commonly produces upbeating torsional nystagmus on Dix–Hallpike testing, while horizontal canal involvement has a different positional pattern. Repositioning maneuvers address the mechanical cause. Continuous vertigo present at rest calls for a different evaluation.\n\nCanals normally sense rotation through the movement of endolymph, the fluid within them. Free calcium carbonate particles called otoconia stimulate a canal during inappropriate positions. The latency and nystagmus reflect movement of particles within a particular canal plane. Repositioning uses gravity to direct the particles out of that canal. Reproducing familiar symptoms and the expected eye movement pattern together tells more than a report of dizziness during any movement.",
+        "page": 2,
+        "endPage": 3,
+        "example": "Brief attacks occur when lying down or looking up, and a positional maneuver produces transient torsional upbeating nystagmus. The intervention can target the posterior canal and use gravity to move the particles."
+      },
+      {
+        "title": "Separate recurrent spontaneous and chronic disorders",
+        "text": "Vestibular migraine and Ménière disease both cause episodic vertigo. Fluctuating hearing loss, tinnitus, and aural fullness support Ménière disease, while migraine symptoms and history support vestibular migraine. Unexplained unilateral hearing impairment or vestibular hypofunction can prompt evaluation for vestibular schwannoma. Bilateral vestibular hypofunction can cause oscillopsia during head movement and imbalance in darkness. Central disorders and persistent functional dizziness have their own patterns. Test selection and management follow the suspected syndrome.\n\nUse auditory clues to locate disease within or near the inner ear. Low-frequency sensorineural hearing change with ear fullness and episodic vertigo supports Ménière disease. Bilateral vestibular loss impairs stabilization of vision during movement and can make a walking patient perceive a bouncing visual scene. Darkness removes visual compensation, worsening imbalance. Persistent postural or visual-motion sensitivity after another vestibular illness can reflect an additional functional component.",
+        "page": 3,
+        "endPage": 4
+      }
+    ],
+    "case": {
+      "prompt": "A patient has 20-second spinning episodes exclusively when rolling in bed, and Dix–Hallpike testing evokes transient upbeating torsional nystagmus. What best explains the pattern?",
+      "choices": [
+        "Continuous vestibular asymmetry from neuritis",
+        "Fluctuating endolymphatic dysfunction in Ménière disease",
+        "Mobile otoconia in the posterior semicircular canal"
+      ],
+      "answer": 2,
+      "explanation": "The short, position-triggered episodes and characteristic nystagmus are typical of posterior canal BPPV. During repositioning the particles move under gravity, transiently stimulating the involved canal.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Dizziness defined by timing and triggers",
+      "columns": [
+        "Syndrome",
+        "Timing or trigger",
+        "Clues"
+      ],
+      "rows": [
+        [
+          "Posterior canal positional vertigo",
+          "Brief attacks provoked by specific head positions",
+          "Torsional upbeating positional nystagmus supports the canal involved."
+        ],
+        [
+          "Acute vestibular syndrome",
+          "Continuous symptoms for a prolonged period",
+          "Assess nystagmus, head impulse, gait, focal signs, and stroke risk."
+        ],
+        [
+          "Ménière disease",
+          "Recurrent spontaneous attacks",
+          "Fluctuating hearing loss, tinnitus, and aural fullness support inner-ear involvement."
+        ],
+        [
+          "Bilateral vestibular hypofunction",
+          "Persistent imbalance during motion or in darkness",
+          "Oscillopsia can reflect loss of visual stabilization during head movement."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "How do brief position-triggered attacks differ from continuous vertigo made worse by movement?",
+        "answer": "A positional canal disorder begins with a particular head position and produces a short episode. Acute unilateral vestibular dysfunction can cause symptoms even when motionless, with movement adding to continuous symptoms."
+      },
+      {
+        "prompt": "Why can bilateral vestibular loss make walking in the dark harder?",
+        "answer": "Vision partly substitutes for poor vestibular signals during posture and movement. Darkness weakens that compensation, and loss of the normal vestibulo-ocular reflex can also impair vision during head motion."
+      }
+    ]
+  },
+  "25": {
+    "summary": "Clarify whether fatigue is effort intolerance, sleepiness, weakness, or dyspnea, then use its time course, associated features, and functional impact to guide targeted investigation and follow-up.",
+    "focus": [
+      "fatigue",
+      "fatigable weakness",
+      "sleepiness",
+      "anemia",
+      "ME/CFS",
+      "postinfectious fatigue"
+    ],
+    "topics": [
+      {
+        "title": "Define the symptom before ordering tests",
+        "text": "Fatigue describes difficulty initiating or sustaining voluntary physical or mental activity. Patients may use the same word for excessive sleepiness, breathlessness, diminished endurance, or inability to generate muscle force. Ask what happens when they attempt a concrete activity and whether rest relieves symptoms. Weakness can be measured through examination. Fatigable weakness, in which initially full power falls reproducibly with repeated effort, can suggest a disturbance of neuromuscular transmission. Establish timing, functional impact, and the patient's most important limitation.\n\nAsk the patient to describe failing a specific task. Involuntarily dozing while reading suggests sleepiness. Full strength with disproportionate effort supports fatigue. Inability to finish a repeated movement because measurable power declines raises a motor question. Breathlessness or palpitation during exertion points toward cardiopulmonary or hematologic contributors. Several symptoms can coexist. Separating them helps choose the history and examination instead of assuming one word denotes the same process in all patients.",
+        "page": 1,
+        "endPage": 3,
+        "example": "One person stops climbing stairs because they are short of breath. Another struggles to begin a household task due to exhaustion at rest. The distinction changes what to examine and which associated symptoms to seek."
+      },
+      {
+        "title": "Build a differential from the context",
+        "text": "Common contributors include sleep and mood disorders, medication and substance effects, chronic cardiopulmonary or systemic disease, endocrine abnormalities, anemia, and inflammation. Unintentional weight loss, night sweats, or fever change the concern for occult illness. Review the timing of prescriptions and other agents, sleep quality, substance use, and relevant psychosocial factors. Chronic fatigue also appears in syndromes such as myalgic encephalomyelitis/chronic fatigue syndrome and fibromyalgia, where additional compatible clinical features matter to the diagnosis.\n\nInterpret causes through the clinical trajectory. New sleep disruption, a recently prescribed sedative, or worsening mood may coincide with onset and be modifiable. Fatigue and exertional breathlessness can result from reduced oxygen delivery in anemia, while fever, weight loss, and focal findings raise concern for systemic illness. For persistent fatigue after infection or within a multisymptom disorder, elicit additional clinical features and examine for alternatives before assigning a syndromic diagnosis.",
+        "page": 2,
+        "endPage": 3,
+        "example": "Fatigue begins shortly after a sedating medication is added and tracks the dosing time. Review the treatment timeline and discuss its possible contribution alongside sleep, mood, and functioning."
+      },
+      {
+        "title": "Choose a focused examination and testing",
+        "text": "Assess mood, attention, and sleep-related symptoms alongside the general and neurologic examinations. Objective force generation, signs of anemia, organ enlargement, endocrine disease, or cardiopulmonary findings can redirect the workup. Screening blood tests may include complete blood count, electrolytes, glucose, and renal, liver, and thyroid function. Additional tests depend on the history and examination. Broad testing in chronic fatigue without localizing clues has a low yield and can reveal incidental findings that lead to further testing.\n\nComplete blood count can detect anemia and other hematologic abnormalities. Glucose and organ-function studies address common metabolic contributors. A focal clue such as persistent swollen nodes or neurologic weakness can justify specific testing outside that baseline. Abnormal values without a linking clinical pattern can produce false leads, especially after testing many variables. Follow-up provides another opportunity to detect meaningful changes as the symptoms evolve.",
+        "page": 3
+      },
+      {
+        "title": "Manage contributors and revisit the course",
+        "text": "Address a demonstrated underlying disorder and reassess medications, sleep, mood, and coexisting conditions when fatigue persists. Treatment response varies with the cause and with functional impairment. Evidence for stimulants and disease-directed treatments differs across clinical settings, so a response observed in one disorder does not establish benefit in another. Follow functional change and symptom trajectory. Persistent symptoms deserve longitudinal care and reassessment when new findings appear or the initial explanation becomes less convincing.\n\nMeasure recovery through activities meaningful to the patient. Sleep quality, concentration, work attendance, or walking tolerance may improve at different rates and reveal several contributors. Follow-up protects against both ending an evaluation prematurely and expanding it without new evidence. Review how treatment changes the symptom when a cause is established. A finding such as objective weakness, fever, progressive weight loss, or new breathlessness should trigger re-evaluation of the earlier explanation.",
+        "page": 3,
+        "endPage": 4,
+        "example": "A person feels equally fatigued on a numerical scale but can now reliably share a meal and work a short shift. Recording symptoms and activities together gives a clearer account of the response to care."
+      }
+    ],
+    "case": {
+      "prompt": "A patient describes fatigue, but sustained upgaze reproducibly produces ptosis after an initially normal examination. What symptom does the bedside finding clarify?",
+      "choices": [
+        "Fatigable weakness",
+        "Excessive daytime sleepiness",
+        "Breathlessness on exertion"
+      ],
+      "answer": 0,
+      "explanation": "A reproducible decline in objective muscle performance with sustained activity is fatigable weakness. The distinction prompts evaluation for a transmission disorder rather than treating the complaint solely as a loss of energy.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "What a patient may mean by fatigue",
+      "columns": [
+        "Symptom",
+        "Ask or test",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "Fatigue",
+          "Is it difficult to initiate or sustain effort despite preserved power?",
+          "Consider sleep, mood, medications, systemic disease, and related contributors."
+        ],
+        [
+          "Sleepiness",
+          "Does the patient unintentionally doze during the day?",
+          "Assess sleep schedule, sleep quality, and alertness."
+        ],
+        [
+          "Weakness",
+          "Can the muscle generate the expected force?",
+          "Localize to the motor system when weakness is demonstrable."
+        ],
+        [
+          "Fatigable weakness",
+          "Does force reliably decline with sustained use and recover after rest?",
+          "Activity-dependent transmission failure can cause objective power loss."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can a bedside task tell more than asking about the severity of fatigue?",
+        "answer": "It reveals whether the patient becomes sleepy, breathless, or unable to maintain measured force, or struggles to sustain effort despite full strength. These patterns point to different mechanisms."
+      },
+      {
+        "prompt": "How does follow-up complement focused initial laboratory testing?",
+        "answer": "A low-yield broad panel can reveal unrelated abnormalities. Follow-up tests the working explanation and lets new findings direct more informative testing."
+      }
+    ]
+  },
+  "26": {
+    "summary": "Localize objective weakness by its distribution, tone, reflexes, and accompanying signs, then use onset and evolution to distinguish central, peripheral nerve, neuromuscular junction, and muscle causes.",
+    "focus": [
+      "upper motor neuron",
+      "lower motor neuron",
+      "myopathy",
+      "neuromuscular junction",
+      "hemiparesis",
+      "EMG"
+    ],
+    "topics": [
+      {
+        "title": "Confirm weakness and examine its physiology",
+        "text": "Weakness is a reduction in the force a muscle can produce. Separate it from fatigue, pain-limited effort, impaired coordination, and slowness. Compare the distribution of power loss with bulk, tone, tendon reflexes, and plantar response. Spasticity is velocity dependent and differs from the more uniform rigidity of extrapyramidal disease. Upper motor neuron lesions typically increase reflexes after the acute phase, while interrupted reflex arcs can lower them. In functional weakness, inconsistency across related tasks can inform the assessment.\n\nCompare tested strength with spontaneous movement and with symptoms that precede limitation. Pain can cause abrupt release of effort. A motor deficit may be evident only in a demanding task such as rising from a chair or moving fingers rapidly. Check both sides and ask whether force changes during the day or with repetition. This helps decide whether to localize a selective lesion, test for neuromuscular transmission failure, or evaluate other contributors.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A person can initially produce full shoulder strength but stops resisting when the maneuver reproduces sharp joint pain. Use a less painful position before interpreting sudden release as a motor deficit."
+      },
+      {
+        "title": "Distinguish upper and lower motor neuron syndromes",
+        "text": "Upper motor neuron weakness reflects loss of descending activation, often with slowing of fine distal movements and relative preservation of muscle bulk early on. Bilateral corticobulbar involvement can produce pseudobulbar findings including dysarthria, dysphagia, and brisk jaw reflex. Lower motor neuron disease disrupts motor units at the anterior horn, brainstem motor nucleus, or peripheral axon. Fasciculations and early atrophy can support motor unit loss. Electromyography can demonstrate denervation and altered recruitment when the localization is uncertain.\n\nLoss of cortical motor control can impair fine movements and reduce inhibition of spinal reflexes. Early after an acute central lesion, reflexes and tone may temporarily be reduced. A peripheral lesion interrupts the local reflex arc and can lower its response persistently. Fasciculations are visible contractions of a motor unit, whereas fibrillation potentials arise in individual muscle fibers and are detected by electromyography, which records muscle electrical activity.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A person has weak hand movements with an extensor plantar response and brisk reflexes. Muscle strength by itself cannot localize weakness. The finding in the leg supports a descending pathway pattern."
+      },
+      {
+        "title": "Recognize junctional and myopathic distributions",
+        "text": "Myopathic weakness often affects symmetric proximal groups and can make chair rise or overhead tasks difficult. Reflexes can remain intact until disease is advanced. Neuromuscular junction disease can produce fluctuating weakness that depends on prior activity, sometimes with ocular or bulbar predominance. In myasthenia gravis, repeated efforts can reduce force. In Lambert–Eaton myasthenic syndrome, brief activity can enhance initially depressed reflexes. Testing the effects of repetition and rest can distinguish a transmission problem from fixed motor unit loss.\n\nA myopathic process reduces force generated by muscle fibers, often making chair rise, stair climbing, or lifting above shoulder level difficult. A neuromuscular junction disorder limits how reliably nerve impulses activate muscle. Recently used fibers can respond differently from rested ones. Ask about tasks that worsen with continued use and test whether the change is reproducible. Ocular or bulbar symptoms help refine the transmission hypothesis.",
+        "page": 2,
+        "endPage": 4,
+        "example": "A patient develops a drooping eyelid during sustained upgaze that improves with rest. That time-dependent change is more consistent with transmission failure than with fixed weakness."
+      },
+      {
+        "title": "Use distribution and tempo to localize the lesion",
+        "text": "Hemiparesis suggests a contralateral hemispheric or brainstem process, although the accompanying signs refine localization. Crossed cranial nerve and limb findings can support a brainstem lesion. Paraparesis accompanied by a sensory level or sphincter symptoms points toward spinal cord disease. Monoparesis can arise from cortex, root, plexus, or nerve and requires pattern matching. Distal symmetric weakness and sensory loss suggest polyneuropathy. Abrupt onset, rapid progression, and respiratory or bulbar weakness influence testing priorities and urgency.\n\nTempo helps connect localization with cause. Sudden hemiparesis has a different urgency from weakness that advances over months. Trunk sensory changes and bladder dysfunction with bilateral leg weakness can implicate ascending and descending cord pathways. A generalized pattern still needs examination of sensation, reflexes, swallowing, and breathing. Rapid progression with bulbar or respiratory involvement is particularly concerning because ventilation can become threatened as neuromuscular dysfunction evolves.",
+        "page": 3,
+        "endPage": 5
+      }
+    ],
+    "case": {
+      "prompt": "A patient has loss of hand bulk, fasciculations, and depressed reflexes in the same weak limb. Which motor compartment is best supported by the combined findings?",
+      "choices": [
+        "Upper motor neuron pathway",
+        "Lower motor neuron or its axon",
+        "Predominantly cortical control of movement initiation"
+      ],
+      "answer": 1,
+      "explanation": "Denervation can cause early atrophy and fasciculations, while involvement of the reflex arc depresses reflexes. Upper motor neuron lesions more often produce brisk reflexes and preserve bulk early.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "Four sites of weakness and their bedside patterns",
+      "columns": [
+        "Site",
+        "Typical examination clues",
+        "Mechanism"
+      ],
+      "rows": [
+        [
+          "Upper motor neuron",
+          "Slowed fine movement, spasticity, and brisk reflexes after the early phase",
+          "Descending control of spinal motor circuits is disrupted."
+        ],
+        [
+          "Lower motor neuron",
+          "Atrophy, fasciculations, and reduced reflexes in affected segments",
+          "Motor units or their associated reflex arcs are damaged."
+        ],
+        [
+          "Neuromuscular junction",
+          "Activity-dependent power, sometimes ocular or bulbar signs",
+          "Transmission from nerve to muscle is impaired."
+        ],
+        [
+          "Muscle",
+          "Often symmetric proximal weakness with reflexes preserved early",
+          "Muscle fibers cannot deliver the expected force."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can acute upper motor neuron weakness initially show reduced reflexes?",
+        "answer": "Increased reflexes are common later, but immediately after some abrupt central lesions motor circuits are transiently depressed. Time course and other signs help distinguish this from a persistent lower motor neuron pattern."
+      },
+      {
+        "prompt": "How does fatigability distinguish transmission failure from some structural muscle or axonal disorders?",
+        "answer": "At the neuromuscular junction, repeated neural impulses can become less effective at activating muscle and then recover after rest. Structural losses often reduce maximum force on the first attempt as well."
+      }
+    ]
+  },
+  "27": {
+    "summary": "Map positive and negative sensory symptoms by modality and distribution, then use those patterns to localize lesions from small peripheral fibers through spinal cord, brainstem, thalamus, and cortex.",
+    "focus": [
+      "paresthesia",
+      "small fiber neuropathy",
+      "dorsal columns",
+      "spinothalamic tract",
+      "sensory level",
+      "cortical sensation"
+    ],
+    "topics": [
+      {
+        "title": "Translate symptoms into testable modalities",
+        "text": "Tingling and burning are positive sensory phenomena, whereas loss of touch, pain, temperature, or position sense represents a negative deficit. Paresthesia describes an abnormal sensation, and dysesthesia emphasizes its unpleasant quality. Small fibers transmit pain and temperature. Large myelinated fibers serve modalities such as vibration and joint position. The dorsal columns and anterolateral system carry preferential modalities in the cord. Ask which sensations are impaired and compare the answers with bedside testing across both sides and distal versus proximal sites.\n\nThe brain receives information about both the presence of a stimulus and its quality. In peripheral axons, damage may produce inappropriate firing and poor transmission at the same time. A patient can feel burning or tingling in an area that is less sensitive to bedside stimulation. Avoid using the everyday word numb to describe both phenomena without clarification. Ask about spontaneous sensations first, then test whether normally distinct inputs such as pin and vibration remain distinguishable.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient describes numb feet. They clarify that the feet burn at rest, while the examiner finds impaired pin sensation. Spontaneous burning and reduced detection can coexist in the same disorder."
+      },
+      {
+        "title": "Test sensation systematically",
+        "text": "Map boundaries with pin, temperature, vibration, joint position, and touch as needed. Compare sides and repeat test stimuli so patient responses are reproducible. Assess gait and position dependence of balance. A positive Romberg sign suggests excessive dependence on vision for stable stance and may occur with proprioceptive or vestibular impairment. Cortical sensory tests such as stereognosis, graphesthesia, and extinction require sufficient primary sensation and cooperation to interpret. Use anatomic landmarks when seeking a sensory level or distal gradient.\n\nVibration and joint position usually travel through large myelinated fibers and the posterior columns. Pain and temperature rely more heavily on small fibers and the anterolateral pathway. Selective impairment can therefore distinguish neural systems even when defects overlap on a map. Eye closure reduces visual compensation for position sense. Before considering a higher cortical problem, make sure the tested hand can feel basic stimulation and that motor weakness or inattention has not invalidated the task.",
+        "page": 2,
+        "endPage": 4,
+        "example": "A patient cannot identify a key by touch but accurately reports its texture and contact in the tested hand. Compare object recognition in each hand and across other methods before ascribing the deficit to poor primary sensation."
+      },
+      {
+        "title": "Distinguish peripheral nerve, root, and neuronopathy patterns",
+        "text": "A single nerve lesion can produce sensory loss in a named nerve territory. Root symptoms follow a dermatomal pattern imperfectly because neighboring roots overlap. A typical length-dependent polyneuropathy starts distally and advances proximally. A patchy or non-length-dependent distribution may suggest multifocal involvement or sensory neuronopathy. Small-fiber disease can produce burning pain and impaired pin or temperature with relatively preserved vibration. Conventional nerve conduction studies assess predominantly large fibers, so normal results do not exclude isolated small-fiber dysfunction.\n\nUse the direction of spread to refine peripheral localization. The longest axons are often affected earliest in length-dependent disorders, so the feet can become symptomatic before the hands. This differs from a single nerve distribution and from an asymmetric, patchy, or proximal process. Electrodiagnostic studies help characterize conduction in accessible large fibers. Burning discomfort or reduced pin sensation with otherwise normal conduction should prompt attention to which fiber types were actually assessed.",
+        "page": 4,
+        "endPage": 5,
+        "example": "A patient notices burning at both toes, later extending toward the ankles, while the hands remain normal. The distal, symmetric progression supports a length-dependent pattern more than separate focal nerve lesions."
+      },
+      {
+        "title": "Recognize spinal and cerebral patterns",
+        "text": "A sensory level on the trunk suggests a spinal cord localization, particularly with long-tract or sphincter signs. Dissociation of pain and temperature loss from preserved posterior-column modalities can occur with selective involvement of anterolateral pathways. A crossed face and body sensory deficit points toward the brainstem. Thalamic and cortical lesions may produce contralateral hemisensory symptoms. Extinction or impaired recognition despite adequate primary sensation adds support for higher-order cortical dysfunction. Management and further tests follow the localization and suspected etiology.\n\nSpinal lesions can separate ascending modalities because posterior-column and anterolateral pathways have different locations and crossing points. A higher lesion may add cranial findings or deficits extending across the face and body. Cortical participation becomes more likely when basic sensation is sufficient but higher processing fails, such as when the patient misses a stimulus only during bilateral stimulation. Interpret each pattern together with accompanying weakness, reflexes, and gait rather than relying on the shape of one symptom.",
+        "page": 5
+      }
+    ],
+    "case": {
+      "prompt": "A patient has burning distal feet and reduced pinprick and temperature perception, with preserved vibration and normal routine nerve conduction studies. What localization best fits?",
+      "choices": [
+        "Large-fiber posterior column pathway",
+        "Contralateral parietal association cortex",
+        "Small peripheral sensory fibers"
+      ],
+      "answer": 2,
+      "explanation": "Small fibers mediate pain and temperature, so their impairment can spare vibration. Routine nerve conduction studies predominantly assess large myelinated fibers and can remain normal in isolated small-fiber disease.",
+      "page": 5
+    },
+    "comparison": {
+      "title": "Sensory patterns and plausible levels",
+      "columns": [
+        "Observed pattern",
+        "Likely level or system",
+        "Confirming bedside question"
+      ],
+      "rows": [
+        [
+          "Symmetric distal gradient",
+          "Length-dependent peripheral polyneuropathy",
+          "Do thresholds worsen toward the toes and extend proximally over time?"
+        ],
+        [
+          "Burning with reduced pin and temperature",
+          "Small peripheral sensory fibers or an appropriate central pathway",
+          "Is vibration preserved, and does distribution fit peripheral disease?"
+        ],
+        [
+          "Truncal sensory level with long-tract signs",
+          "Spinal cord",
+          "Are motor or sphincter findings present below a plausible level?"
+        ],
+        [
+          "Crossed facial and body deficit",
+          "Brainstem",
+          "Are other cranial or long-tract signs present?"
+        ],
+        [
+          "Extinction with preserved single stimuli",
+          "Higher-order central processing",
+          "Can the patient detect each side alone but miss one when both are stimulated?"
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can routine nerve conduction studies be normal in someone with neuropathic burning pain?",
+        "answer": "Routine testing predominantly samples large myelinated fibers. Dysfunction of small fibers can impair pin and temperature perception and cause burning while large-fiber measurements remain normal."
+      },
+      {
+        "prompt": "How do cortical sensory tests rely on intact primary sensation?",
+        "answer": "Tasks such as recognizing an object by touch require enough basic input to reach cortex. If touch or joint position is already impaired, failure of recognition cannot be confidently attributed to higher processing."
+      }
+    ]
+  },
+  "28": {
+    "summary": "Read gait as a product of motor programs, sensory feedback, and balance, then combine direct observation with fall history to identify modifiable causes and choose targeted interventions.",
+    "focus": [
+      "gait disorders",
+      "falls",
+      "cerebellar ataxia",
+      "sensory ataxia",
+      "freezing",
+      "Timed Up and Go"
+    ],
+    "topics": [
+      {
+        "title": "Gait and balance depend on several systems",
+        "text": "Spinal pattern generators support alternating movements. Brainstem, cerebellar, and forebrain systems shape postural responses, rhythm, and adaptation to the environment. Upright gait also requires vision, vestibular input, proprioception, muscle power, and cognition. Observe rising, initiating, stride length, arm swing, foot clearance, turning, and stopping. A cautious slow gait can represent an adaptation to impaired balance, pain, or fear. It can coexist with more specific abnormalities, so identify the features that point to the dominant contributors.\n\nAs gait becomes less secure, a person may shorten the stride, widen their support, or slow down to preserve balance. Those adjustments can serve a useful purpose while leaving the primary disorder unclear. Compare the patient's spontaneous walk with more revealing tasks such as turning, starting, or walking heel-to-toe when safe. Ask whether the change is worse in darkness, improves with support, or appears only after prolonged activity. These conditions probe different contributors.",
+        "page": 1,
+        "endPage": 2,
+        "example": "An older adult walks slowly and widens their base after a recent fall, but strength, coordination, and turning are otherwise preserved. Caution may be partly compensatory. Review fear of falling and environmental hazards alongside neurologic assessment."
+      },
+      {
+        "title": "Stiff-legged, parkinsonian, and frontal patterns",
+        "text": "Upper motor neuron disease can produce a stiff, spastic leg, circumduction, or bilateral scissoring. Parkinsonism may shorten steps and reduce arm swing, with turning or doorways sometimes provoking freezing. Frontal gait dysfunction can interfere with initiation and sequencing despite better leg movements when seated or supine. Consider associated cognition, bladder symptoms, and executive dysfunction when the phenotype suggests a frontal network disorder. Movement disorders, weakness, pain, and medication effects can overlap and influence the observed pattern.\n\nExamine gait initiation and movements away from walking. Parkinsonian bradykinesia can produce small steps, reduced arm swing, and difficulty scaling movement, while freezing is an intermittent failure of forward progression. Frontal gait dysfunction can leave a striking gap between inability to start walking and relatively preserved leg movements when the person is seated. With spastic gait, test for velocity-dependent tone and other upper motor neuron signs to confirm that stiffness reflects motor tract involvement.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient takes short shuffling steps and freezes mainly at doorways or on turning. Observe turning and arm swing, then assess parkinsonian findings beyond the step length."
+      },
+      {
+        "title": "Cerebellar and sensory ataxia",
+        "text": "A wide base and irregular steps suggest cerebellar gait ataxia, often with instability on turning or tandem walking. Sensory ataxia reflects impaired information about limb position. A patient may compensate visually and become substantially less stable with eyes closed or in darkness. Test vibration and position sense, look for limb coordination abnormalities, and examine reflexes. Distal weakness may produce steppage and proximal weakness a waddling gait. Inconsistency or improvement with distraction can be informative in functional gait dysfunction.\n\nSensory and cerebellar problems can both widen the gait base. The comparison is how much vision helps. Loss of position sense can be compensated by watching the feet, so balance deteriorates strongly in darkness or with eyes closed. Midline cerebellar dysfunction can cause marked gait or trunk ataxia with eyes open as well. Checking limb coordination, position sense, and reflexes helps weigh both mechanisms when the observed gait overlaps.",
+        "page": 2,
+        "endPage": 3,
+        "example": "A patient watches the feet closely and stands with eyes open but sways markedly on eye closure. If joint position sense is impaired, proprioceptive loss helps explain the need for visual cues."
+      },
+      {
+        "title": "Assess the falls as well as the gait",
+        "text": "Falls can reflect a combination of motor difficulty, sensory impairment, medications, orthostatic hypotension, cognition, and home hazards. Ask about activity, direction, warning symptoms, loss of consciousness, injury, fear of falling, and near falls. A Timed Up and Go test can help characterize mobility. Check footwear, assistive devices, vision, blood pressure responses, and medication burden. Treatment can combine directed rehabilitation, strength and balance work, environmental modification, medication review, and management of underlying contributors.\n\nA fall also needs reconstruction as an event. Compare slipping or catching a foot with collapse after standing, a sudden loss of awareness, or progressive imbalance. Ask about circumstances, medication changes, usual footwear, environmental barriers, and ability to get up afterward. Fear can cause people to restrict activity, which can further weaken balance and strength. Multicomponent evaluation is useful precisely because several modest contributors often combine in one fall.",
+        "page": 3,
+        "endPage": 5
+      }
+    ],
+    "case": {
+      "prompt": "A patient walks with a high-stepping, visually guided gait and becomes markedly unstable when the lights are turned off. Joint position sense is reduced. Which mechanism best explains the imbalance?",
+      "choices": [
+        "Loss of proprioceptive input causing sensory ataxia",
+        "Reduced arm swing from parkinsonism",
+        "An isolated deficit in frontal gait initiation"
+      ],
+      "answer": 0,
+      "explanation": "Vision partly compensates for impaired joint position input. Removing vision unmasks the sensory contribution to imbalance. The associated position-sense deficit supports sensory ataxia.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Gait patterns that change the localization",
+      "columns": [
+        "Pattern",
+        "Observe",
+        "What to examine next"
+      ],
+      "rows": [
+        [
+          "Spastic",
+          "Stiff leg, circumduction, or scissoring",
+          "Tone, plantar response, and other upper motor neuron signs."
+        ],
+        [
+          "Parkinsonian or freezing",
+          "Small steps, reduced arm swing, freezing on turns or at doorways",
+          "Bradykinesia, rigidity, and gait triggering conditions."
+        ],
+        [
+          "Frontal",
+          "Difficulty initiating gait despite relatively preserved seated leg movements",
+          "Cognition, executive function, and coexisting bladder symptoms."
+        ],
+        [
+          "Cerebellar ataxia",
+          "Irregular wide-based gait and impaired tandem walking",
+          "Truncal and limb coordination, including with eyes open."
+        ],
+        [
+          "Sensory ataxia",
+          "Marked worsening without visual feedback",
+          "Joint position, vibration, and other sensory signs."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can an unsteady patient walk much worse in darkness despite preserved muscle power?",
+        "answer": "Vision can substitute in part for impaired proprioceptive or vestibular feedback. Removing visual cues may reveal the missing input even when the muscles still generate normal force."
+      },
+      {
+        "prompt": "How can a person with a frontal gait disorder move the legs fairly well while seated but struggle to start walking?",
+        "answer": "Frontal networks help initiate and organize movement for a task. A person may retain power and basic leg movement while losing the effective program needed to start or sequence walking."
+      }
+    ]
+  },
+  "29": {
+    "summary": "Identify delirium through acute fluctuating inattention, investigate the interaction between vulnerability and precipitants, and prioritize reversible causes, supportive measures, and prevention across clinical settings.",
+    "focus": [
+      "delirium",
+      "inattention",
+      "CAM",
+      "hypoactive delirium",
+      "medication toxicity",
+      "nonpharmacologic prevention"
+    ],
+    "topics": [
+      {
+        "title": "The clinical signature is fluctuating inattention",
+        "text": "Delirium is an acute change in cognition that fluctuates and prominently affects attention. Altered arousal, disorganized thinking, perceptual disturbances, and an abnormal sleep–wake cycle can accompany it. Hyperactive delirium is visible, while hypoactive delirium can look like fatigue, depression, or quiet cooperation. The Confusion Assessment Method looks for acute onset or fluctuation and inattention, together with either disorganized thinking or altered consciousness. Collateral history and serial assessments are especially useful when symptoms fluctuate or baseline cognition is uncertain.\n\nAttention is the ability to maintain and shift focus. Test whether the patient can follow a short sequence, hold a simple instruction, or recite a familiar series backward. Establish how much this differs from usual ability and whether it changes within the day. A patient with underlying dementia can develop delirium on top of their prior impairment. New inattention and altered arousal deserve assessment even if the person is quiet and already has difficulty with memory.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A normally conversant patient appears attentive at breakfast but later repeatedly loses track of a one-step instruction and drifts to sleep. The within-day change and inattention support delirium rather than an isolated memory problem."
+      },
+      {
+        "title": "Understand vulnerability and precipitating factors",
+        "text": "Age, dementia, sensory impairment, and serious illness can make a patient vulnerable to delirium from a comparatively modest stressor. More substantial precipitating insults can cause delirium in a person with less baseline vulnerability. Infection, hypoxia, organ failure, metabolic disturbance, surgery, medication toxicity, and withdrawal are among the important triggers. The chapter discusses inflammation and altered neurotransmission as contributors. Multiple triggers often converge, so identifying one plausible precipitant should still lead to review of coexisting causes.\n\nThe threshold for delirium moves with the patient's reserve. Several individually modest stresses, such as dehydration, sensory deprivation, disrupted sleep, and new sedating medications, can combine in a patient who already has cognitive impairment. Severe systemic illness can cause delirium even at high baseline reserve. The working explanation needs to account for when attention changed and what stresses were present. The priority is to identify and reverse treatable contributors.",
+        "page": 2,
+        "endPage": 4,
+        "example": "A patient with stable dementia becomes much less attentive after developing an infection, sleeping poorly, and starting a sedating drug. Assess the combined burden instead of attributing the entire change to expected dementia progression."
+      },
+      {
+        "title": "Investigate rapidly with collateral information",
+        "text": "Establish usual cognitive function, symptom onset, medication changes, substance exposure, and recent illness from the patient and caregivers. Check vital signs, oxygenation, glucose, and the general and neurologic examinations. Let findings direct laboratory tests, cultures, and evaluation of organ function. Focal deficits, trauma, suspected central nervous system infection, or possible nonconvulsive seizures can justify neuroimaging, cerebrospinal fluid assessment, or EEG. New delirium may be the first sign of systemic illness even when the person cannot reliably describe symptoms.\n\nThe physical examination separates clues to widespread physiologic stress from a possible focal brain process. Check for infection, dehydration, urinary retention, pain, respiratory difficulty, or a medication pattern that could produce the presentation. New weakness, a head injury, or an atypical persistent pattern changes the threshold for brain-focused testing. Ask caregivers about both usual cognition and the hours before the change because the patient may be able to answer neither timeline reliably.",
+        "page": 3,
+        "endPage": 5
+      },
+      {
+        "title": "Treat the cause and reduce further stressors",
+        "text": "Correct identified precipitants, support hydration, sleep, orientation, mobility, and sensory input, and review medications and unnecessary lines or restraints. Promote familiar environmental cues and use hearing aids or glasses. Antipsychotics do not address the underlying delirium and have adverse effects, so their use is limited to situations where safer approaches are insufficient and severe agitation threatens safety. Benzodiazepines can worsen ordinary delirium but have a role in certain withdrawal syndromes. Multicomponent prevention addresses common modifiable risks.\n\nSupportive measures improve access to ordinary cues from the environment. Glasses and hearing aids improve orientation, daytime activity supports nighttime sleep, and reorientation by staff or family reduces uncertainty. Review sedatives and anticholinergic medicines, which can worsen alertness or attention. Interventions reducing falls or equipment removal should preserve mobility as much as the situation permits. If agitation makes essential treatment unsafe, reassess precipitating pain, retention, withdrawal, or other distress before choosing additional measures.",
+        "page": 5,
+        "endPage": 6,
+        "example": "A patient repeatedly removes an oxygen cannula overnight. Address discomfort, hypoxemia, unfamiliar surroundings, and missing hearing aids while determining what assistance is needed to deliver essential treatment safely."
+      }
+    ],
+    "case": {
+      "prompt": "An older postoperative patient alternates between drowsiness and clearer periods. In the drowsy periods the patient cannot follow a short attention task. What finding most supports delirium?",
+      "choices": [
+        "Quiet behavior after a tiring day",
+        "An acute fluctuation in attention and arousal from baseline",
+        "A longstanding isolated deficit in delayed recall"
+      ],
+      "answer": 1,
+      "explanation": "Acute fluctuation and inattention are central to delirium, and hypoactive delirium may be missed when the patient is quiet. Baseline assessment and repeated testing help distinguish this syndrome from stable cognitive impairment.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Interpreting an apparent cognitive change",
+      "columns": [
+        "Pattern",
+        "Timing and attention",
+        "How it changes assessment"
+      ],
+      "rows": [
+        [
+          "Hyperactive delirium",
+          "Acute and fluctuating, with agitation or hypervigilance",
+          "Look for precipitants and safety concerns while treating the cause."
+        ],
+        [
+          "Hypoactive delirium",
+          "Acute and fluctuating, with quietness or drowsiness",
+          "Test attention directly because the patient may otherwise be overlooked."
+        ],
+        [
+          "Established dementia",
+          "Usually a longer decline from baseline, sometimes with fluctuations",
+          "A new change in attention or arousal still warrants evaluation for delirium."
+        ],
+        [
+          "Medication or substance effect",
+          "May follow exposure, dose change, accumulation, or withdrawal",
+          "Reconstruct the exact timeline and assess other simultaneous precipitants."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why may hypoactive delirium go unnoticed on a hospital ward?",
+        "answer": "Patients may be quiet or sleepy rather than disruptive. Direct attention testing, collateral history, and tracking alertness over time reveal changes that casual observation can miss."
+      },
+      {
+        "prompt": "How do baseline vulnerability and a precipitating stressor interact?",
+        "answer": "A patient with low cognitive or physiologic reserve may develop delirium from several small insults. Someone with higher reserve can still develop it during a severe illness. Assess contributors in combination."
+      }
+    ]
+  },
+  "30": {
+    "summary": "Separate coma from disorders that can resemble it, use arousal and brainstem findings to localize dysfunction, and understand how immediate investigation, reversible causes, and prognosis fit together.",
+    "focus": [
+      "coma",
+      "arousal",
+      "brainstem reflexes",
+      "locked-in syndrome",
+      "unresponsive wakefulness",
+      "nonconvulsive status"
+    ],
+    "topics": [
+      {
+        "title": "Describe the state before localizing it",
+        "text": "Coma is a state of profound unarousable unresponsiveness with closed eyes. The presence of sleep–wake cycles or reliable purposeful behavior changes the classification of a disorder of consciousness. In unresponsive wakefulness syndrome, eye opening can occur without demonstrable awareness. Minimally conscious state includes limited but reproducible evidence of awareness. In locked-in syndrome, consciousness can be preserved despite near-total paralysis. Checking for command-following through vertical eye movements or blinking can uncover this distinction in an apparently unresponsive patient.\n\nSeparate arousal and awareness during observation. Eye opening and sleep–wake cycling indicate some return of arousal, but do not themselves establish awareness. Look for purposeful behavior by presenting commands or targets more than once. Fluctuation, severe motor deficits, hearing impairment, and medicines can obscure responses. Reproducible eye movement to command can provide evidence of awareness when limb or speech responses are unavailable. Describe exactly what the patient did before classifying the state.",
+        "page": 1,
+        "endPage": 2,
+        "example": "A patient has no usable limb or speech output but consistently looks up on command. The eye movement is meaningful evidence of awareness and should prompt consideration of locked-in syndrome."
+      },
+      {
+        "title": "Trace the anatomy of arousal and herniation",
+        "text": "Arousal depends on ascending brainstem networks and their projections, and awareness depends on distributed cerebral function. Coma can result from disruption of upper brainstem or diencephalic arousal systems, bilateral hemispheric dysfunction, or processes affecting both. A supratentorial mass can cause coma by shifting structures and compressing those networks. New pupillary asymmetry, eye movement changes, or evolving posturing can reflect this progression. Diffuse toxic, metabolic, or hypoxic disorders can depress brain function without an initial focal mass effect.\n\nA focal lesion limited to one cerebral hemisphere usually does not abolish consciousness by itself. Mass effect or tissue shift can reach the opposite hemisphere, diencephalon, or upper brainstem and alter that expectation. A small lesion in an important brainstem location can also have a large effect on arousal by interrupting a critical ascending pathway. A systemic insult such as hypoxia can suppress function across both hemispheres without producing an immediately obvious focal finding.",
+        "page": 2,
+        "endPage": 4,
+        "example": "A patient with a known hemispheric hemorrhage becomes progressively less responsive and develops an enlarged, poorly reactive pupil. Worsening arousal with new asymmetry can indicate shift and brainstem compression."
+      },
+      {
+        "title": "Extract localization from the bedside examination",
+        "text": "Stabilize immediate physiologic threats while obtaining history and documenting response to stimulation. Examine pupil size and light response, eye position and movement, corneal reflexes, and the pattern and symmetry of motor responses. Oculocephalic testing requires consideration of cervical spine safety. Patterns across several findings are more reliable than a single sign because drugs, hypothermia, and local eye injuries can confound interpretation. Respiratory patterns add context, but brainstem reflexes and asymmetric responses often carry greater localizing value.\n\nA pupil examination assesses midbrain and parasympathetic pathways, while corneal and eye-movement responses supply information about other brainstem levels. Compare responses from the two sides. Direct examination may reveal a gaze deviation, an asymmetric corneal response, or a movement the patient cannot produce voluntarily. Drugs and eye disease can cloud findings. Repeated assessment is important because new asymmetry or reflex loss is more informative than a single observation without context.",
+        "page": 4,
+        "endPage": 6,
+        "example": "A patient with suspected overdose has symmetric motor findings but new pupillary asymmetry emerges on repeat examination. The asymmetric change warrants assessment for a structural cause despite the history of exposure."
+      },
+      {
+        "title": "Test for reversible causes and space-occupying lesions",
+        "text": "Urgent investigation looks for causes such as hypoglycemia, hypoxia, intoxication, acute structural lesions, infection, and seizures. Bedside glucose and laboratory assessment address common metabolic explanations. CT can quickly identify hemorrhage, hydrocephalus, or mass effect, while MRI can reveal abnormalities missed by CT. EEG is important when unexplained obtundation could represent nonconvulsive seizures. History, progression, and examination determine whether cerebrospinal fluid evaluation is appropriate. Initiate time-sensitive treatment for plausible, dangerous, reversible causes as assessment proceeds.\n\nInvestigations work in parallel because different disorders can look similar during the first examination. A measured glucose can reveal a rapidly correctable metabolic problem. Urgent computed tomography can show a large bleed or obstructed cerebrospinal fluid pathways. Electroencephalography records electrical activity and can detect ongoing seizures that produce little visible movement. Test selection depends on the trajectory and immediate findings, and stabilization should not wait for a final diagnostic label.",
+        "page": 6,
+        "endPage": 7
+      },
+      {
+        "title": "Distinguish prognosis from death by neurologic criteria",
+        "text": "Prognosis after coma depends on the etiology, clinical course, examination, testing, and timing of assessment. Sedatives, hypothermia, and systemic abnormalities can obscure early examination and should be considered when interpreting results. Death by neurologic criteria requires a separate formal process establishing irreversible loss of the relevant brain functions, excluding confounders, and assessing brainstem reflexes and apnea under a protocol. Ancillary testing is used in specified circumstances. Severe disability or lack of observed purposeful movement alone cannot establish it.\n\nA prognosis should match what is known about the cause and the validity of examination at the chosen interval. Drug clearance, temperature correction, and time after a global injury can change the predictive value of early findings. Death by neurologic criteria is a different determination requiring established prerequisites, an examination, and assessment of respiratory drive when appropriate. Local protocol governs the precise process. Explain findings and uncertainty to families using specific observed responses and assessments.",
+        "page": 7,
+        "endPage": 8
+      },
+      {
+        "title": "Compare signs as a structural or diffuse process evolves",
+        "page": 3,
+        "endPage": 7,
+        "text": "A structural cause of coma is often suspected when several findings point to one location. Abrupt focal symptoms, asymmetric motor responses, a new unequal pupil, or a specific pattern of gaze can indicate local injury or worsening tissue shift. Other structural causes may initially look symmetric. Diffuse toxic and metabolic processes more often produce symmetric findings and can preserve some brainstem reflexes despite marked impairment of responsiveness, although severe intoxication can also suppress these reflexes.\n\nThe comparison guides early action while emergency testing is underway. Obtain a medication, substance, trauma, and symptom history, then check whether its explanation accounts for the whole exam as well as the tempo. Repeat the neurologic assessment as metabolic derangements are corrected. An unexpected asymmetry, loss of previously present responses, or a failure to recover as expected warrants re-examination of the working diagnosis.",
+        "example": "A presumed metabolic coma continues after the identified laboratory abnormality is corrected, and repeat testing shows unequal motor responses. Check for an additional structural cause because the clinical course is no longer explained by the first finding."
+      }
+    ],
+    "case": {
+      "prompt": "A patient appears unresponsive and quadriplegic but consistently blinks to command and looks vertically when asked. Which state best accounts for these findings?",
+      "choices": [
+        "Coma",
+        "Unresponsive wakefulness syndrome",
+        "Locked-in syndrome"
+      ],
+      "answer": 2,
+      "explanation": "Reproducible eye movement to command demonstrates awareness. In locked-in syndrome, extensive motor pathway disruption can spare vertical gaze or blinking, providing a channel for communication.",
+      "page": 2
+    },
+    "comparison": {
+      "title": "States that can resemble coma",
+      "columns": [
+        "State",
+        "Arousal and awareness",
+        "What to look for"
+      ],
+      "rows": [
+        [
+          "Coma",
+          "No wakeful eye opening or demonstrable awareness",
+          "Responses to stimulation, brainstem signs, and cause."
+        ],
+        [
+          "Unresponsive wakefulness",
+          "Eye opening or cycling without behavioral evidence of awareness",
+          "Repeated evaluation across times and conditions."
+        ],
+        [
+          "Minimally conscious state",
+          "Limited reproducible evidence of awareness",
+          "Purposeful responses, command-following, or environmental interaction."
+        ],
+        [
+          "Locked-in syndrome",
+          "Awareness can be preserved despite profound paralysis",
+          "Reproducible blinking or vertical eye movement to command."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can identical loss of responsiveness result from different neuroanatomic patterns?",
+        "answer": "Arousal requires ascending brainstem and diencephalic networks, while consciousness also requires distributed cortical function. Failure of either the arousal pathway or both hemispheres can cause coma."
+      },
+      {
+        "prompt": "How can a medication or metabolic effect complicate interpretation of an early coma examination?",
+        "answer": "Depressant drugs, hypothermia, and metabolic abnormalities can suppress motor and brainstem responses. Their effects must be considered before assigning localization or making a prognosis, and excluded as appropriate in a determination of death by neurologic criteria."
+      }
+    ]
+  },
+  "31": {
+    "summary": "Identify dementia using acquired cognitive decline and impaired independence, recognize early syndromic patterns, and integrate collateral history, imaging, biomarkers, and supportive care into the assessment.",
+    "focus": [
+      "dementia",
+      "mild cognitive impairment",
+      "Alzheimer disease",
+      "Lewy body dementia",
+      "frontotemporal dementia",
+      "cognitive testing"
+    ],
+    "topics": [
+      {
+        "title": "Judge decline against baseline and independence",
+        "text": "Dementia is an acquired decline in cognition that interferes with everyday independence. Mild cognitive impairment denotes objective decline with relative preservation of independence, although complex activities can take more effort. Establish baseline abilities, the first symptom, pace, and effect on finances, medications, work, and driving. An informant often identifies changes that the patient cannot report. Check attention and fluctuation for superimposed delirium, and consider mood, sensory impairment, educational background, and language when interpreting cognitive testing.\n\nTranslate decline into specific everyday changes. Trouble remembering instructions may lead to missed doses, while executive dysfunction can make a previously routine financial task hard to organize. Someone can score below expected on cognitive testing while continuing to manage complex activities independently. Another person may compensate on a short screening task but repeatedly fail duties that previously posed no difficulty. Ask whether assistance is now necessary because of cognition, and account for physical disability and social circumstances.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient completes a brief screen but has repeatedly paid the same bill and no longer safely manages regular medicines. The informant’s account reveals functional consequences the test alone might miss."
+      },
+      {
+        "title": "Use the first affected network and tempo",
+        "text": "Early episodic memory impairment suggests a medial temporal network and is common in Alzheimer disease. Early behavior or language change can indicate frontotemporal degeneration. Fluctuations, well-formed visual hallucinations, REM sleep behavior disorder, and parkinsonism support dementia with Lewy bodies. A vascular contribution is suggested by compatible neurologic signs, timing, and imaging, and can coexist with degeneration. Rapid progression warrants consideration of autoimmune, infectious, toxic, metabolic, and prion causes. Gait changes can provide a clue to normal pressure hydrocephalus in compatible presentations.\n\nThe first affected skill can reveal which network is under stress. Difficulty learning new events points toward episodic memory. Reduced empathy, disinhibition, or a marked change in social behavior points toward frontal systems. A gradual language-led syndrome may remain more disabling in language than other domains early on. Course adds another dimension: very rapid progression or a change linked to focal vascular events deserves a broader investigation than a stereotyped slowly progressive pattern.",
+        "page": 1,
+        "endPage": 4,
+        "example": "An individual develops recurrent detailed visual hallucinations, marked changes in alertness, and parkinsonism. These findings shift attention toward a Lewy body syndrome despite coexisting difficulty with memory."
+      },
+      {
+        "title": "Evaluate cognition, contributors, and anatomy",
+        "text": "Use a structured cognitive examination to sample attention, memory, language, executive ability, and visuospatial function. Formal neuropsychological testing can characterize uncertain syndromes and provide a baseline. Review medication effects, substance use, mood, and sensory limitations. Laboratory testing may identify treatable contributors such as thyroid dysfunction or vitamin B12 deficiency. Structural imaging clarifies vascular disease, hydrocephalus, mass lesions, and regional atrophy. Use the neurologic examination and tempo to decide when extended testing is relevant.\n\nCompare performance across several tasks and identify how the person fails. Failure to learn or recognize delayed material differs from an inability to organize an answer despite improving with a cue. A language or hearing problem can lower a score in unrelated domains. Tailor assessment to communication and education. Review potentially contributory medicines and medical conditions while gathering evidence for the dominant neurologic process. Mixed causes are common enough to ask about more than one mechanism.",
+        "page": 3,
+        "endPage": 5,
+        "example": "A patient misses spoken instructions but performs well after using hearing aids. The second assessment clarifies that auditory access contributed to the first apparent deficit and makes comparisons more interpretable."
+      },
+      {
+        "title": "Select biomarkers when they answer a decision",
+        "text": "FDG PET may demonstrate disease-associated metabolic patterns. Amyloid and tau PET, cerebrospinal fluid markers, and emerging blood-based biomarkers can support assessment for Alzheimer pathology in selected patients. Biomarker interpretation depends on phenotype and pretest probability because pathology can coexist with a different primary cause of cognitive symptoms. Testing is most informative when it helps clarify uncertain etiology or determines eligibility for a disease-specific treatment. The clinical syndrome and functional effect still require their own assessment.\n\nA pathology biomarker and an assessment of function answer different questions. Evidence of amyloid in someone with cognitive impairment can support a biological diagnosis, but it may occur alongside vascular, Lewy body, or other pathology. Imaging patterns may also be nonspecific. Use biomarkers when the clinical picture or a management decision creates a reason to know whether a pathologic process is present. Discuss how a positive, negative, or uncertain result would affect the assessment and care.",
+        "page": 5,
+        "endPage": 7
+      },
+      {
+        "title": "Treat symptoms and plan for ongoing support",
+        "text": "Address reversible contributors, support the patient and caregivers, and plan for safety, decision-making, and changing functional needs. Symptomatic medications can benefit selected patients depending on etiology and stage. Behavioral changes call for assessment of triggers such as pain, infection, environmental stress, and medication effects before escalating drug therapy. The chapter discusses antiamyloid agents in selected patients with early symptomatic Alzheimer disease, including biomarker confirmation, monitoring, and the risk of amyloid-related imaging abnormalities.\n\nCare includes helping the patient and caregivers adapt to deficits already present and anticipate foreseeable changes. Talk about driving, medication management, support at home, and decision-making capacity in relation to actual functions. With new behavioral distress, look for pain, sleep, infection, or changes in routine before assuming it simply reflects progression. Symptomatic or disease-targeted medication decisions require discussion of the expected size of benefit, eligibility, adverse effects, and monitoring.",
+        "page": 7,
+        "endPage": 8,
+        "example": "A patient develops agitation shortly after a move and a change in regular medication. Reviewing stress, sleep, pain, and medication exposure helps distinguish new triggers from background progression before adding a sedating treatment."
+      }
+    ],
+    "case": {
+      "prompt": "An independently functioning patient now needs longer to manage the household finances but remains reliable, and formal testing shows reproducible cognitive decline. Which distinction is most important when deciding between mild cognitive impairment and dementia?",
+      "choices": [
+        "Whether cognitive changes materially impair independent daily function",
+        "Whether symptoms are primarily noticed in the morning",
+        "Whether one screening test is below its cutoff"
+      ],
+      "answer": 0,
+      "explanation": "The functional effect of acquired cognitive impairment separates these syndromes. Objective testing supports the assessment, and collateral history identifies whether the person still manages complex daily tasks independently.",
+      "page": 3
+    },
+    "comparison": {
+      "title": "Common cognitive profiles and discriminating clues",
+      "columns": [
+        "Profile",
+        "Early clues",
+        "Further assessment"
+      ],
+      "rows": [
+        [
+          "Alzheimer-type amnestic presentation",
+          "Trouble learning and retaining new episodes",
+          "Assess delayed recall and recognition, daily function, and supportive findings."
+        ],
+        [
+          "Lewy body syndrome",
+          "Fluctuations, visual hallucinations, REM behavior, or parkinsonism",
+          "Check timing and whether the features cluster."
+        ],
+        [
+          "Frontotemporal syndrome",
+          "Early behavioral disturbance or leading language impairment",
+          "Obtain an informant history and characterize the affected network."
+        ],
+        [
+          "Vascular contribution",
+          "Focal signs, temporally related events, or imaging evidence of vascular injury",
+          "Link vascular distribution and timing to symptoms and check for mixed causes."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "Why can someone with impaired cognitive testing still meet the description of mild cognitive impairment?",
+        "answer": "The distinction depends in part on whether cognition impairs everyday independence. Objective decline can occur while people still manage daily tasks through extra time or compensatory strategies."
+      },
+      {
+        "prompt": "How can amyloid biomarker results help when they cannot alone explain the whole syndrome?",
+        "answer": "They address whether Alzheimer-type amyloid pathology is present. The pattern of impairment, course, and other evidence determine how much of the current syndrome it explains and whether other pathologies coexist."
+      }
+    ]
+  },
+  "32": {
+    "summary": "Localize deficits of higher cerebral function across language, spatial attention, recognition, explicit memory, and executive networks, using bedside task contrasts to separate symptoms that can appear similar.",
+    "focus": [
+      "aphasia",
+      "neglect",
+      "prosopagnosia",
+      "amnestic syndrome",
+      "executive dysfunction",
+      "primary progressive aphasia"
+    ],
+    "topics": [
+      {
+        "title": "Examine language across several tasks",
+        "text": "The left-dominant perisylvian network supports language. Evaluate spontaneous fluency, naming, comprehension, repetition, reading, and writing. Determine whether a failure reflects language, hearing, motor speech, working memory, or attention. Wernicke aphasia commonly produces fluent paraphasic speech with poor comprehension. Broca aphasia is usually effortful and nonfluent, with better comprehension for simpler material. Conduction aphasia has disproportionately impaired repetition. The combination of task failures is more informative for localization than the patient's main complaint of word-finding difficulty.\n\nA useful language examination varies the demands of each task. A one-step command requires less auditory working memory than a sequence of commands. Repeating a long phrase can reveal limitations missed by repeating a single word. Naming tests retrieval of a word for an object the patient can recognize. Reading and writing test additional routes into and out of the language network. Explain performance as a profile of relative strengths and failures before attaching a syndromic label.",
+        "page": 1,
+        "endPage": 3,
+        "example": "A patient understands conversation and speaks fluently but struggles to repeat a sentence, despite hearing each word. Repetition is disproportionately impaired and points toward a conduction-type pattern."
+      },
+      {
+        "title": "Stroke aphasia and progressive aphasia",
+        "text": "An abrupt deficit points toward a vascular or other acute process, while gradually progressive language impairment can be the leading manifestation of neurodegeneration. Semantic primary progressive aphasia features loss of word meaning and knowledge. The nonfluent or agrammatic variant involves disordered grammar or effortful motor speech. The logopenic variant includes word-finding pauses and difficulty repeating longer phrases, often tied to limited auditory working memory. Use the pattern, disease course, and relative preservation of other functions to distinguish progressive language syndromes.\n\nThe progressive syndromes can resemble a stroke syndrome on one language test, yet the trajectory and spared skills differ. Test comprehension of individual words and recognition of objects when semantic knowledge may be lost. Observe grammar and articulation when speech is slow, since motor planning and linguistic structure can each affect fluency. Assess sentence repetition when word retrieval pauses are prominent. Identify language as the leading early deficit before calling the illness primary progressive aphasia.",
+        "page": 2,
+        "endPage": 5,
+        "example": "Someone can speak clearly but increasingly fails to understand once-familiar words and also struggles with the corresponding object concepts. The deficit extends beyond difficulty retrieving a name and supports loss of semantic knowledge."
+      },
+      {
+        "title": "Test spatial attention, not just visual fields",
+        "text": "The parietofrontal network supports spatial attention and visuomotor orienting. Right hemisphere injury can produce neglect of the left side of space, affecting grooming, reading, copying, or search. In extinction, a contralesional stimulus may be detected alone and missed during bilateral simultaneous stimulation. Bálint syndrome can produce an inability to attend to multiple parts of a scene, difficulty shifting gaze voluntarily, and impaired reaching to visual targets. These deficits can interfere with navigation and can coexist with adequate basic vision.\n\nNeglect is a disturbance in allocating attention across space. In an isolated visual field deficit, stimuli can be inaccessible in a sector regardless of what appears elsewhere. A person with extinction may see a target alone but miss it when another competes for attention. Examine behavior across visual search, tactile stimulation, writing, and orientation. The apparent sensory deficit can change with the task, which has implications for mobility, meals, and safety.",
+        "page": 5,
+        "endPage": 7,
+        "example": "A patient identifies items placed on the left when cued but repeatedly leaves food on the left side of the tray. The problem emerges in a broader search task, consistent with spatial inattention."
+      },
+      {
+        "title": "Separate visual recognition from semantic knowledge",
+        "text": "Occipitotemporal systems support recognition of faces and objects. In prosopagnosia, the patient may identify a familiar person by voice while failing to identify the same person by face. Test whether the deficit is modality specific, which helps distinguish visual recognition impairment from broader loss of semantic knowledge. The same contrast applies to visual object agnosia. Check visual acuity and fields, verify adequate comprehension, and compare performance across visual recognition, naming, and recognition through a different sense.\n\nRecognition testing separates perception, access to stored knowledge, and word retrieval. A familiar person can be correctly identified by a voice even when the appearance of their face is uninformative. Broader semantic loss is more likely to interfere with identity knowledge from several channels. Check whether a patient can copy or describe a visual object, identify it through touch, and name it after recognition. The pattern helps locate the point at which the task fails.",
+        "page": 7,
+        "endPage": 8,
+        "example": "A patient fails to recognize a colleague by face but identifies them as soon as they speak. The preserved voice route supports a face recognition deficit rather than global inability to remember the colleague."
+      },
+      {
+        "title": "Test explicit memory and executive function separately",
+        "text": "Explicit memory depends on medial temporal and related limbic circuits, while prefrontal systems help sustain attention, organize learning, monitor behavior, and guide retrieval. Compare learning over trials, delayed free recall, recognition, and cueing to understand where performance breaks down. Executive impairment can cause poor organization or inconsistent retrieval. A medial temporal amnestic disorder can produce rapid forgetting and impaired recognition. Bedside tasks are most informative alongside daily functional history. Adapt communication, supervision, and environmental supports to the patient's remaining abilities.\n\nPrefrontal networks help keep information active for a short period, select a strategy, inhibit a habitual response, and monitor errors. Those functions can affect a memory task during encoding or retrieval. A patient who recognizes material after poor free recall may have retained it but have difficulty organizing retrieval. In medial temporal injury, newly learned material can be lost over a delay even with appropriate initial engagement. Use several tasks to avoid calling every poor recall score an amnestic disorder.",
+        "page": 8,
+        "endPage": 10,
+        "example": "A patient recalls few words without prompting but accurately recognizes many when shown a list. This preservation of recognition makes retrieval or organizational difficulty plausible, though assessment across tasks is still needed."
+      }
+    ],
+    "case": {
+      "prompt": "A stroke patient notices a left-sided visual stimulus when it is presented alone but misses it when left and right stimuli appear together. Which finding best describes this pattern?",
+      "choices": [
+        "Conduction aphasia",
+        "Left-sided visual extinction",
+        "Visual object agnosia"
+      ],
+      "answer": 1,
+      "explanation": "In extinction the contralesional stimulus is perceivable when presented alone, but competition from an ipsilesional stimulus prevents its detection. The finding supports a disturbance of spatial attention.",
+      "page": 6
+    },
+    "comparison": {
+      "title": "Localize higher-function deficits using bedside contrasts",
+      "columns": [
+        "Network",
+        "Characteristic problem",
+        "Discriminating task"
+      ],
+      "rows": [
+        [
+          "Left perisylvian",
+          "Impaired language production, understanding, naming, or repetition",
+          "Compare spontaneous speech with comprehension and repetition."
+        ],
+        [
+          "Parietofrontal attention",
+          "Neglect, extinction, spatial disorganization",
+          "Compare single-side with simultaneous bilateral stimuli and observe visual search."
+        ],
+        [
+          "Occipitotemporal recognition",
+          "Failure to identify a face or object visually",
+          "Check whether identification improves through a voice or touch."
+        ],
+        [
+          "Medial temporal and limbic memory",
+          "Poor retention of new explicit information",
+          "Compare learning, delayed recall, and recognition."
+        ],
+        [
+          "Prefrontal executive",
+          "Poor organization, task switching, working memory, or disinhibition",
+          "Observe errors when rules change or competing responses must be inhibited."
+        ]
+      ]
+    },
+    "recall": [
+      {
+        "prompt": "How can a clinician distinguish extinction from a fixed visual field defect at the bedside?",
+        "answer": "Test each side separately and then both at once. With extinction, the affected target can be detected alone and is missed during competition. A fixed field deficit can prevent detection even when that target appears on its own."
+      },
+      {
+        "prompt": "Why compare visual and auditory recognition when evaluating a patient who fails to recognize familiar faces?",
+        "answer": "If voice still identifies the person, knowledge about that person remains accessible through another channel. A visual-modality failure therefore supports prosopagnosia over a broader semantic deficit."
+      }
+    ]
+  }
+}

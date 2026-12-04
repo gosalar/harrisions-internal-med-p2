@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f6ef">
+  <meta name="description" content="Clinical lessons, worked examples, and practice cases for Harrison’s Principles of Internal Medicine, 22nd edition, Part II.">
+  <title>Part II · Harrison’s Study Atlas</title>
+  <link rel="icon" href="assets/atlas.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/catalog.js"></script>
+  <script defer src="assets/study.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></symbol>
+    <symbol id="pain" viewBox="0 0 24 24"><path d="M13.5 2 5 13h6l-.5 9L19 11h-6z"/></symbol>
+    <symbol id="temperature" viewBox="0 0 24 24"><path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0Z M12 11v7"/></symbol>
+    <symbol id="neurology" viewBox="0 0 24 24"><path d="M12 5a3 3 0 0 0-5-2 3 3 0 0 0-3 3 4 4 0 0 0-1 6 4 4 0 0 0 1 5 3 3 0 0 0 5 3 3 3 0 0 0 3-3z M12 5a3 3 0 0 1 5-2 3 3 0 0 1 3 3 4 4 0 0 1 1 6 4 4 0 0 1-1 5 3 3 0 0 1-5 3 3 3 0 0 1-3-3 M4 6a3 3 0 0 0 4 3 M20 6a3 3 0 0 1-4 3 M12 14H9a2 2 0 0 0-2 2 M12 14h3a2 2 0 0 1 2 2"/></symbol>
+    <symbol id="senses" viewBox="0 0 24 24"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></symbol>
+    <symbol id="circulation" viewBox="0 0 24 24"><path d="M3 12a5 5 0 0 1 9-6 5 5 0 0 1 9 6m-2 3-7 6-7-6 M2 12h5l2-3 3 6 2-3h8"/></symbol>
+    <symbol id="digestion" viewBox="0 0 24 24"><path d="M12 3v6a3 3 0 0 1-3 3H7a4 4 0 0 0-4 4v4h4v-3h3a3 3 0 0 0 2.1 2.9A7.4 7.4 0 0 0 21 13c0-3.5-2.1-6.6-5-6.6V3"/></symbol>
+    <symbol id="renal" viewBox="0 0 24 24"><path d="M10 8c0-3-2-5-4-4-3 1-4 4-4 7 0 4 2 6 4 6 3 0 2-4 5-4v7 M14 8c0-3 2-5 4-4 3 1 4 4 4 7 0 4-2 6-4 6-3 0-2-4-5-4v7"/></symbol>
+    <symbol id="skin" viewBox="0 0 24 24"><path d="M2 6c3-3 5 3 9 0s6 3 11 0 M2 12c3-3 5 3 9 0s6 3 11 0 M2 18c3-3 5 3 9 0s6 3 11 0"/></symbol>
+    <symbol id="hematology" viewBox="0 0 24 24"><path d="M12 2c1 2 7 8.5 7 13a7 7 0 1 1-14 0c0-4.5 6-11 7-13Z M8 15a4 4 0 0 0 4 4"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0Z M12 6v6l4 2"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5 M16 3h5v5 M8 21H3v-5 M16 21h5v-5 M3 3l5 5 M21 3l-5 5 M3 21l5-5 M21 21l-5-5"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><path d="M16 10a6 6 0 1 1-12 0 6 6 0 0 1 12 0Z M14.5 14.5 20 20"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12 M18 6 6 18"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="bookmark" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4Z"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M3 4h6a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3z M21 4h-6a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h6z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M13 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9z M13 3v6h6 M8 13h8 M8 17h6"/></symbol>
+    <symbol id="case" viewBox="0 0 24 24"><path d="M8 6V4h8v2 M4 7h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z M9 13h6 M12 10v6"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><path d="M3 4h18v16H3z M3 16l6-6 5 5 3-3 4 4 M17 8h.01"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12 M7 10l5 5 5-5 M4 16v4h16v-4"/></symbol>
+  </svg>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="#index">
+        <img src="assets/atlas.svg" alt="" width="36" height="36">
+        <span>Harrison’s <strong>Study Atlas</strong></span>
+      </a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a id="nav-index" href="#index">Chapter index</a>
+        <a id="nav-saved" href="#saved" aria-label="Saved chapters">Saved<span class="nav-count" id="saved-count" aria-hidden="true" hidden></span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <noscript>
+      <div class="shell">
+        <h1>Cardinal Manifestations and Presentation of Diseases</h1>
+        <p>Enable JavaScript for the chapter index and study activities. The original chapter PDFs are in the <code>assets/source</code> folder.</p>
+      </div>
+    </noscript>
+  </main>
+  <footer class="shell footer">
+    <span>Harrison’s Principles of Internal Medicine · 22nd edition</span>
+    <span>Part II · Clinical lessons</span>
+  </footer>
+  <div id="announcement" class="screen-reader" role="status"></div>
+  <dialog id="figure-dialog" aria-labelledby="figure-dialog-title"></dialog>
+</body>
+</html>
